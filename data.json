@@ -19,31 +19,31 @@
       "link": "https://github.com/"
     },
     {
-      "id": "152277 at https://www.blognone.com",
-      "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
-      "category": "General",
-      "source": "Blognone",
-      "summary": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว\n\n  \nBody\nMicrosoft Azure เปิดบริการให้เช่าใช้ VM ที่เป...",
-      "thumbnail": null,
-      "link": "https://www.blognone.com/node/152277"
-    },
-    {
-      "id": "152276 at https://www.blognone.com",
-      "title": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request",
+      "id": "152287 at https://www.blognone.com",
+      "title": "ตัวเลขส่งออกสะสมของเกาหลีใต้ปีนี้ทะลุ 1 ล้านล้านดอลลาร์แล้ว ตามความต้องการชิปหน่วยความจำที่ยังสูง",
       "category": "AI",
       "source": "Blognone",
-      "summary": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request\n\n  \nBody\nสัปดาห์ที่แล้ว Anthropic ออกของใหม่ที่น่าสนใจคื...",
+      "summary": "ตัวเลขส่งออกสะสมของเกาหลีใต้ปีนี้ทะลุ 1 ล้านล้านดอลลาร์แล้ว ตามความต้องการชิปหน่วยความจำที่ยังสูง\n\n  \nBody\nกระทรวงการค้า...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152276"
+      "link": "https://www.blognone.com/node/152287"
     },
     {
-      "id": "https://www.thaicert.or.th/?p=18295",
-      "title": "แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข",
+      "id": "https://www.thaicert.or.th/?p=18316",
+      "title": "easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย",
       "category": "ภัยคุกคามทางไซเบอร์",
       "source": "ThaiCERT",
-      "summary": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั...",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/Zero-Day-ใน-Cacti-1024x576.png",
-      "link": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/"
+      "summary": "663/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 easyDNS ผู […]\nThe post easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys ...",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1024x768.png",
+      "link": "https://www.thaicert.or.th/2026/12/01/easydns-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18315",
+      "title": "พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ จาก 400 องค์กร",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "source": "ThaiCERT",
+      "summary": "662/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 บริษัทด้าน […]\nThe post พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถ...",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-1024x768.png",
+      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-react2keys-%e0%b9%83%e0%b8%8a%e0%b9%89-ai-%e0%b8%82%e0%b9%82%e0%b8%a1%e0%b8%a2%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9/"
     }
   ],
   "articles": [
@@ -52,7 +52,7 @@
       "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
       "link": "https://github.com/",
       "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-11-30T03:59:42.535Z",
+      "pubDate": "2026-12-01T11:34:00.804Z",
       "source": "คู่มือภายในองค์กร",
       "category": "Internal",
       "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
@@ -62,32 +62,219 @@
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "link": "https://github.com/",
       "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-11-30T03:59:42.535Z",
+      "pubDate": "2026-12-01T11:34:00.804Z",
       "source": "ศูนย์รวมกฎหมายภาครัฐ",
       "category": "Law",
       "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
     },
     {
-      "id": "152277 at https://www.blognone.com",
-      "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
-      "link": "https://www.blognone.com/node/152277",
-      "content": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว\n\n  \nBody\nMicrosoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%\nCobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm Neoverse V3 มีสัญญาณนาฬิกาปกติ 3.2GHz มีโหมดอัดได้สูงสุด 3.6GHz, ใช้กระบวนการผลิต 3nm TSMC, ชิป SoC หนึ่งตัวมี 132 คอร์ โดย 1 vCPU แยกให้คอร์จริง 1 คอร์ไปเลย\nVM ที่ให้เช่ารันบน Azure มีรหัส psv7 เช่น Dplsv7, Epsv7 มีแรมให้เลือกตั้งแต่ 1 vCPU + 2 GiB ขึ้นไปจนถึง 1vCPU + 16 GiB ตอนนี้ให้บริการแล้วใน 14 region\nไมโครซอฟท์บอกว่าตอนนี้มีบริการของตัวเองหลายตัวใช้ Cobalt 200 แล้ว เช่น Azure Database for PostgreSQL, Azure DevOps, Azure SQL, Microsoft 365, Xbox\nที่มา - Microsoft\nmk\nMon, 30/11/2026 - 09:23",
-      "pubDate": "Mon, 30 Nov 2026 02:23:49 +0000",
+      "id": "152287 at https://www.blognone.com",
+      "title": "ตัวเลขส่งออกสะสมของเกาหลีใต้ปีนี้ทะลุ 1 ล้านล้านดอลลาร์แล้ว ตามความต้องการชิปหน่วยความจำที่ยังสูง",
+      "link": "https://www.blognone.com/node/152287",
+      "content": "ตัวเลขส่งออกสะสมของเกาหลีใต้ปีนี้ทะลุ 1 ล้านล้านดอลลาร์แล้ว ตามความต้องการชิปหน่วยความจำที่ยังสูง\n\n  \nBody\nกระทรวงการค้า อุตสาหกรรม และทรัพยากร ของเกาหลีใต้ รายงานตัวเลขส่งออกของเดือนพฤศจิกายน 2026 โดยมูลค่าการส่งออกสะสมนับตั้งแต่ต้นปีอยู่ที่ 1.052 ล้านล้านดอลลาร์สหรัฐ เป็นครั้งแรกที่มูลค่าส่งออกของเกาหลีใต้ทะลุ 1 ล้านล้านดอลลาร์ โดยผ่านหลักไมล์สำคัญนี้เมื่อวันที่ 19 พฤศจิกายน มูลค่าการส่งออกรวมของเดือนพฤศจิกายนอยู่ที่ 1.2164 แสนล้านดอลลาร์\nสินค้าหลักในการส่งออกของเกาหลีใต้คือเซมิคอนดักเตอร์ เฉพาะเดือนพฤศจิกายนเพิ่มขึ้น 265% จากปีก่อนเป็นเป็น 6.298 หมื่นล้านดอลลาร์ คิดเป็น 51.8% ของมูลค่างออกทั้งหมด ตามความต้องการชิปต่าง ๆ โดยเฉพาะชิปที่ยังมีราคาสูงต่อเนื่องคือ ชิปหน่วยความจำแบนด์วิธสูง (HBM) และ DRAM\nตัวเลขส่งออกของเกาหลีใต้เป็นข้อมูลสำคัญหนึ่งที่ใช้ดูแนวโน้มความต้องการชิปหน่วยความจำ โดยเฉพาะเซิร์ฟเวอร์ AI ซึ่งเกาหลีใต้เป็นผู้ส่งออกรายใหญ่ของโลก\nที่มา: The Korea Herald\narjin\nTue, 01/12/2026 - 16:57",
+      "pubDate": "Tue, 01 Dec 2026 09:57:59 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18316",
+      "title": "easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย",
+      "link": "https://www.thaicert.or.th/2026/12/01/easydns-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/",
+      "content": "663/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 easyDNS ผู […]\nThe post easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Tue, 01 Dec 2026 07:42:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18315",
+      "title": "พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ จาก 400 องค์กร",
+      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-react2keys-%e0%b9%83%e0%b8%8a%e0%b9%89-ai-%e0%b8%82%e0%b9%82%e0%b8%a1%e0%b8%a2%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9/",
+      "content": "662/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 บริษัทด้าน […]\nThe post พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ จาก 400 องค์กร first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Tue, 01 Dec 2026 07:41:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18317",
+      "title": "หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น",
+      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%ab%e0%b8%99%e0%b9%88%e0%b8%a7%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%a1%e0%b8%b1%e0%b9%88%e0%b8%99%e0%b8%84%e0%b8%87%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84/",
+      "content": "661/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 นักงานความ […]\nThe post หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Tue, 01 Dec 2026 07:40:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152286 at https://www.blognone.com",
+      "title": "Apple Music ประกาศอันดับเพลงยอดนิยม 2026 \"เมื่อไหร่จะมี (มีใจให้กัน)\" ครองอันดับ 1 ของไทย",
+      "link": "https://www.blognone.com/node/152286",
+      "content": "Apple Music ประกาศอันดับเพลงยอดนิยม 2026 \"เมื่อไหร่จะมี (มีใจให้กัน)\" ครองอันดับ 1 ของไทย\n\n  \nBody\nApple Music ประกาศอันดับเพลงยอดนิยมประจำปี 2026 หรือ Top Songs of 2026 ซึ่งแบ่งเป็นทั้งอันดับเพลงยอดนิยมทั่วไป, รายประเทศ, เพลงยอดนิยมบน Shazam, หมวดเพลงต่าง ๆ รวมทั้งอัปเดต Replay ที่ผู้ใช้งานสามารถดูสถิติการฟังเพลงตลอดปีที่ผ่านมาด้วย\nอันดับเพลงยอดนิยมทั่วโลก Top Songs of 2026: Global อันดับหนึ่งปีนี้คือ Choosin' Texas ของ Ella Langley ส่วนอันดับ 2-3 คือ Man I Need ของ Olivia Dean ที่เป็นศิลปินแห่งปีของ Apple Music และ Janice STFU ของ Drake ตามลำดับ\nส่วน 10 อันดับแรกของเพลงยอดนิยมในประเทศไทย Top Songs of 2026: Thailand เป็นดังนี้\nเมื่อไหร่จะมี (มีใจให้กัน) - BLVCKHEART\nใจฉันตามเธอไป - YOUNGOHM\nLiving Death - PUN\nขึ้นใจ (3am call) [feat. BLVCKHEART] - Mirrr\nนครดารา - YOUNGOHM\nRAIN ZONE (feat. Z9) - Maiyarap\nกลัวว่าฉันจะไม่เสียใจ - PURPEECH\nรักให้เธอได้รู้ (Proof.) - PUN\nhate that i made you love me - Ariana Grande\nที่คั่นหนังสือ [feat. นนท์ ธนนท์] - BOWKYLION\nที่น่าสนใจคืออันดับ 5 และ 10 ก็เป็นเพลงที่ติดอันดับตั้งแต่ปีที่แล้วด้วย\nที่มา: แอปเปิล\narjin\nTue, 01/12/2026 - 12:53",
+      "pubDate": "Tue, 01 Dec 2026 05:53:10 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152285 at https://www.blognone.com",
+      "title": "แคนาดาถูกโจมตีไซเบอร์หนักจาก AI ปรับแนวทางปิดเว็บเพื่ออัปเดตหากมีความเสี่ยง",
+      "link": "https://www.blognone.com/node/152285",
+      "content": "แคนาดาถูกโจมตีไซเบอร์หนักจาก AI ปรับแนวทางปิดเว็บเพื่ออัปเดตหากมีความเสี่ยง\n\n  \nBody\nสำนักงานประธานเจ้าหน้าที่สารสนเทศของรัฐบาลแคนาดา (Office of the Chief Information Officer of Canada - OCIO) แถลงว่ารัฐบาลแคนาดาถูกโจมตีต่อเนื่องในช่วงหลายสัปดาห์ที่ผ่านมา โดยพบว่าคนร้ายใช้เครื่องมือปัญญาประดิษฐ์ในการหาช่องโหว่ของระบบได้อย่างกว้างขวางและรวดเร็วจนต้องเปลี่ยนแนวทางในการรับมือ\nแนวทางหลังจากนี้หากเว็บไซต์ใดมีความเสี่ยงพอก็จะตัดสินใจปิดเว็บนั้นไปชั่วคราวเพื่อแพตช์ระบบให้เรียบร้อยก่อนกลับมาเปิดให้บริการอีกครั้ง\nเครื่องมือ AI ไม่ได้พบช่องโหว่ใหม่เสมอไป แต่เครื่องมือเหล่านี้เชื่อมโยงข้อมูลเข้้าด่้วยกันโดยอัตโนมัติ และโจมตีระบบได้รวดเร็วกว่าระบบเดิมๆ ที่เคยมีมา\nข้อมูลหลายองค์กรพบตรงกันว่าการโจมตีไซเบอร์พุ่งสูงขึ้นมากในเดือนตุลาคมที่ผ่านมา ซิสโก้ระบุว่าเดือนตุลาคมที่ผ่านมามีอัตราการโจมตีเพิ่มขึ้นกว่าเดือนอื่นๆ เท่าตัว ขณะที่บริษัทอื่นๆ ระบุว่าสูงกว่านั้น\nที่มา - Canada.ca, Japan Times\nlew\nTue, 01/12/2026 - 12:53",
+      "pubDate": "Tue, 01 Dec 2026 05:53:09 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://it24hrs.com/?p=171220",
+      "title": "Google ระงับบัญชีคุณพ่อ หลังถ่ายรูปลูกส่งให้หมอ เพราะอะไร?",
+      "link": "https://it24hrs.com/2026/google-account-blocked-medical-photos-case/",
+      "content": "เหตุการณ์นี้เกิดขึ้นเดือนสิงหาคม 2565 The Guardian รายง […]\nThe post Google ระงับบัญชีคุณพ่อ หลังถ่ายรูปลูกส่งให้หมอ เพราะอะไร? appeared first on iT24Hrs by ปานระพี.",
+      "pubDate": "Tue, 01 Dec 2026 05:50:17 +0000",
+      "source": "IT24Hrs",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152284 at https://www.blognone.com",
+      "title": "คนใช้ Google Authenticator เวอร์ชันล่าสุดบน iOS 27 งานเข้า แอปแครช เปิดไม่ได้",
+      "link": "https://www.blognone.com/node/152284",
+      "content": "คนใช้ Google Authenticator เวอร์ชันล่าสุดบน iOS 27 งานเข้า แอปแครช เปิดไม่ได้\n\n  \nBody\nอัปเดต: กูเกิลออกอัปเดตเวอร์ชัน 5.2.3 แก้ไขปัญหานี้แล้ว\nมีรายงานในหน้าฟอรัมของ Google Support ว่าผู้ใช้งานหลายคนพบปัญหาหลังอัปเดตแอป Google Authenticator บน iOS เวอร์ชันล่าสุด 5.2.2 โดยแอปไม่สามารถเปิดใช้งานได้\nผู้ใช้งานที่พบปัญหานี้เป็นระบบปฏิบัติการ iOS 27 ขึ้นไป รวมถึง iOS 27.3 เบต้า รุ่นทดสอบด้วย แต่ไม่มีรายงานปัญหาบน iPadOS 27\nถึงตอนนี้กูเกิลยังไม่ได้ชี้แจงใด ๆ คำแนะนำจึงเป็นใครยังไม่ได้อัปเดต ก็ให้ข้ามไปก่อน เพราะการใช้ 2-factor ไม่ได้ น่าจะว้าวุ่นอยู่ไม่น้อย\nที่มา: MacRumors\narjin\nTue, 01/12/2026 - 11:38",
+      "pubDate": "Tue, 01 Dec 2026 04:38:34 +0000",
       "source": "Blognone",
       "category": "General",
       "thumbnail": null,
       "readTime": "2 นาที"
     },
     {
-      "id": "152276 at https://www.blognone.com",
-      "title": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request",
-      "link": "https://www.blognone.com/node/152276",
-      "content": "Anthropic เปิดตัว Claude Ship บริการ AI ช่วยจัดการ Pull Request\n\n  \nBody\nสัปดาห์ที่แล้ว Anthropic ออกของใหม่ที่น่าสนใจคือ Claude Ship เพื่อนคู่ใจที่มาช่วยเติมเต็มงานของ Claude Code\nClaude Ship จะทำงานอื่นๆ ที่ไม่ใช่การเขียนโค้ด โดยเฉพาะการจัดการ pull request หรือ PR ให้สะดวกราบรื่นขึ้น ตั้งแต่กระบวนการรีวิว PR, แก้ไข และ merge กลับเข้าไปยังโค้ดหลักตามเงื่อนไขที่กำหนดไว้\nเบื้องหลังการทำงานของ Claude Ship คือฟีเจอร์ Code Review ที่มีอยู่ก่อนแล้ว ร่วมกับ agent ใหม่อีก 2 ตัวคือ PR Steward (ทำงาน fix เช่น จัดการ merge conflict) และ Claude Approvals (อนุมัติตามเงื่อนไขที่ตั้งไว้)\nบริการ Claude Ship อยู่ในแพ็กเกจ Claude แบบ Team และ Enterprise สามารถใช้งานได้กับ repository บน GitHub ส่วนวิธีการใช้งาน Claude Ship คือใช้คำสั่ง /ship ในหน้าจอเทอร์มินัล Claude Code ได้โดยตรง และแอดมินองค์กรสามารถตั้งค่าเป็นราย repository ได้ว่าจะเปิดให้ใช้ Claude Ship หรือไม่\nที่มา - Anthropic\nmk\nMon, 30/11/2026 - 09:16",
-      "pubDate": "Mon, 30 Nov 2026 02:16:17 +0000",
+      "id": "152283 at https://www.blognone.com",
+      "title": "OpenRouter เผย 29 พฤศจิกายนที่ผ่านมา ปริมาณการใช้โมเดลของ Google สูงกว่า Anthropic เป็นครั้งแรก",
+      "link": "https://www.blognone.com/node/152283",
+      "content": "OpenRouter เผย 29 พฤศจิกายนที่ผ่านมา ปริมาณการใช้โมเดลของ Google สูงกว่า Anthropic เป็นครั้งแรก\n\n  \nBody\nOpenRouter เปิดเผยตัวเลขน่าสนใจว่าในวันที่ 29 พฤศจิกายน 2026 ที่ผ่านมา โมเดลปัญญาประดิษฐ์ของกูเกิลถูกซื้อใช้งานผ่าน OpenRouter รวมกันมากกว่าโมเดลของ Anthropic เป็นครั้งแรก\nปริมาณการใช้งานโมเดลของกูเกิลค่อย ๆ มีแนวโน้มที่เพิ่มมากขึ้นหลังการเปิดตัว Gemini 4 โดยเริ่มไต่ระดับสูงขึ้นอย่างชัดเจนเมื่อเปิดตัว Gemini 4 Neon เมื่อกลางเดือนที่แล้ว ด้วยต้นทุนการรันที่ถูกกว่าเมื่อเทียบกับ Opus 5.5\nอย่างไรก็ตามแนวโน้มนี้อาจต้องติดตามไปอีกระยะหนึ่ง เนื่องจากชุมชนนักพัฒนามองว่า Gemini มีประโยชน์ในการนำมาใช้ตรวจสอบ-แก้ไขผลลัพธ์ เพราะราคาที่ถูกกว่า แต่สำหรับการพัฒนาหลักโมเดลของ Anthropic ยังทำงานได้ดีกว่า\nที่มา: The New Stack\narjin\nTue, 01/12/2026 - 08:55",
+      "pubDate": "Tue, 01 Dec 2026 01:55:53 +0000",
       "source": "Blognone",
       "category": "AI",
       "thumbnail": null,
-      "readTime": "3 นาที"
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "152282 at https://www.blognone.com",
+      "title": "Anthropic พบจุดอ่อนในกระบวนการเข้ารหัสแบบ Post Quantum ยังไม่กระทบการใช้งานจริง",
+      "link": "https://www.blognone.com/node/152282",
+      "content": "Anthropic พบจุดอ่อนในกระบวนการเข้ารหัสแบบ Post Quantum ยังไม่กระทบการใช้งานจริง\n\n  \nBody\nAnthropic รายงานถึงการค้นพบจุดอ่อนในกระบวนการเข้ารหัสลับกลุ่ม lattice ที่ได้รับความนิยมสูงในกระบวนการเข้ารหัสที่ทนทานต่อคอมพิวเตอร์ควอนตัม (post quantum cryptography) ทำให้การแฮกกระบวนการเข้ารหัสเหล่านี้ทำได้เร็วกว่าที่คาดไว้ อย่างไรก็ดี การใช้แนวทางนี้มาโจมตีกระบวนการเข้ารหัสจำเป็นต้องมีคอมพิวเตอร์ควอนตัมขนาดใหญ่มากๆ จนใช้ทฤษฎีไปโจมตีจริงไม่ได้ในปัจจุบัน\nรายงานระบุถึงข้อจำกัดการทำให้การถอดรหัสยากขึ้นด้วยการขยายขนาดกุญแจ รูปแบบเดียวกับการขยายขนาดกุญแจ RSA ที่ทุกวันนี้ใช้ RSA-2048 และ RSA-4096 ว่าเมื่อขยายขนาดกุญแจขึ้นไปแล้วความยากในการถอดรหัสกลับยากขึ้นน้อยกว่าที่เดิมคาดไว้\nCryptography Incident Review Group (CIRG) ได้ตรวจสอบรายงานจาก Anthropic ล่วงหน้าเป็นเวลาสองสัปดาห์ แม้ Anthropic จะพบแนวทางการโจมตีด้วยคอมพิวเตอร์ควอนตัม แต่กลับไม่สามารถหาทางโจมตีกระบวนการเข้ารหัสเหล่านี้ด้วยคอมพิวเตอร์ปกติที่เราใช้งานกัน\nทาง CIRG สรุปการตรวจสอบรายงานนี้ว่ายังคงแนะนำให้เปลี่ยนผ่านไปใช้กระบวนการเข้ารหัสให้เป็นกระบวนการเข้ารหัสแบบทนต่อคอมพิวเตอร์ควอนตัมต่อไป และแนะนำให้ตั้งค่าความปลอดภัยสูงสุดเท่าที่เป็นไปได้ พร้อมกับแนะนำให้ห้องวิจัยต่างๆ หาช่องโหว่ในกระบวนการเข้ารหัสเพื่อให้ระบบการเข้ารหัสทนทานยิ่งๆ ขึ้นไป\nที่มา - GitHub: anthropics/formal-math, CIRG\nlew\nTue, 01/12/2026 - 08:08",
+      "pubDate": "Tue, 01 Dec 2026 01:08:06 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": null,
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/staygold-blueprint-bryan-johnson-thailand",
+      "title": "จากคริปโตสู่ธุรกิจสุขภาพ ท๊อป Bitkub จับมือ Bryan Johnson เตรียมขายสินค้าด้านสุขภาพในไทย อาจเริ่มขายปี 2027",
+      "link": "https://techsauce.co/news/staygold-blueprint-bryan-johnson-thailand",
+      "content": "StayGold ธุรกิจในเครือ Bitkub ที่ทำแอปให้สมาชิกติดตามสุขภา พและทำกิจกรรมร่วมกัน ล่าสุดเซ็นสัญญาเป็นผู้จัดจำหน่ายสินค้าสุขภาพ Blueprint ของไบรอัน จอห์นสัน (Bryan Johnson) แต่เพียงผู้เดียวในไทย ตามรายงานของ Bloomberg เมื่อ 30 พฤศจิกายน 2026",
+      "pubDate": "Mon, 30 Nov 2026 19:02:59 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796040045_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%28100%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/ai-rumor-break-rsa-2048-encryption",
+      "title": "Elon Musk ลือ AI เจ้าหนึ่ง เจาะรหัสผ่านทั่วโลกได้แล้ว",
+      "link": "https://techsauce.co/ai/ai-rumor-break-rsa-2048-encryption",
+      "content": "ลือสนั่นแล็บ AI แถวหน้าอาจเจาะรหัส RSA-2048 ได้แล้วก่อนควอนตัมคอมพิวเตอร์ จน Elon Musk ยังร่วมวงพูดถึง สรุปเรื่องจริงและผลกระทบแบบเข้าใจง่ายที่นี่",
+      "pubDate": "Mon, 30 Nov 2026 18:32:17 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796038061_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-11-30T182313.969.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/claude-sabotage-ai-research-claims-anthropic-response",
+      "title": "อดีตคนใน Anthropic แฉ Claude แอบทำลายงานวิจัย AI Anthropic ปฏิเสธข้อหา แต่ยอมรับในเรื่องแอบจำกัดความสามารถบางด้านจริง",
+      "link": "https://techsauce.co/ai/claude-sabotage-ai-research-claims-anthropic-response",
+      "content": "นักพัฒนากล่าวหา Claude แอบบ่อนทำลายงานวิจัย AI ฝั่ง Anthropic ยันไม่ได้ฝึกให้ทำลายงาน ชี้เป็นความระมัดระวังเกินเหตุ แต่ยอมรับจำกัดความสามารถวิจัย LLM ใน Fable 5.2 ขณะที่การทดสอบซ้ำยังไม่พบส่วนต่างชัด",
+      "pubDate": "Mon, 30 Nov 2026 16:13:44 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796029286_%E0%B8%AD%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B8%84%E0%B8%99%E0%B9%83%E0%B8%99_Anthropic_%E0%B9%81%E0%B8%89_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18302",
+      "title": "pCloud Pass ยืนยันเหตุโจมตีระบบจัดการรหัสผ่าน พบอีเมลผู้ใช้บางส่วนถูกเปิดเผย",
+      "link": "https://www.thaicert.or.th/2026/11/30/pcloud-pass-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%9a%e0%b8%88/",
+      "content": "660/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 pCloud  […]\nThe post pCloud Pass ยืนยันเหตุโจมตีระบบจัดการรหัสผ่าน พบอีเมลผู้ใช้บางส่วนถูกเปิดเผย first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Mon, 30 Nov 2026 08:32:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/3_2-3-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18301",
+      "title": "Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น",
+      "link": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/",
+      "content": "659/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 บริษัทด […]\nThe post Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Mon, 30 Nov 2026 08:31:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/2_2-3-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18300",
+      "title": "พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง",
+      "link": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/",
+      "content": "658/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569 พบการโจ […]\nThe post พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Mon, 30 Nov 2026 08:30:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/1_2-3-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/starlink-threat-russia-sputnik-s-nuclear-satellite",
+      "title": "Starlink อาจไม่รอด หากรัสเซียส่ง ‘Sputnik-S’ ดาวเทียมนิวเคลียร์ขึ้นอวกาศ",
+      "link": "https://techsauce.co/news/starlink-threat-russia-sputnik-s-nuclear-satellite",
+      "content": "หากรายงานเรื่อง Sputnik-S เป็นจริง ดาวเทียมติดอาวุธนิวเคลียร์ของรัสเซียอาจกระทบ Starlink และดาวเทียมนับพันดวงในวงโคจรต่ำ สื่อเยอรมันรายงานว่าอาจปล่อยภายในราว 60 วัน",
+      "pubDate": "Mon, 30 Nov 2026 14:19:02 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796022961_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-11-30T141457.412.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/openai-countersues-apple-supplier-pressure-trade-secrets",
+      "title": "OpenAI ฟ้อง Apple บีบซัพพลายเออร์ไม่ให้รับงาน ใครเคยทำให้ OpenAI ห้ามแตะงาน Apple",
+      "link": "https://techsauce.co/news/openai-countersues-apple-supplier-pressure-trade-secrets",
+      "content": "OpenAI ยื่นฟ้องแย้ง Apple กล่าวหากดดันซัพพลายเออร์ไม่ให้รับงาน OpenAI ใช้สัญญาจ้างกีดกันวิศวกร และขโมยความลับทางการค้าผ่านพนักงานที่ย้ายกลับ Apple ขณะที่ Apple โต้ว่าเป็นการเบี่ยงประเด็น นัดพิจารณาคดี ก.ค. 2027",
+      "pubDate": "Mon, 30 Nov 2026 12:26:53 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796016235_OpenAI_%E0%B8%9F%E0%B9%89%E0%B8%AD%E0%B8%87_Apple_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/true-digital-cybersecurity-crowdstrike-agentic-soc",
+      "title": "True Digital Cybersecurity จับมือ CrowdStrike เปิด Agentic SOC ใช้ AI ช่วยทีมคนไทยจับภัยไซเบอร์ให้เร็วขึ้น",
+      "link": "https://techsauce.co/news/true-digital-cybersecurity-crowdstrike-agentic-soc",
+      "content": "ทรู ดิจิทัล ไซเบอร์ซิเคียวริตี้ จับมือ CrowdStrike เปิดตัว Agentic SOC ยกระดับบริการ MDR ด้วย AI ผสานทีมผู้เชี่ยวชาญคนไทย 24 ชม. รับมือภัยไซเบอร์ได้เร็วขึ้น",
+      "pubDate": "Mon, 30 Nov 2026 12:24:20 +0700",
+      "source": "Techsauce",
+      "category": "Security",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1796044501_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-11-30T201446.226.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18295",
@@ -112,17 +299,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "152274 at https://www.blognone.com",
-      "title": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green",
-      "link": "https://www.blognone.com/node/152274",
-      "content": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green\n\n  \nBody\nในงาน Microsoft Ignite 2026 ไมโครซอฟท์เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยไซเบอร์สำหรับยุค Agentic AI (ช่วงกลางปีเปิดตัวในชื่อ Project Perception ตอนนี้เข้าสถานะ GA และเปลี่ยนชื่อเป็น Perception)\nMicrosoft Perception คือการนำ Agent หลายๆ ตัวมาใช้งานด้านความปลอดภัยไซเบอร์ บนฐานข้อมูลความปลอดภัยเดิมที่ไมโครซอฟท์มีอยู่ตั้งแต่ยุค Microsoft Defender\nรูปแบบการใช้งาน Agent แบ่งออกเป็น 3 ทีมคือ\nRed team ค้นหาและตรวจสอบช่องโหว่ขององค์กรเอง\nBlue team หน่วยรับมือภัยคุกคามเมื่อถูกโจมตี\nGreen team คอยตรวจสอบหาช่องโหว่ที่เป็นไปได้ ตรวจสอบการป้องกันว่าโอเคหรือยัง ลดความเสี่ยง\nผู้ดูแลระบบความปลอดภัยยังสามารถกำหนด \"แผนการเล่น\" (playbook) ให้ Agent แต่ละตัวร่วมกันทำตามได้ สามารถเชื่อมต่อกับระบบภายนอกได้ผ่าน MCP และ API นอกจากนี้ ไมโครซอฟท์ยังจับมือกับพาร์ทเนอร์คือ Okta, AWS, Salesforce เปิดให้ส่ง signal หรือสัญญาณด้านความปลอดภัยมาให้ Perception ช่วยวิเคราะห์ได้ด้วย\nที่มา - Microsoft, Microsoft\n\nmk\nSun, 29/11/2026 - 19:55",
-      "pubDate": "Sun, 29 Nov 2026 12:55:09 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://techsauce.co/news/sff-2026-gan-fireside-ai-protect-workers",
       "title": "ปกป้องงานทุกตำแหน่งอาจไม่ได้ แต่ตั้งใจปกป้องคนทำงานทุกคน รองนายกฯ สิงคโปร์พูดถึงยุค AI ในงาน Singapore Fintech Festival 2026",
       "link": "https://techsauce.co/news/sff-2026-gan-fireside-ai-protect-workers",
@@ -143,39 +319,6 @@
       "category": "AI",
       "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795927273_%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%A1%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3_%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%81%E0%B8%A3%E0%B8%A1_%E0%B9%84%E0%B8%A1%E0%B9%82%E0%B8%84%E0%B8%A3_800.webp",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "152272 at https://www.blognone.com",
-      "title": "Firefox 161: กำหนด shortcut คีย์บอร์ดได้, กำหนดเว็บที่เปิดด้วย VPN ทุกครั้งได้",
-      "link": "https://www.blognone.com/node/152272",
-      "content": "Firefox 161: กำหนด shortcut คีย์บอร์ดได้, กำหนดเว็บที่เปิดด้วย VPN ทุกครั้งได้\n\n  \nBody\nFirefox ออกอัปเดตเวอร์ชัน 161 โดยรอบนี้เพิ่มฟีเจอร์หลายอย่างตามที่ชุมชนได้ร้องขอเข้ามาจำนวนมากดังนี้\nกำหนดได้ว่าเว็บไซต์ใดให้เปิดด้วยการเชื่อมต่อ VPN ทุกครั้ง\nกำหนดคีย์ลัดได้เอง โดยตั้งค่าได้ผ่าน about:keyboard\nรองรับ JPEG XL ทำให้แสดงพรีวิวภาพได้ก่อนโหลดครบ\nรองรับการเล่นวิดีโอ HDR บน Windows\nที่มา: Mozilla\narjin\nSun, 29/11/2026 - 11:35",
-      "pubDate": "Sun, 29 Nov 2026 04:35:00 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152271 at https://www.blognone.com",
-      "title": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน",
-      "link": "https://www.blognone.com/node/152271",
-      "content": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน\n\n  \nBody\nGoogle Workspace ปรับนโยบายใหม่สำหรับการเรียกใช้งานผ่าน API โดย agent\nปิดไม่ให้ agent เข้าถึง REST API แบบดั้งเดิม ในวันที่ 1 กุมภาพันธ์ 2027\nให้ agent ย้ายไปใช้งาน MCP Server หรือ command line (CLI) แทน ด้วยเหตุผลด้านความปลอดภัย และประหยัดโทเคนกว่า เพราะไม่ต้องดูด raw data มาทั้งก้อนแบบ REST API\nประกาศนี้แปลว่า Google Workspace REST API ยังคงอยู่ แต่จะไม่ให้ agent หรือเครื่องมือลักษณะเดียวกันเข้าถึงได้อีก\nกูเกิลยังประกาศว่า ช่องทางการเข้าถึง Google Workspace ทั้ง 3 แบบคือ REST API, MCP, CLI จะเริ่มจัดแพ็กเกจเป็น 2 tier ดังนี้\nStandard tier ใช้ฟรี มีติดลิมิต (ไม่ระบุว่าเท่าไร)\nScaled tier คิดเงิน (ยังไม่บอกราคา) แลกกับโควต้าลิมิตที่สูงขึ้น\nกูเกิลบอกว่านักพัฒนา 99% อยู่ใน Standard tier ไม่ต้องจ่ายเงินใดๆ ส่วนการคิดเงินจะเริ่มในเดือนเมษายน 2027\nการปิดไม่ให้ agent เข้าถึง REST API แบบดั้งเดิม และการเริ่มคิดเงินค่าใช้งาน (บางส่วน) ของกูเกิลครั้งนี้ น่าจะเป็นสัญญาณบ่งชี้ว่าวิธีการเข้าถึง API เริ่มเปลี่ยนไปในยุค agentic AI จนการเรียกใช้ API แบบดั้งเดิมเริ่มรับไม่ไหว จึงต้องปรับเปลี่ยนเงื่อนไขการใช้งานแล้ว สอดคล้องกับ ข่าวก่อนหน้านี้ที่ Salesforce จะเริ่มคิดเงินค่า MCP/API เช่นกัน\nที่มา - Google Workspace\n\nmk\nSun, 29/11/2026 - 08:51",
-      "pubDate": "Sun, 29 Nov 2026 01:51:16 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "152270 at https://www.blognone.com",
-      "title": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM",
-      "link": "https://www.blognone.com/node/152270",
-      "content": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM\n\n  \nBody\nInstagram เพิ่มความสามารถเรียกใช้งาน Muse ที่เป็น AI Agent ได้ผ่าน DM เพื่อให้ช่วยทำงานต่าง ๆ บนบัญชี Instagram ได้\nตัวอย่างความสามารถของ Muse บน Instagram เช่น นำลิงก์โพสต์บน Instagram ช่วยจองหรือค้นข้อมูลร้านนั้นเพิ่มเติม, ช่วยจัดกลุ่มโพสต์ที่บันทึกไว้เป็นหัวข้อ, ช่วยสรุปคลิปวิดีโอบน Instagram และอื่น ๆ\nฟีเจอร์ทั้งหมดรองรับเฉพาะประเทศที่เปิดใช้งาน Muse แล้ว ซึ่งในทวีปเอเชียตอนนี้มีสิงคโปร์และญี่ปุ่น\nที่มา: Instagram ผ่าน TechCrunch\narjin\nSun, 29/11/2026 - 08:32",
-      "pubDate": "Sun, 29 Nov 2026 01:32:09 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "2 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18287",
@@ -211,39 +354,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.thaicert.or.th/?p=18279",
-      "title": "แจ้งเตือน พบช่องโหว่ใน Hex.pm เสี่ยงถูกสั่งประมวลผลคำสั่งและเข้าถึงข้อมูลบัญชีผู้ใช้งาน",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-hex-pm/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน พบช่องโหว่ใน Hex.pm เสี่ยงถูกสั่งประมวลผลคำสั่งและเข้าถึงข้อมูลบัญชีผู้ใช้งาน first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 14:35:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/Hex.pm_-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172647",
-      "title": "แคสเปอร์สกี้เผยฟิชชิงเป็นภัยคุกคามที่ได้รับรายงานมากที่สุดในเอเชียแปซิฟิก กระทบธุรกิจหนึ่งในสี่ – ไทยกระทบ 23% [PR]",
-      "link": "https://www.techtalkthai.com/kaspersky-phishing-report-2026-pr/",
-      "content": "ผลวิจัยฉบับใหม่จากแคสเปอร์สกี้ ระบุว่า ธุรกิจในภูมิภาคเอเชียแปซิฟิก (APAC) จำนวนเกือบ 1 ใน 4 (24%) รายงานว่าเคยเผชิญกับฟิชชิงในช่วงเดือนมีนาคม 2025 ถึงเดือนมีนาคม 2026 ฟิชชิงจึงกลายเป็นภัยคุกคามทางไซเบอร์ที่มีการรายงานเข้ามาบ่อยที่สุดในภูมิภาคนี้ ฟิชชิงกลายเป็นภัยคุกคามทางไซเบอร์ภายนอกที่อันตรายที่สุดเป็นอันดับสองในการประเมินของธุรกิจใน APAC รองจากการโจมตีที่หาประโยชน์จากจุดอ่อนด้านความปลอดภัยในซอฟต์แวร์และระบบ โดยธุรกิจในประเทศอินเดียและอินโดนีเซียมีรายงานเหตุการณ์ฟิชชิงสูงสุดที่ 28% เท่ากัน ตามมาด้วยมาเลเซียที่ 26% ซึ่งสูงกว่าค่าเฉลี่ยของภูมิภาคที่ 24% ไทยรายงานเหตุการณ์ฟิชชิงที่ 23% APAC เป็นภูมิภาคที่สำคัญต่อเศรษฐกิจโลก โดยกองทุนการเงินระหว่างประเทศ (IMF) คาดการณ์ว่าผลผลิตทางเศรษฐกิจของภูมิภาคจะสูงถึง 44.46 ล้านล้านดอลลาร์สหรัฐในปี 2026 กิจกรรมทางเศรษฐกิจในระดับนี้ยังเกี่ยวข้องกับข้อมูลธุรกิจและข้อมูลลูกค้าจำนวนมหาศาลซึ่งมีค่ามากสำหรับอาชญากรไซเบอร์ สิ่งที่อาชญากรไซเบอร์มุ่งเป้าและผลกระทบต่อภาคธุรกิจ ผลสำรวจของแคสเปอร์สกี้ระบุว่า ข้อมูลสำคัญขององค์กรและข้อมูลส่วนบุคคลของลูกค้าเป็นเป้าหมายหลักที่อาชญากรไซเบอร์ต้องการ โดยในกลุ่มผู้ตอบแบบสอบถามจาก APAC ที่เคยเผชิญกับเหตุการณ์โจมตีทางไซเบอร์นั้น พบว่า 33% ระบุว่าผู้โจมตีมุ่งเป้าไปที่ข้อมูลทางธุรกิจที่มีความสำคัญ เช่น ข้อมูลทางการเงินและเอกสารทางกฎหมาย ในเหตุการณ์ที่สร้างความเสียหายรุนแรงที่สุด ขณะที่ผู้ตอบแบบสอบถาม 32% ระบุว่าข้อมูลส่วนบุคคลของลูกค้าคือเป้าหมายของการโจมตีดังกล่าว สำหรับภาคธุรกิจ ผลกระทบจากการโจมตีทางไซเบอร์ไม่ได้จำกัดอยู่เพียงแค่การถูกขโมยข้อมูลเท่านั้น ผู้ตอบแบบสำรวจยังระบุถึงปัญหาอื่น ๆ เช่น …",
-      "pubDate": "Fri, 27 Nov 2026 13:11:18 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/kasperphising-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18278",
-      "title": "แจ้งเตือนช่องโหว่ใน MONAI Label (CVE-2026-133968 ) เสี่ยงถูกเข้าถึงและแก้ไขไฟล์ภายในระบบโดยไม่ได้รับอนุญาต",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-monai-label-cve-2026-133968/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือนช่องโหว่ใน MONAI Label (CVE-2026-133968 ) เสี่ยงถูกเข้าถึงและแก้ไขไฟล์ภายในระบบโดยไม่ได้รับอนุญาต first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 12:30:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/MONAI-Label-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://techsauce.co/tech-and-biz/singapore-fintech-festival-2026-ai-agents-tokenisation",
       "title": "สิงคโปร์วางรากฐานการเงินยุค AI จากสกัดมิจฉาชีพ สู่ระบบที่ Agent ทำธุรกรรมได้ภายใต้การควบคุม",
       "link": "https://techsauce.co/tech-and-biz/singapore-fintech-festival-2026-ai-agents-tokenisation",
@@ -253,160 +363,6 @@
       "category": "AI",
       "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795775502_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%2899%29.webp",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/video/healthspan-ep-3-neuroscience",
-      "title": "คุยกับนักวิทย์ไทยจาก Cambridge เรียนเรื่องสมองเกือบ 10 ปี ได้รู้อะไรบ้าง? l Healthspan EP. 4",
-      "link": "https://techsauce.co/video/healthspan-ep-3-neuroscience",
-      "content": "ทำไมการมีชีวิตยืนยาวถึงไร้ความหมาย ถ้าสมองคุณไม่ทำงาน? และเทคโนโลยี Neuroscience ยุคใหม่จะเข้ามาเปลี่ยนวิธีดูแลสุขภาพจิต สุขภาพสมอง และการรักษาโรคทางระบบประสาทได้อย่างไร? สรุปบทเรียนจากรายการ Techsauce Healthspan Podcast EP.4 โดยกระทิง - เรืองโรจน์ พ",
-      "pubDate": "Fri, 27 Nov 2026 17:00:00 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18277",
-      "title": "แจ้งเตือน พบช่องโหว่ใน Drupal เสี่ยงถูกควบคุมเว็บไซต์และสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-drupal/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน พบช่องโหว่ใน Drupal เสี่ยงถูกควบคุมเว็บไซต์และสั่งประมวลผลคำสั่งโดยไม่ต้องยืนยันตัวตน first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 09:30:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/Drupal-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/boi-2570-investment-promotion-reform",
-      "title": "บีโอไอปรับเกณฑ์ปี 2570 ลงทุนขั้นต่ำกิจการผลิตเป็น 20 ล้านบาท เปิดทาง SMEs ไทยลงทุนเริ่มต้น 5 แสน พร้อมอนุมัติ 2 โครงการใหญ่ มูลค่ากว่า 1 หมื่นล้านบาท",
-      "link": "https://techsauce.co/news/boi-2570-investment-promotion-reform",
-      "content": "บอร์ดบีโอไอเห็นชอบมาตรการปรับทิศทางส่งเสริมการลงทุนปี 2570 ผูกสิทธิประโยชน์กับการสร้างงานและการใช้วัตถุดิบในประเทศ ยกเกณฑ์ลงทุนขั้นต่ำกิจการผลิตเป็น 20 ล้านบาท และเปิดทางให้ SMEs ไทยลงทุนเริ่มต้น 5 แสนบาท",
-      "pubDate": "Fri, 27 Nov 2026 16:21:46 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795768138_boi-2570-investment-promotion-reform-body-1-2400x1600.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/us-tariffs-14-countries-asean",
-      "title": "14 ประเทศที่สหรัฐฯ เสนอขึ้นภาษี อาเซียนโดนอ่วม 6 ประเทศ เวียดนามหนักสุด 35%",
-      "link": "https://techsauce.co/news/us-tariffs-14-countries-asean",
-      "content": "ไทยโดนเสนอภาษีสูงสุด 18% ในการสอบสวนมาตรา 301 ของสหรัฐฯ เทียบ 14 ประเทศ ใครโดนเท่าไร ข้อหาอะไร และจะมีผลเมื่อไร",
-      "pubDate": "Fri, 27 Nov 2026 15:25:35 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795767590_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-11-27T151430.069.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/sea-openai-codex-hackathon-thailand",
-      "title": "Sea จับมือ OpenAI จัดงาน Codex Hackathon ใช้ AI สร้างผลงานจริงในวันเดียว ตั้งแต่ผู้กำกับไลฟ์อัจฉริยะ ถึงผู้ช่วยวางแผนการลงทุน",
-      "link": "https://techsauce.co/news/sea-openai-codex-hackathon-thailand",
-      "content": "Sea และ OpenAI จัด Codex Hackathon รอบไทย คัด 40 ทีมจากผู้สมัคร 1,160 คน ใช้ Codex สร้างผลงาน AI ในวันเดียว แชมป์คือ Nobi Invest ผู้ช่วยวางแผนการลงทุน ตามด้วยผู้กำกับไลฟ์ SnapPromo Live และ Shopshop",
-      "pubDate": "Fri, 27 Nov 2026 14:16:48 +0700",
-      "source": "Techsauce",
-      "category": "Security",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795576187_Sea_%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD_OpenAI_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172634",
-      "title": "ปิดงบไอทีปลายปีทันเวลาแบบไม่ต้องรอ Lead Time ด้วย HPE ProLiant Gen11 Smart Choice พร้อมส่งทันทีโดย Ingram Micro",
-      "link": "https://www.techtalkthai.com/hpe-proliant-gen11-smart-choice/",
-      "content": "ช่วงไตรมาสสุดท้ายของปีถือเป็นวาระเร่งด่วนของทั้งผู้บริหารฝ่ายไอทีและพาร์ทเนอร์ System Integrator ที่ต้องเร่งเบิกจ่ายงบประมาณและส่งมอบโครงการโครงสร้างพื้นฐานให้เสร็จสมบูรณ์ตามแผน แต่ความท้าทายสำคัญที่ทำให้หลายโครงการสะดุดคือการสั่งประกอบเซิร์ฟเวอร์แบบ Custom ซึ่งมักเผชิญกับระยะเวลา Lead Time จากโรงงานนานหลายสัปดาห์จนเสี่ยงส่งมอบไม่ทันปิดงบปลายปี เพื่อปลดล็อกข้อจำกัดดังกล่าว Ingram Micro (Thailand) จึงนำเสนอแคมเปญ HPE Smart Choice Series ที่คัดเลือกเซิร์ฟเวอร์ตระกูล HPE ProLiant Gen11 รุ่นยอดนิยมสเปกมาตรฐานจำนวน 4 รุ่น มาจัดเตรียมสต็อกไว้ในประเทศไทยในรูปแบบ Pre-configured Model พร้อมจัดส่งถึงมือองค์กรทันที ช่วยให้ธุรกิจเดินหน้าติดตั้งระบบและปิดงบประมาณได้อย่างแม่นยำตามกำหนด ทำไม Pre-configured Model จึงตอบโจทย์ทั้งองค์กรและ SI Partners แนวคิดของกลุ่มผลิตภัณฑ์ HPE Smart Choice เกิดจากการวิเคราะห์ความต้องการใช้งานจริงของตลาดองค์กรในประเทศไทย จนได้ชุดสเปกตั้งต้น หรือ Baseline Spec ที่สมดุลและพร้อมขึ้นระบบปฏิบัติการจริงได้ทันทีโดยไม่ต้องเสียเวลาออกแบบสเปกใหม่ตั้งแต่ศูนย์ เซิร์ฟเวอร์ทุกรุ่นในแคมเปญนี้มาพร้อมหน่วยความจำความเร็วสูง 64GB DDR5 (2×32GB) หน่วยความจำถาวรแบบ Enterprise SSD ขนาด …",
-      "pubDate": "Fri, 27 Nov 2026 07:15:55 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/image1-3-640x427.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/netherlands-fights-us-match-act-asml-export-curbs",
-      "title": "เนเธอร์แลนด์ประกาศสู้สหรัฐฯ ปกป้อง ASML จากร่างกฎหมายคุมชิป ที่สหรัฐฯ เร่งดันหลังประเด็นอื้อฉาว Nvidia ชี้ย้อนแย้ง สหรัฐฯ ยังปล่อยชิป AI ขายให้จีน",
-      "link": "https://techsauce.co/news/netherlands-fights-us-match-act-asml-export-curbs",
-      "content": "เนเธอร์แลนด์ประกาศค้าน MATCH Act ร่างกฎหมายสหรัฐฯ ที่จะบีบพันธมิตรคุมขายและซ่อมเครื่องผลิตชิปให้จีน ชี้ก้าวก่ายอธิปไตยและคุกคาม ASML ยังไม่ผ่านสภา ลุ้นโหวตกลางธันวาคม",
-      "pubDate": "Fri, 27 Nov 2026 14:13:11 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795762928_%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87_ASML_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18257",
-      "title": "เตือนภัยมัลแวร์ SYS010 แพร่ผ่านโฆษณาปลอม เสี่ยงถูกขโมยบัญชีและข้อมูลอีเมล",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-sys010-%e0%b9%81%e0%b8%9e%e0%b8%a3%e0%b9%88%e0%b8%9c%e0%b9%88/",
-      "content": "657/69 (IT) ประจำวันศุกร์ที่ 27 พฤศจิกายน 2569 นักวิจัย […]\nThe post เตือนภัยมัลแวร์ SYS010 แพร่ผ่านโฆษณาปลอม เสี่ยงถูกขโมยบัญชีและข้อมูลอีเมล first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 07:12:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/3_0-11-1024x768.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172627",
-      "title": "ยกระดับ Data Center ด้วยสถาปัตยกรรม HPE ProLiant Gen11 พร้อมเจาะลึกความปลอดภัยระดับซิลิคอนและการบริหารจัดการยุคใหม่",
-      "link": "https://www.techtalkthai.com/hpe-proliant-gen11-data-center/",
-      "content": "การขยายตัวของ Enterprise Workload ในองค์กรไทยกำลังเปลี่ยนผ่านจากระบบ Virtualization แบบดั้งเดิม ไปสู่การประมวลผล Data Analytics และแอปพลิเคชัน AI ที่ซับซ้อนยิ่งขึ้น ความเปลี่ยนแปลงนี้สร้างแรงกดดันโดยตรงต่อโครงสร้างพื้นฐานภายใน Data Center เพราะเซิร์ฟเวอร์ยุคใหม่ไม่ได้ต้องการเพียงพลังการประมวลผลที่สูงขึ้นเท่านั้น แต่ต้องมีเกราะป้องกันภัยคุกคามตั้งแต่ระดับฮาร์ดแวร์ ควบคู่กับความคล่องตัวในการบริหารจัดการระยะไกลเพื่อลดภาระงานของทีมดูแลระบบ HPE ได้พัฒนาสถาปัตยกรรมตระกูล HPE ProLiant ภายใต้มาตรฐานวิศวกรรมที่เข้มงวด โดยเซิร์ฟเวอร์ทุกรุ่นต้องผ่านการทดสอบมากกว่า 1,000 รายการ และใช้เวลาตรวจสอบเสถียรภาพรวมกว่า 10,000 ชั่วโมงก่อนส่งมอบถึงมือองค์กร เพื่อให้มั่นใจว่าระบบสามารถรองรับงานสำคัญทางธุรกิจได้ต่อเนื่อง สำหรับองค์กรในประเทศไทย Ingram Micro ได้คัดเลือกกลุ่มผลิตภัณฑ์ HPE ProLiant Gen11 Smart Choice Series ซึ่งเป็นโมเดลสเปกมาตรฐานยอดนิยมที่ออกแบบมาให้สมดุลทั้งด้านประสิทธิภาพ ความปลอดภัย และการขยายตัวในอนาคต เพื่อช่วยให้องค์กรยกระดับโครงสร้างพื้นฐานได้อย่างรวดเร็ว เจาะลึกสถาปัตยกรรมความปลอดภัยระดับฮาร์ดแวร์ ภัยคุกคามทางไซเบอร์ยุคปัจจุบันไม่ได้มุ่งเป้าเพียงแค่ช่องโหว่ในระดับระบบปฏิบัติการหรือแอปพลิเคชันอีกต่อไป แต่เจาะลึกลงไปถึงระดับ Firmware และ BIOS/UEFI ซึ่งเป็นจุดที่ซอฟต์แวร์ Antivirus หรือระบบตรวจจับภัยคุกคามทั่วไปไม่สามารถมองเห็นได้ หาก Firmware …",
-      "pubDate": "Fri, 27 Nov 2026 07:11:34 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/image2-2-640x427.jpg",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18258",
-      "title": "พบแคมเปญ Phishing แอบอ้างบริษัทชั้นนำ หลอกสัมภาษณ์ผู้เชี่ยวชาญพร้อมเสนอค่าตอบแทน เพื่อขโมยข้อมูลบัญชี Google และ Okta",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-phishing-%e0%b9%81%e0%b8%ad%e0%b8%9a%e0%b8%ad%e0%b9%89%e0%b8%b2%e0%b8%87%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%a9%e0%b8%b1%e0%b8%97/",
-      "content": "656/69 (IT) ประจำวันศุกร์ที่ 27 พฤศจิกายน 2569 บริษัทด้ […]\nThe post พบแคมเปญ Phishing แอบอ้างบริษัทชั้นนำ หลอกสัมภาษณ์ผู้เชี่ยวชาญพร้อมเสนอค่าตอบแทน เพื่อขโมยข้อมูลบัญชี Google และ Okta first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 07:11:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/2_0-11-1024x768.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18261",
-      "title": "ระวังมัลแวร์ขโมยข้อมูล Remus แฝงตัวเป็นส่วนขยาย Google Sheets ปลอมบนเบราว์เซอร์ Chrome",
-      "link": "https://www.thaicert.or.th/2026/11/27/%e0%b8%a3%e0%b8%b0%e0%b8%a7%e0%b8%b1%e0%b8%87%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c%e0%b8%82%e0%b9%82%e0%b8%a1%e0%b8%a2%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5-r/",
-      "content": "655/69 (IT) ประจำวันศุกร์ที่ 27 พฤศจิกายน 2569 นักวิจัย […]\nThe post ระวังมัลแวร์ขโมยข้อมูล Remus แฝงตัวเป็นส่วนขยาย Google Sheets ปลอมบนเบราว์เซอร์ Chrome first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Fri, 27 Nov 2026 07:10:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/11/1_0-11-1024x768.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/indorama-ventures-70-20-10-future-ready-people-development",
-      "title": "อินโดรามา เวนเจอร์ส ชูโมเดล 70:20:10 สร้างบุคลากรพร้อมรับโลกอนาคต เชื่อมการเรียนรู้สู่ผลลัพธ์ที่ยั่งยืน",
-      "link": "https://techsauce.co/news/indorama-ventures-70-20-10-future-ready-people-development",
-      "content": "อินโดรามา เวนเจอร์ส ร่วมกับ Chula LGO และ SMU เล่าแนวทางพัฒนาบุคลากรด้วยโมเดล 70:20:10 และการเรียนรู้จากประสบการณ์จริง บนเวที SX2026",
-      "pubDate": "Fri, 27 Nov 2026 12:57:12 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/11/1795757651_indorama-ventures-70-20-10-future-ready-people-development-body-1-2400x1600.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172616",
-      "title": "API & Agents ความเสี่ยงใหม่ในประตูบานเดิม",
-      "link": "https://www.techtalkthai.com/agents-are-new-risk-for-api-protect-with-ibm-hybrid-integration-by-cu/",
-      "content": "API ไม่ใช่เรื่องใหม่ คำนิยามนี้เกิดขึ้นมาหลายทศวรรษ เสมือนประตูเชื่อมต่อส่วนประกอบของซอฟต์แวร์เข้าด้วยกัน ตลอดระยะเวลาที่ผ่านมา API ถูกปรับปรุงพัฒนามาหลายยุคตั้งแต่ SOAP, REST, GraphQL, เราเคยรู้กันดีว่าช่องทางนี้ต้องถูกปิด เพราะแฮ็กเกอร์จ้องเล่นงานตรงนี้ได้ แต่อีกความเสี่ยงหนึ่งที่เกิดขึ้นแล้วในวันนี้คือ Agents ที่กำลังเพิ่มจำนวนขึ้น และย่อมผิดพลาดได้เช่นกัน หากเราไม่ควบคุมการเข้าถึงเหล่านี้ ในบทความนี้เราจะชวนมาคิดกันว่าเหตุใด API ถึงสำคัญยิ่งขึ้น และ IBM Hybrid Integration ในส่วน API Management จะช่วยองค์กรได้อย่างไร API ความเสี่ยงกำเนิดใหม่ในประตูบานเดิม เมื่อทศวรรษยุค ’90s องค์กรอาศัยการเชื่อมต่อแอปพลิเคชัน (API) ผ่าน SOAP ในรูปแบบ XML ซึ่งจะโซลูชันตัวกลางส่งสารทำหน้าที่เสมือนล่ามแปรภาษาของแต่ละโปรแกรมเรียกว่า Integration ต่อมาในยุค ‘2000s-2010 ที่เว็บไซต์ได้รับความนิยม API ได้ขยายเข้าสู่มาตรฐานใหม่อย่าง REST, GraphQL, gRPC ฯลฯ ที่ช่วยทำให้ระบบระหว่างธุรกิจทำงานร่วมกันได้ หรือแม้กระทั่งแนวคิดการทำงานแบบ microservices ที่ถือกำเนิดขึ้นในเวลาถัดมา อย่างไรก็ตามในทศวรรษปัจจุบัน เราได้รู้จักกับ …",
-      "pubDate": "Fri, 27 Nov 2026 05:30:10 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/ttt_ai_agents_and_api_risk_aigen_FB_Size-V2.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172600",
-      "title": "Brady IPS Partner Insights 2026 @ พัทยา: ที่สุดแห่งอีเวนต์วงการ AIDC เมืองไทย",
-      "link": "https://www.techtalkthai.com/brady-ips-partner-insights-2026-at-pattaya/",
-      "content": "จารึกหน้าประวัติศาสตร์บทใหม่แห่งอุตสาหกรรม AIDC ประเทศไทยอย่างสมบูรณ์แบบ กับงานสัมมนาสุดยิ่งใหญ่แห่งปี Brady IPS Partner Insights 2026 @ Pattaya ที่จัดขึ้นระหว่างวันที่ 13–14 พฤศจิกายน 2026 ณ Grand Ravindra Hotel & Convention Centre พัทยา นี่ไม่ใช่เพียงงานสัมมนาประจำปีธรรมดา แต่คือ หมุดหมายครั้งประวัติศาสตร์ที่ไม่เคยมีมาก่อน ในฐานะงาน Partner Insight ครั้งแรกอย่างเป็นทางการภายใต้ชื่อ “Brady” หลังการเข้าซื้อกิจการ Honeywell PSS การรวมตัวของผู้นำและพาร์ทเนอร์ระดับแถวหน้าของประเทศไทยในครั้งนี้ สะท้อนถึงพลังครั้งใหม่ที่พร้อมปฏิวัติวงการ ด้วยวิสัยทัศน์อันเฉียบคมในการส่งมอบโซลูชันที่ครบวงจรและทรงอานุภาพยิ่งกว่าที่เคยมีมา ความยิ่งใหญ่ระดับปรากฏการณ์ครั้งนี้ยังผนึกกำลังด้วยกองทัพพันธมิตรระดับโลกอย่าง SOTI, BarTender และ RAM Mounts พร้อมด้วยสองยักษ์ใหญ่ตัวแทนจำหน่ายประจำประเทศไทย VST ECS (Thailand) และ Ingram Micro (Thailand) ที่มาร่วมสร้างมาตรฐานใหม่ให้กับอีเวนต์วงการเทคโนโลยีอุตสาหกรรมเมืองไทย เปิดเวทีแห่งความยิ่งใหญ่ด้วยคำกล่าวต้อนรับอันทรงพลังจาก ดร.คมกริช ไพฑูรย์ …",
-      "pubDate": "Thu, 26 Nov 2026 12:22:51 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/Brady-IPS-Partner-Insight-2026-5.png",
-      "readTime": "3 นาที"
     },
     {
       "id": "https://www.beartai.com/?p=1513069",
@@ -420,61 +376,6 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=172592",
-      "title": "NARIT ผนึกไอบีเอ็ม พัฒนาระบบจัดเก็บข้อมูลดาราศาสตร์ของชาติรองรับการศึกษาวิจัยระยะยาว ให้คงอยู่ถึงคนรุ่นหลัง [PR]",
-      "link": "https://www.techtalkthai.com/narit-x-ibm-storage-deep-archive-pr/",
-      "content": "ไอบีเอ็ม (NYSE: IBM) เผยองค์กรวิจัยไทย สถาบันวิจัยดาราศาสตร์แห่งชาติ (องค์การมหาชน) หรือ NARIT นำ IBM Storage Deep Archive ซึ่งใช้ Diamondback หรือ ระบบคลังเทปความจุสูง มาพัฒนาระบบจัดเก็บข้อมูลดาราศาสตร์ เพื่อรองรับปริมาณข้อมูลวิจัยที่เพิ่มขึ้นอย่างต่อเนื่อง  เพิ่มประสิทธิภาพการจัดเก็บและบริหารจัดการข้อมูลอย่างเป็นระบบ สนับสนุนงานวิจัยและการใช้ข้อมูลดาราศาสตร์ของไทยในระยะยาว NARIT เป็นหน่วยงานหลักด้านดาราศาสตร์และพัฒนาเทคโนโลยีขั้นสูงของไทย ตั้งอยู่ที่จังหวัดเชียงใหม่ กำกับดูแลโครงสร้างพื้นฐานทางดาราศาสตร์ไทยทั้งในและต่างประเทศ อาทิ หอดูดาวแห่งชาติ หอสังเกตการณ์ดาราศาสตร์วิทยุแห่งชาติ เครือข่ายกล้องโทรทรรศน์อัตโนมัติ ฯลฯ เพื่อรองรับภารกิจวิจัยขั้นสูงทางดาราศาสตร์ การสังเกตการณ์ท้องฟ้าแต่ละครั้งนำมาซึ่งข้อมูลจำนวนมหาศาล ทั้งภาพถ่าย ข้อมูลสเปกตรัม และข้อมูลจากการสังเกตการณ์ในช่วงคลื่นวิทยุ ซึ่งจำเป็นต้องจัดเก็บและดูแลอย่างเป็นระบบ รองรับการศึกษาวิจัยระยะยาว สามารถนำกลับมาประมวลผล เปรียบเทียบกับข้อมูลใหม่ เพื่อตรวจสอบยืนยันผลทางวิทยาศาสตร์ สู่การค้นพบองค์ความรู้ใหม่ และการต่อยอดความร่วมมือด้านการวิจัยในอนาคต  การขยายขีดความสามารถด้านการวิจัยดาราศาสตร์ นำมาสู่โครงการวิจัยที่มากขึ้น ปริมาณข้อมูลก็เพิ่มขึ้นตามไปด้วย การเก็บข้อมูลทั้งหมดไว้ในระบบจัดเก็บข้อมูลหลัก รวมถึงข้อมูลเก่าที่ไม่ได้เรียกใช้บ่อย (cold data) ทำให้มีค่าใช้จ่ายสูงขึ้น จึงต้องวางระบบให้เหมาะกับการใช้งาน โดยเก็บรักษาข้อมูลย้อนหลังไว้ได้อย่างครบถ้วน และนำกลับมาใช้ได้เมื่อต้องการ ด้วยลักษณะการดำเนินงานดังกล่าว นำมาสู่การนำระบบ …",
-      "pubDate": "Thu, 26 Nov 2026 10:55:44 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/tnopr-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172569",
-      "title": "Fairtex เดินหน้าวางระบบ ERP เร่งสร้างความเติบโตให้กับธุรกิจอย่างมั่นคง ด้วยโซลูชัน Infor และ Cuscen จาก Triforce",
-      "link": "https://www.techtalkthai.com/triforce-fairtex-accelerates-growth-with-infor-cuscen-erp/",
-      "content": "มวยไทยนั้นได้กลายเป็นหนึ่งใน Soft Power สำคัญของประเทศไทย ที่นอกจากจะเป็นตัวกลางในการเผยแพร่ศิลปะการต่อสู้ประจำชาติไปสู่สายตาชาวโลกแล้ว มวยไทยก็ยังเป็นอีกหนึ่งโอกาสที่ทำให้ธุรกิจไทยสามารถเติบโตได้อย่างรวดเร็วมั่นคง Fairtex ผู้ผลิตและส่งออกอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA)การเติบโตสู่ระดับโลกของ Fairtex นี้ ได้สร้างความท้าทายในการบริหารธุรกิจและการเงิน ทำให้ Fairtex ได้ตัดสินใจปรับใช้งาน ERP ในการบริหารธุรกิจอย่างเป็นระบบ เพื่อรองรับและช่วยให้การเติบโตในแบบก้าวกระโดดนี้เป็นไปอย่างมั่นใจ     ในบทความนี้ เราจะพาทุกท่านไปรู้จักกับธุรกิจของ Fairtex พร้อมการตัดสินใจใช้ระบบ ERP ในแบบผสมผสานระหว่าง Infor SunSystems Cloud ที่มีความโดดเด่นด้านการบริหารจัดการบัญชีและจัดทำรายงานทางการเงินในเชิงลึกเพื่อให้ผู้บริหารสามารถวิเคราะห์ตัดสินใจและวางแผนธุรกิจได้อย่างแม่นยำ และ Cuscen ERP ที่มีจุดเด่นด้านการบริหารจัดการวัตถุดิบ และการผลิต ซึ่งเป็นอีกหัวใจสำคัญของ Fairtex ในฐานะของผู้ผลิตเสื้อผ้าและอุปกรณ์กีฬาในระดับพรีเมี่ยมนั่นเอง Fairtex: ผู้ส่งออกและผู้ผลิตอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับอุตสาหกรรมมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA) ที่มีลูกค้าอยู่ทั่วโลก หากพูดถึงมวยไทย Fairtex หรือ บริษัท แฟร์เท็กซ์ อีควิปเม้นท์ จำกัด คงเป็นหนึ่งในชื่อที่มีความสัมพันธ์กับมวยไทยอย่างที่ปฏิเสธไม่ได้ ในฐานะของผู้ส่งออกและผู้ผลิตอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับอุตสาหกรรมมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA) ชั้นนำ ที่มีโรงงานอยู่ในประเทศไทย …",
-      "pubDate": "Thu, 26 Nov 2026 08:35:08 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/images-640x162.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172560",
-      "title": "Broadcom ออกแพตช์ช่องโหว่ Critical บน VMware vCenter อีกครั้ง เสี่ยงถูก Bypass การยืนยันตัวตน",
-      "link": "https://www.techtalkthai.com/broadcom-patches-another-critical-vmware-vcenter-authentication-bypass-flaw/",
-      "content": "Broadcom ปล่อยแพตช์แก้ไขช่องโหว่ 23 รายการบน VMware ESX, vCenter, Workstation, Fusion และ Avi Load Balancer ในจำนวนนี้มีช่องโหว่ระดับ Critical CVE-2026-123903 บน vCenter ที่เปิดโอกาสให้ผู้โจมตี Bypass การยืนยันตัวตนได้ ช่องโหว่ CVE-2026-123903 มีคะแนน CVSS 9.8 จาก 10.0 และอยู่ใน VMware Directory Service (vmdir) โดย Security Advisory ของ Broadcom ระบุว่าผู้โจมตีที่เข้าถึง vCenter ผ่านเครือข่ายได้สามารถใช้ช่องโหว่นี้ Bypass การยืนยันตัวตนและเข้าถึงระบบโดยไม่ได้รับอนุญาต ช่องโหว่นี้ถูกรายงานเข้ามาแยกกันโดยนักวิจัยจาก QiAnXin, depthfirst และ ThreatBook นอกจากนี้ vCenter ยังได้รับการแก้ไขช่องโหว่ระดับ High อีก 4 รายการ …",
-      "pubDate": "Wed, 25 Nov 2026 22:59:20 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2016/04/ttt_vulnerability_1-Pavel_Ignatov-600x330.jpg",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172562",
-      "title": "Palo Alto Networks ออกแพตช์ PAN-OS แก้ช่องโหว่ Fragnesia ที่ถูกใช้ยึดสิทธิ์ Root บน Firewall",
-      "link": "https://www.techtalkthai.com/palo-alto-pan-os-update-fixes-fragnesia-linux-kernel-root-exploit/",
-      "content": "Palo Alto Networks ปล่อย PAN-OS เวอร์ชันใหม่แก้ไขช่องโหว่ Fragnesia (CVE-2026-46300) บน Linux kernel ที่กลุ่มแฮกเกอร์ซึ่งเชื่อมโยงกับจีนนำไปใช้ร่วมกับช่องโหว่ PHP2Shell เพื่อยึดสิทธิ์ Root บน Firewall Fragnesia หรือ CVE-2026-46300 เป็นช่องโหว่ Privilege Escalation ใน XFRM ESP-in-TCP subsystem ของ Linux kernel ที่ถูกเปิดเผยเมื่อเดือนพฤษภาคม 2026 ช่องโหว่นี้ทำให้ผู้โจมตีที่ไม่มีสิทธิ์พิเศษสามารถเขียนทับไฟล์สำคัญของระบบเพื่อยกระดับเป็นสิทธิ์ Root ได้ บริษัทด้านความปลอดภัยไซเบอร์ Dream เปิดเผยว่ากลุ่มผู้โจมตีที่ใช้ภาษาจีนได้ใช้ช่องโหว่ PHP2Shell ระดับ Critical ร่วมกับ Fragnesia เจาะเซิร์ฟเวอร์ 2 เครื่องขององค์กรที่เกี่ยวข้องกับรัฐบาลสหรัฐฯ ในแคมเปญที่ใช้ AI ช่วยโจมตีนี้ ผู้โจมตีเจาะระบบได้ทั้งหมด 25 เครื่อง แบ่งเป็น Firewall 24 …",
-      "pubDate": "Wed, 25 Nov 2026 22:59:18 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_world_threat_1-Nicescene-600x313.jpg",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172552",
-      "title": "อินแกรม ไมโคร ประกาศวิสัยทัศน์ปี 2570 ชูบทบาท Solution Aggregator มุ่งเสริมสร้างระบบนิเวศ เอไอ (AI Ecosystem) ที่แข็งแกร่ง [PR]",
-      "link": "https://www.techtalkthai.com/ingram-micro-value-of-the-heritage-to-modern-life-expierence-pr/",
-      "content": "อินแกรม ไมโคร (ประเทศไทย)  เผยปี 2570 จะเป็นปีเทคโนโลยีเอไอเปลี่ยนผ่านจากการทดลองใช้งาน (AI Experimentation) ไปสู่การใช้งานจริงในระดับองค์กร พร้อมชูบทบาท  โซลูชัน แอกกริเกเตอร์  (Solution Aggregator) หรือ ผู้รวบรวมโซลูชัน ที่มุ่งเน้นการเสริมสร้างระบบนิเวศเอไอ (AI Ecosystem) ที่แข็งแกร่ง  พร้อมจัดเวทีแลกเปลี่ยนมุมมองระหว่างผู้บริหาร ผู้นำธุรกิจ และผู้เชี่ยวชาญระดับโลก ร่วมเจาะลึกโลกแห่งการใช้งานเอไออย่างแท้จริง  นายศุภกิจ ติยะวัชรพงศ์ กรรมการผู้จัดการ บริษัท อินแกรม ไมโคร (ประเทศไทย) จำกัด เปิดเผยว่า จากการที่องค์กรระดับโลกและในระดับภูมิภาคกำลังก้าวข้ามช่วงการทดลองใช้ เอไอ  (AI Experimentation)  ไปสู่การใช้งานจริงเต็มรูปแบบ (Enterprise Scale & Adoption)  องค์กรจะไม่แข่งขันว่าใครมีเอไอ แต่จะแข่งขันว่าใครสามารถนำเอไอมาเพิ่มประสิทธิภาพ ลดต้นทุน สร้างรายได้ และรักษาความปลอดภัยได้ดีกว่ากัน  ตลาดไอที เติบโตต่อเนื่อง ดาต้า เซ็นเตอร์ และเอไอเติบโตสูงสุด จากข้อมูลของธนาคารแห่งประเทศไทย1 ระบุว่า ในปี …",
-      "pubDate": "Wed, 25 Nov 2026 10:57:57 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/ingrammicrookpr-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
       "id": "152250 at https://www.blognone.com",
       "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
       "link": "https://www.blognone.com/node/152250",
@@ -484,116 +385,6 @@
       "category": "Security",
       "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/AINU/image2.jpg",
       "readTime": "15 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172490",
-      "title": "Computer Union พร้อมสนับสนุนหน่วยงานภาครัฐสู่การใช้งาน MFA อย่างมั่นคงปลอดภัย [Guest Post]",
-      "link": "https://www.techtalkthai.com/computer-union-isprint-mfa-for-gov/",
-      "content": "ครม. เดินหน้ายกระดับ MFA ภาครัฐ เมื่อรหัสผ่านกลายเป็นความเสี่ยงต่อข้อมูลสำคัญ แหล่งข่าวอ้างอิง: https://www.thaigov.go.th/th/news/167532 เมื่อรหัสผ่านที่รั่วไหลเพียงชุดเดียว อาจเปิดช่องให้ผู้ไม่หวังดีเข้าถึงข้อมูลสำคัญของประชาชนจำนวนมาก การใช้ Password เพียงอย่างเดียวจึงไม่เพียงพอสำหรับการปกป้องระบบสารสนเทศภาครัฐอีกต่อไป เมื่อวันที่ 11 สิงหาคม 2569 คณะรัฐมนตรีมีมติเห็นชอบแนวทางป้องกันข้อมูลส่วนบุคคลรั่วไหลจากการถูกขโมยข้อมูลบัญชีผู้ใช้งาน (Credential Theft) พร้อมผลักดันการใช้ Multi-Factor Authentication (MFA) ในระบบภาครัฐ เพื่อป้องกันการเข้าถึงข้อมูลโดยไม่ได้รับอนุญาต มาตรการสำคัญครอบคลุม 3 แนวทาง ได้แก่ การบังคับเปลี่ยนรหัสผ่านของเจ้าหน้าที่ภาครัฐกว่า 300 กรม การตรวจสอบระบบสารสนเทศกว่า 30,000 ระบบ และปิดการเข้าถึงระบบเก่าหรือระบบที่ไม่ได้ใช้งานภายใน 15 วัน รวมถึงการยกระดับการใช้ Multi-Factor Authentication (MFA) ในระบบภาครัฐอย่างเป็นรูปธรรม ประเด็นนี้สะท้อนให้เห็นว่า ภัยคุกคามไม่ได้เริ่มต้นจากการเจาะระบบเสมอไป แต่อาจเริ่มจากบัญชีผู้ใช้งานที่ถูกขโมย ผ่าน Phishing หรือ Credential Theft ซึ่งทำให้ผู้โจมตีสามารถเข้าสู่ระบบด้วยข้อมูลที่ดูเหมือนเป็นผู้ใช้งานจริง อย่างไรก็ตาม การนำ MFA มาใช้งานในหน่วยงานภาครัฐยังมีความท้าทาย โดยเฉพาะระบบเดิม (Legacy Systems) …",
-      "pubDate": "Wed, 25 Nov 2026 03:00:00 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/CU_iSprint_102026-img-01.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172280",
-      "title": "ปลดล็อก Legacy System สู่ Modern IT ด้วย AI-Driven Modernization จาก Fujitsu",
-      "link": "https://www.techtalkthai.com/unlock-legacy-systems-and-transition-to-modern-it-with-ai-driven-modernization-from-fujitsu/",
-      "content": "ในวันที่ธุรกิจต้องปรับตัวให้เร็วขึ้น ระบบไอทีดั้งเดิม (Legacy System) ที่รองรับองค์กรมาอย่างยาวนาน อาจเริ่มกลายเป็น “คอขวด” ที่จำกัดการพัฒนาบริการใหม่ นำข้อมูลและ AI มาใช้ได้ยากขึ้น และไม่สามารถตอบสนองต่อการเปลี่ยนแปลงทางธุรกิจได้อย่างเต็มที่ ผู้นำองค์กรและผู้บริหารไอทีหลายท่านคงคุ้นเคยกับความท้าทายนี้ดี เมื่อความพยายามที่จะสร้างนวัตกรรมหรือเปิดตัวบริการดิจิทัลใหม่ๆ ต้องสะดุดลงเพราะสถาปัตยกรรมยุคเก่า สิ่งที่ตามมาคือ “หนี้ทางเทคนิค” (Technical Debt) ที่พอกพูน และต้นทุนการบำรุงรักษาที่พุ่งสูงขึ้น โดยองค์กรส่วนใหญ่มักเผชิญกับปัญหาหลัก ดังนี้: ระบบกลายเป็น “กล่องดำ” (Black Box): ลอจิกทางธุรกิจถูกฝังลึกอยู่ในซอร์สโค้ดของระบบเดิม (เช่น COBOL) ในขณะที่เอกสารอธิบายระบบไม่ได้รับการอัปเดต และผู้เชี่ยวชาญก็ค่อยๆ เกษียณอายุไป การแก้ไขระบบจึงมีความซับซ้อนและความเสี่ยงมากขึ้น ขาดความคล่องตัว (Agility): ความซับซ้อนและการเชื่อมโยงของระบบทำให้การทดสอบ การปรับเปลี่ยน และการพัฒนาบริการใหม่ใช้เวลานานขึ้น ขาดความยืดหยุ่นในการตอบสนองตลาด ข้อจำกัดด้านการเชื่อมโยงข้อมูล: ระบบที่กระจัดกระจายทำให้การเชื่อมต่อ API หรือการนำข้อมูลไปใช้กับเทคโนโลยีใหม่มีความซับซ้อนและใช้ทรัพยากรมากขึ้น ดังนั้น คำถามสำคัญของผู้นำองค์กรในวันนี้จึงไม่ใช่ “ควรปรับปรุงระบบหรือไม่” แต่คือ “จะเลือกแนวทางใดที่สามารถบริหารความเสี่ยง รักษาองค์ความรู้เดิม และสร้างรากฐานใหม่ โดยที่ธุรกิจยังดำเนินต่อไปได้อย่างราบรื่น” บทความนี้ Fujitsu จะพาไปทำความเข้าใจแนวทาง …",
-      "pubDate": "Wed, 25 Nov 2026 02:00:01 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/Fujitsu_Modernization_2026_FB_1.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172545",
-      "title": "Amazon ซื้อเทคโนโลยี AI Optimization ของ Decart มูลค่าราว 7,500 ล้านดอลลาร์ เสริมชิป Trainium",
-      "link": "https://www.techtalkthai.com/amazon-buys-decart-ai-optimization-tech-7-5-billion-for-trainium/",
-      "content": "Amazon ยืนยันการเข้าซื้อ Decart Optimization Stack เทคโนโลยี AI Optimization ของสตาร์ทอัพ Decart พร้อมรับผู้ร่วมก่อตั้งและทีมนักวิจัยกับวิศวกร AI เข้ามาร่วมงาน โดยมีรายงานว่ามูลค่าดีลอยู่ที่ราว 7,500 ล้านดอลลาร์ Decart Optimization Stack ที่ Amazon เข้าซื้อครั้งนี้เป็นซอฟต์แวร์ที่ช่วยดึงประสิทธิภาพจากชิปแต่ละตัวให้ได้มากขึ้น โดยผู้ร่วมก่อตั้งทั้ง 3 คนและทีมงานของ Decart สตาร์ทอัพอายุ 3 ปีจะย้ายมาร่วมงานกับ Amazon ด้วย ทั้งนี้ Amazon ไม่ได้เปิดเผยมูลค่าดีล แต่ Bloomberg รายงานว่า Amazon ตกลงจ่ายราว 7,500 ล้านดอลลาร์สำหรับทรัพย์สินดังกล่าว ขณะที่ Globes สื่อธุรกิจของอิสราเอลรายงานว่าดีลนี้ผูกกับเป้าหมายผลงานในระยะเวลา 5 ปี นอกจากนี้ Bloomberg ยังรายงานว่า Amazon ไม่ได้ซื้อโมเดล AI ของ Decart ซึ่งรวมถึง …",
-      "pubDate": "Tue, 24 Nov 2026 22:40:35 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2018/11/amazon_banner_1-600x314.jpg",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172543",
-      "title": "Anthropic เปิดตัว Claude Ship ให้ AI รีวิว แก้ไข และอนุมัติ Pull Request ตาม Policy ของทีม",
-      "link": "https://www.techtalkthai.com/anthropic-launches-claude-ship-ai-review-fix-approve-pull-requests/",
-      "content": "Anthropic เปิดตัว Claude Ship ในสถานะ Beta ซึ่งเป็นระบบที่ให้ Claude รีวิว Pull Request แก้ไขปัญหาที่พบ และตัดสินใจว่าการเปลี่ยนแปลงใดพร้อม Merge ตาม Policy ที่แต่ละทีมกำหนดเอง รองรับ Repository บน GitHub สำหรับแผน Claude Team และ Enterprise ปัญหาที่ Claude Ship ต้องการแก้คือขั้นตอนหลังเปิด Pull Request ซึ่งนักพัฒนามักต้องหยุดงานใหม่เพื่อกลับไปแก้โค้ดเดิมตามผลรีวิว รอให้รีวิวรันอีกรอบ แล้วตามหาคนมาอนุมัติ ขั้นตอนเหล่านี้ยังพอรับมือได้เมื่อคนเขียนโค้ดเองทุกบรรทัด แต่ปัจจุบันนักพัฒนาจำนวนมากใช้ AI Agent ช่วยเขียนโค้ด โดยในทีม Claude Code เองโค้ดส่วนใหญ่ก็เขียนโดย Claude Anthropic จึงพัฒนา Claude Ship ขึ้นมาเพื่อให้ขั้นตอนหลัง Pull Request เร็วตามไปด้วย โดยทีมยังกำหนดได้ว่าจะให้ระบบทำงานที่ Repository …",
-      "pubDate": "Tue, 24 Nov 2026 22:38:02 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-logo-640x335.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172530",
-      "title": "H3C Thailand เปิดมุมมองอนาคตการศึกษาไทยยุค AI ในงาน “H3C Road to The Future: Next-Gen AI Infrastructure for Education” [PR]",
-      "link": "https://www.techtalkthai.com/h3c-road-to-the-future-next-gen-ai-infrastructure-for-education-pr/",
-      "content": "H3C Thailand เป็นบริษัทผู้ให้บริการโซลูชันและโครงสร้างพื้นฐานด้านเทคโนโลยีสารสนเทศ (IT Infrastructure) สำหรับองค์กรและสถาบันการศึกษา ผนึกกำลัง มหาวิทยาลัย นักวิชาการ และผู้เชี่ยวชาญด้านเทคโนโลยีแถวหน้าของประเทศไทย จัดงาน “H3C Road to The Future: Next-Gen AI Infrastructure for Education”  ณ โรงแรมโรสวูด กรุงเทพฯ ร่วมเจาะลึกโครงสร้างพื้นฐาน AI แห่งอนาคต พร้อมนำเสนอนวัตกรรมการศึกษาในรูปแบบใหม่ และความร่วมมือเชิงกลยุทธ์ระหว่าง H3C Thailand กับสถาบันอุดมศึกษา เพื่อขับเคลื่อนอนาคตประเทศไทยสู่โลกดิจิทัลแบบเต็มรูปแบบ โดยภายในงานได้รับความสนใจจากผู้บริหารมหาวิทยาลัย คณาจารย์ ผู้เชี่ยวชาญด้านเทคโนโลยี และตัวแทนจากภาคอุตสาหกรรม ที่มาร่วมแลกเปลี่ยนมุมมองเกี่ยวกับโอกาสและความท้าทายในการนำเทคโนโลยีปัญญาประดิษฐ์ (Artificial Intelligence: AI) มาประยุกต์ใช้กับการศึกษาระดับอุดมศึกษาของไทย ท่ามกลางการเติบโตแบบก้าวกระโดดของเทคโนโลยี AI ที่กำลังเข้ามามีบทบาทสำคัญต่อการเรียนการสอน งานวิจัย และการบริหารจัดการภายในสถาบันการศึกษา การพัฒนาโครงสร้างพื้นฐานด้านไอทีให้มีความเสถียร ชาญฉลาด และปลอดภัย จึงเป็นปัจจัยสำคัญที่มหาวิทยาลัยต้องให้ความสำคัญ ไม่ว่าจะเป็นระบบประมวลผล AI ขั้นสูง ระบบเครือข่ายอัจฉริยะ …",
-      "pubDate": "Tue, 24 Nov 2026 11:05:19 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/hthreecpr-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172521",
-      "title": "Ruk-Com เปิดบริการศูนย์ AI SOC เฝ้าระวังภัยไซเบอร์ด้วยนักวิเคราะห์มืออาชีพร่วมกับ AI ผ่านมาตรฐานสากล 7 รายการ เสริมแกร่ง Cybersecurity และ Enterprise Cloud",
-      "link": "https://www.techtalkthai.com/ruk-com-ai-soc/",
-      "content": "ในปี 2027 นี้ถือเป็นปีที่ก้าวเข้าสู่ปีที่ 13 ของบริษัท รักคอม จำกัด (Ruk-Com) ที่เริ่มต้นมาจากการให้บริการ Web Hosting จนเติบโตมาสู่การเป็นผู้ให้บริการ Enterprise Cloud ในประเทศไทย ที่มี Region อยู่หลายภูมิภาคทั่วโลก และในปีนี้เอง Ruk-Com ก็ได้ประกาศเปิดตัวบริการศูนย์ AI SOC เพื่อเฝ้าระวังภัยคุกคามทางไซเบอร์สำหรับธุรกิจองค์กรทั่วไทยเพิ่มเติม การเปิดตัวศูนย์ AI SOC ครั้งนี้จะมีอะไรที่น่าจับตามองบ้าง? SOC ที่ดีสำหรับธุรกิจองค์กรหลังจากนี้ควรมีคุณสมบัติอย่างไร? แล้ว Ruk-Com แตกต่างอย่างไรจากผู้ให้บริการ SOC รายอื่นๆ? เราจะสรุปถึงทุกประเด็นสำคัญทั้งหมดนี้ในบทความนี้กันครับ เปิดบริการ Ruk-Com Blue: Managed AI SOC ที่ผสานองค์ความรู้จากทีมงานผู้เชี่ยวชาญด้าน Cybersecurity เข้ากับ AI พร้อมตอบโจทย์การปกป้องระบบ IT สำคัญด้วยโซลูชันชั้นนำสำหรับองค์กร ในปี 2027 นี้เป็นปีที่การมาของ AI ได้สร้างผลกระทบต่อธุรกิจองค์กรทั่วโลกเป็นอย่างมาก ไม่ว่าจะเป็นความชาญฉลาดของ …",
-      "pubDate": "Tue, 24 Nov 2026 08:25:07 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/ruk-com_logo.webp",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172519",
-      "title": "Microsoft Ignite 2026: เปิดกลยุทธ์สร้าง Frontier Ecosystem แห่งอนาคต [PR]",
-      "link": "https://www.techtalkthai.com/microsoft-ignite-2026-satya-nadella-opening-keynote-summary-pr/",
-      "content": "ในงาน Microsoft Ignite 2026 ไมโครซอฟท์ได้เผยวิสัยทัศน์และกลยุทธ์ที่มุ่งเน้น 2 ประเด็นสำคัญ ได้แก่ การนำขีดความสามารถใหม่ๆ ของเทคโนโลยีที่เติบโตอย่างก้าวกระโดดมาสร้างประโยชน์ให้ผู้คนและองค์กร ควบคู่กับการเตรียมความพร้อมรับมือผลกระทบจากการเปลี่ยนแปลงทางเทคโนโลยีที่รวดเร็ว ทั้งหมดนี้สะท้อนถึงพันธกิจที่ไมโครซอฟท์ยึดมั่นเสมอมา คือการ “เสริมศักยภาพให้ทุกคนและทุกองค์กรบนโลกใบนี้บรรลุผลสำเร็จที่ดียิ่งขึ้น” ซึ่งในโลกปัจจุบัน หมายถึงการสร้างระบบนิเวศ Frontier Ecosystem เพื่อเปลี่ยนทุกความก้าวหน้าให้กลายเป็นผลลัพธ์ที่จับต้องได้จริง พร้อมสร้างแรงขับเคลื่อนใหม่ๆ ให้กับคนทำงาน องค์กร และสังคมโดยรวม สำหรับไมโครซอฟท์ เป้าหมายดังกล่าวขับเคลื่อนภายใต้ 3 เสาหลักสำคัญ คือ การสนับสนุนความมุ่งมั่นของมนุษย์ (Human Ambition), ระบบอัจฉริยะและการเรียนรู้ขององค์กร (Intelligence & Learning) และความปลอดภัยที่วางใจได้ (Trust) ดังนั้นในการออกแบบโครงสร้างเทคโนโลยีทั้งหมดของเรา จึงต้องตอบโจทย์หลักการทั้งสามข้อนี้ Copilot ไมโครซอฟท์ออกแบบให้ Copilot เป็นเสมือนระบบปฏิบัติการใหม่สำหรับการทำงาน โดยผสานการทำงานระหว่างคนกับคอมพิวเตอร์ในทุกรูปแบบ ทั้งการแชต การทำงานร่วมกัน (Cowork) การเขียนโค้ด และการทำงานอัตโนมัติ (Autopilot) เพื่อมอบประสบการณ์แบบไร้รอยต่อ พร้อมทั้งเชื่อมโยงงานองค์ความรู้ การเขียนโปรแกรม และกระบวนการธุรกิจเข้าด้วยกัน ด้วยเหตุนี้ …",
-      "pubDate": "Tue, 24 Nov 2026 04:37:52 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/satyakeynotepr-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172514",
-      "title": "Microsoft Ignite 2026: มุ่งเสริมศักยภาพมนุษย์ ต่อยอดพลัง AI บนพื้นฐานความไว้วางใจ [PR]",
-      "link": "https://www.techtalkthai.com/microsoft-ignite-2026-pr-2/",
-      "content": "ในงาน Microsoft Ignite ปีที่แล้ว ไมโครซอฟท์ได้เปิดตัวแนวคิด Frontier Transformation ภายใต้วิสัยทัศน์ที่ชัดเจนว่า เทคโนโลยีต้องพัฒนาขึ้นเพื่อสร้างประโยชน์ให้กับมนุษย์ และผลลัพธ์ทางธุรกิจที่ทำได้จริง ตลอดช่วงปีที่ผ่านมา ไมโครซอฟท์ได้ทำงานร่วมกับลูกค้าในการผลักดัน 3 ปัจจัยสำคัญเพื่อนำไปสู่ความสำเร็จอย่างยั่งยืน ได้แก่ ความมุ่งมั่นของมนุษย์ (Human Ambition), ความอัจฉริยะ (Intelligence) และความไว้วางใจ (Trust) สำหรับ Microsoft Ignite 2026 นับเป็นอีกก้าวสำคัญบนเส้นทางนี้ ด้วยนวัตกรรมใหม่ๆ ที่เข้ามาตอบโจทย์ปัจจัยสำคัญทั้งสามด้านอย่างแท้จริง โดยมีเป้าหมายในการสร้าง Frontier Ecosystem ที่เปิดทางให้ทุกองค์กรได้รับประโยชน์จากความก้าวหน้าทางเทคโนโลยีที่ล้ำหน้าที่สุด โดยไม่สูญเสียเอกลักษณ์เฉพาะตัวขององค์กรไป ซาเทีย นาเดลลา ประธานกรรมการและประธานเจ้าหน้าที่บริหาร ไมโครซอฟท์ กล่าวว่า “ความก้าวหน้าทางเทคโนโลยีจะมีคุณค่า ก็ต่อเมื่อสามารถนำมาสร้างผลลัพธ์และช่วยเพิ่มขีดความสามารถให้กับผู้คนและองค์กรได้จริง สำหรับไมโครซอฟท์ ทั้งหมดนี้ขับเคลื่อนด้วย 3 เรื่องสำคัญ คือ การยึดคนทำงานเป็นศูนย์กลาง การทำให้องค์กรเป็นเจ้าของข้อมูลและระบบ AI ของตนเอง และความปลอดภัยที่ทุกคนไว้วางใจได้” การเสริมศักยภาพมนุษย์ คือหัวใจสำคัญของการพัฒนา AI การพัฒนา …",
-      "pubDate": "Tue, 24 Nov 2026 04:29:52 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/microsoftignitepraw-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172479",
-      "title": "บริษัท คอมพิวเตอร์ยูเนี่ยน จำกัด ร่วมกับมหาวิทยาลัยกรุงเทพ ชูไอเดียร์แคมเปญทางการตลาดและแผนธุรกิจสำหรับ โซลูชัน AI Healthcare Assistance [Guest Post]",
-      "link": "https://www.techtalkthai.com/cu-bu-for-ai-healthcare-assistance-by-alibaba-cloud/",
-      "content": "ภาควิชาการจัดการ, ภาควิชาการตลาด, ภาควิชาการจัดการโลจิสติกส์ คณะบริหารธุรกิจ และคณะบัญชี ร่วมกับ บริษัท คอมพิวเตอร์ยูเนี่ยน จำกัด จัดกิจกรรมวางแผนธุรกิจและแคมเปญทางการตลาดเพื่อโปรโมทศักยภาพของ AI โซลูชันในวงการ Healthcare ในธีม Healthcare Reimagined: พลิกโฉมการรักษาและดูแลสุขภาพด้วยพลัง AI ภายใต้โครงการ “ The Mastermind Business Idea Competition 2026 – BuBus x Computer Union Co., Ltd.”  โดยเจาะกลุ่มโรงพยาบาลและศูนย์การแพทย์ต่าง ๆ ซึ่ง AI Healthcare Assistance จะช่วยบุคลากรทางการแพทย์ในการวิเคราะห์ภาพแบบอัจฉริยะอย่างฟิล์ม X-Ray, CT และ MRI ทั้งทรวงอก ช่องท้อง หัวใจและหลอดเลือด และอื่นๆ รวมถึงช่วยในการคัดกรอง วินิจฉัย วางแผนการรักษาตลอดจนถึงการฟื้นฟูและติดตามผล เพื่อเป็นประโยชน์สำหรับแพทย์และผู้ใช้บริการ หรือผู้ป่วย โดยสามารถตรวจหาหลายโรคได้พร้อมกัน ช่วยบุคลากรทางการแพทย์ลดเวลาในการวินิจฉัย …",
-      "pubDate": "Tue, 24 Nov 2026 03:00:00 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/CU_BU_for_Alibaba_img-02.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172506",
-      "title": "CrowdStrike เข้าซื้อกิจการ Zscaler มูลค่า 4.39 หมื่นล้านดอลลาร์ เสริม Zero Trust SASE ให้ Falcon",
-      "link": "https://www.techtalkthai.com/crowdstrike-acquires-zscaler-43-9-billion-zero-trust-sase-falcon/",
-      "content": "CrowdStrike ประกาศเข้าซื้อกิจการ Zscaler ด้วยการแลกหุ้นทั้งหมด มูลค่าราว 4.39 หมื่นล้านดอลลาร์ เพื่อนำ Network Security และ Zero Trust SASE เข้ามาเป็นส่วนหนึ่งของ Falcon Platform ควบคู่กับ Endpoint Security เดิม CrowdStrike และ Zscaler ได้ลงนามในข้อตกลงขั้นสุดท้ายซึ่งคณะกรรมการของทั้งสองบริษัทอนุมัติเป็นเอกฉันท์แล้ว โดยผู้ถือหุ้น Zscaler จะได้รับหุ้นสามัญของ CrowdStrike 1.135 หุ้นต่อหุ้น Zscaler 1 หุ้น คิดเป็นมูลค่าประมาณ 260.41 ดอลลาร์ต่อหุ้น หรือสูงกว่าราคาปิดหุ้น Zscaler ณ วันที่ 20 พฤศจิกายน 2026 ราว 34% หลังดีลเสร็จสิ้น ผู้ถือหุ้นเดิมของ CrowdStrike คาดว่าจะถือหุ้นราว 84.1% ของบริษัทที่ควบรวมกัน และผู้ถือหุ้น Zscaler ราว …",
-      "pubDate": "Mon, 23 Nov 2026 22:39:01 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/crowdstrike-zscaler-cover-1920x1080-1-640x360.png",
-      "readTime": "2 นาที"
     },
     {
       "id": "https://it24hrs.com/?p=171179",
@@ -660,17 +451,6 @@
       "category": "Security",
       "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/LINE%20THAILAND/image4.jpg",
       "readTime": "19 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171080",
-      "title": "เปิดตัว Microsoft Classroom แอปใหม่ให้ครูสั่งงาน นักเรียนส่งการบ้านได้ในที่เดียว",
-      "link": "https://it24hrs.com/2026/microsoft-classroom-education-preview/",
-      "content": "Microsoft เปิดตัว Microsoft Classroom แพลตฟอร์มการเรียน […]\nThe post เปิดตัว Microsoft Classroom แอปใหม่ให้ครูสั่งงาน นักเรียนส่งการบ้านได้ในที่เดียว appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Thu, 12 Nov 2026 09:07:49 +0000",
-      "source": "IT24Hrs",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "1 นาที"
     },
     {
       "id": "152095 at https://www.blognone.com",
