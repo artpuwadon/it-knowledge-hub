@@ -19,31 +19,31 @@
       "link": "https://github.com/"
     },
     {
-      "id": "152298 at https://www.blognone.com",
-      "title": "Waymo ประกาศใช้ AMD เป็นเทคโนโลยีประมวลผลรองรับการขยายบริการรถแท็กซี่ไร้คนขับ",
+      "id": "https://techsauce.co/news/super-intelligence-ai-post-quantum-cryptography-pqc-warning",
+      "title": "เมื่อ AI แซงหน้าควอนตัม! สรุปวิกฤต Super Intelligence เขย่าระบบเข้ารหัส PQC ทั่วโลก",
+      "category": "Security",
+      "source": "Techsauce",
+      "summary": "เกิดอะไรขึ้นเมื่อ OpenAI, Google, Apple, Microsoft และอีก 4 ยักษ์ใหญ่เทคฯ ยอมจับมือออกแถลงการณ์ร่วมกันตามคำเตือนทำเนียบข...",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796313034_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-03T224517.642.webp",
+      "link": "https://techsauce.co/news/super-intelligence-ai-post-quantum-cryptography-pqc-warning"
+    },
+    {
+      "id": "152306 at https://www.blognone.com",
+      "title": "โพสต์บน LinkedIn มีโอกาสเขียนด้วย AI สูงถึง 42%, Facebook 25%, ยิ่งยาวยิ่งใช้ AI เขียนเยอะ",
       "category": "AI",
       "source": "Blognone",
-      "summary": "Waymo ประกาศใช้ AMD เป็นเทคโนโลยีประมวลผลรองรับการขยายบริการรถแท็กซี่ไร้คนขับ\n\n  \nBody\nWaymo บริษัทให้บริการรถแท็กซี่ไร้...",
+      "summary": "โพสต์บน LinkedIn มีโอกาสเขียนด้วย AI สูงถึง 42%, Facebook 25%, ยิ่งยาวยิ่งใช้ AI เขียนเยอะ\n\n  \nBody\nGPTZero เครื่องมือตร...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152298"
+      "link": "https://www.blognone.com/node/152306"
     },
     {
-      "id": "152297 at https://www.blognone.com",
-      "title": "Meta เตรียมออกแอปใหม่ \"IRL\" ค้นหากิจกรรมไปสังสรรค์พบปะเพื่อนใหม่รอบตัวในชีวิตจริง",
-      "category": "General",
+      "id": "152305 at https://www.blognone.com",
+      "title": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน",
+      "category": "AI",
       "source": "Blognone",
-      "summary": "Meta เตรียมออกแอปใหม่ \"IRL\" ค้นหากิจกรรมไปสังสรรค์พบปะเพื่อนใหม่รอบตัวในชีวิตจริง\n\n  \nBody\nMeta เตรียมออกแอปใหม่อีกแล้วใ...",
+      "summary": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน\n\n  \nBody\nถ้ายังจำกันได้ เมื่อเดือนสิงหาคม OpenAI ป...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152297"
-    },
-    {
-      "id": "152296 at https://www.blognone.com",
-      "title": "AWS เปลี่ยนเอนจินวิเคราะห์ข้อมูลเป็น DuckDB เริ่มจาก Amazon Athena",
-      "category": "General",
-      "source": "Blognone",
-      "summary": "AWS เปลี่ยนเอนจินวิเคราะห์ข้อมูลเป็น DuckDB เริ่มจาก Amazon Athena\n\n  \nBody\nAWS ประกาศเปลี่ยนเอนจินเบื้องหลังบริการวิเคร...",
-      "thumbnail": null,
-      "link": "https://www.blognone.com/node/152296"
+      "link": "https://www.blognone.com/node/152305"
     }
   ],
   "articles": [
@@ -52,7 +52,7 @@
       "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
       "link": "https://github.com/",
       "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-12-02T18:01:56.467Z",
+      "pubDate": "2026-12-03T22:00:09.613Z",
       "source": "คู่มือภายในองค์กร",
       "category": "Internal",
       "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
@@ -62,10 +62,252 @@
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "link": "https://github.com/",
       "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-12-02T18:01:56.467Z",
+      "pubDate": "2026-12-03T22:00:09.613Z",
       "source": "ศูนย์รวมกฎหมายภาครัฐ",
       "category": "Law",
       "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
+    },
+    {
+      "id": "https://techsauce.co/news/super-intelligence-ai-post-quantum-cryptography-pqc-warning",
+      "title": "เมื่อ AI แซงหน้าควอนตัม! สรุปวิกฤต Super Intelligence เขย่าระบบเข้ารหัส PQC ทั่วโลก",
+      "link": "https://techsauce.co/news/super-intelligence-ai-post-quantum-cryptography-pqc-warning",
+      "content": "เกิดอะไรขึ้นเมื่อ OpenAI, Google, Apple, Microsoft และอีก 4 ยักษ์ใหญ่เทคฯ ยอมจับมือออกแถลงการณ์ร่วมกันตามคำเตือนทำเนียบขาว หลัง AI ค้นพบวิธีเจาะระบบเข้ารหัส พร้อมส่องแรงกระเพื่อมต่อหุ้นกลุ่ม Cybersecurity",
+      "pubDate": "Thu, 03 Dec 2026 23:00:17 +0700",
+      "source": "Techsauce",
+      "category": "Security",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796313034_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-03T224517.642.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152306 at https://www.blognone.com",
+      "title": "โพสต์บน LinkedIn มีโอกาสเขียนด้วย AI สูงถึง 42%, Facebook 25%, ยิ่งยาวยิ่งใช้ AI เขียนเยอะ",
+      "link": "https://www.blognone.com/node/152306",
+      "content": "โพสต์บน LinkedIn มีโอกาสเขียนด้วย AI สูงถึง 42%, Facebook 25%, ยิ่งยาวยิ่งใช้ AI เขียนเยอะ\n\n  \nBody\nGPTZero เครื่องมือตรวจสอบเนื้อหา AI หรือ AI Detector (ปัจจุบันอยู่ในเครือ Superhuman เจ้าของเดียวกับ Grammarly) ลองสแกนโพสต์โซเชียลต่างๆ ไม่ว่าจะเป็น LinkedIn, Facebook, X, YouTube, Reddit จำนวนรวม 43 ล้านโพสต์ ระหว่างเดือนกุมภาพันธ์-ตุลาคม 2026 แล้วตรวจสอบว่ามีเนื้อหาที่สร้างด้วย AI มากน้อยแค่ไหน\n18% ของโพสต์ทั้งหมด (ทุกโซเชียล) เป็นเนื้อหาที่สร้างด้วย AI ตัวเลขนี้ค่อนข้างนิ่งตั้งแต่เดือนกรกฎาคมเป็นต้นมา\nLinkedIn นำโด่งกว่าใคร ใช้ AI เขียนคิดเป็น 42% หรือเกือบครึ่งของโพสต์ทั้งหมด\nรองลงมาคือ Medium 33%, Facebook 25%, X 13%, Reddit 5%, YouTube 5%\nยิ่งเนื้อหายาว ยิ่งมีโอกาสใช้ AI เขียนเยอะขึ้น โดยโพสต์ยาว 1,000-2,000 ตัวอักษร มีโอกาสเขียนด้วย AI ถึง 38%\nการวิเคราะห์รีวิวบน Google Maps และ Amazon ไปในทางเดียวกันคือ ยิ่งยาวยิ่งมีโอกาสสูงที่ใช้ AI เขียน (35% บน Google และ 25% บน Amazon)\nที่มา - GPTZero\nmk\nThu, 03/12/2026 - 21:33",
+      "pubDate": "Thu, 03 Dec 2026 14:33:29 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152305 at https://www.blognone.com",
+      "title": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน",
+      "link": "https://www.blognone.com/node/152305",
+      "content": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน\n\n  \nBody\nถ้ายังจำกันได้ เมื่อเดือนสิงหาคม OpenAI ประกาศยุติความสัมพันธ์กับ Cursor หลังขายกิจการให้ SpaceX ของ Elon Musk ที่เป็นคู่กัดกับ Sam Altman ซีอีโอของ OpenAI\nเวลาผ่านมาไม่กี่เดือน ล่าสุด OpenAI ประกาศคืนดีกับ Cursor หรือ ชื่อใหม่ล่าสุดคือ Grok Build โดยตอนนี้ Grok Build ได้โมเดลตระกูล GPT-6.2 กลับคืนมาแล้ว เป็นทางเลือกหนึ่งนอกเหนือจากโมเดลของ Grok เอง และโมเดลค่ายอื่น เช่น Claude, Gemini, Muse\nฝั่ง OpenAI ในฐานะฝ่ายบอกเลิกสัญญาคราวก่อน อธิบายสั้นๆ แค่ว่าได้บรรลุข้อตกลงกับ SpaceX ในฐานะบริษัทแม่ของ Grok Build\nOpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).\n\nWe are committed to supporting a variety of third-party models so you can choose what to use. https://t.co/Aqw4bo6SsS\n— Grok Build (@build) December 2, 2026\n\n\nGood news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.\n— OpenAI (@OpenAI) December 2, 2026\n\n\n          \nmk\nThu, 03/12/2026 - 20:40",
+      "pubDate": "Thu, 03 Dec 2026 13:40:00 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18394",
+      "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน iOS เวอร์ชันเก่า เสี่ยงถูกขโมยข้อมูลและยึดบัญชีผู้ใช้งาน ควรเร่งอัปเดตแพตช์ทันที",
+      "link": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-2/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ใน iOS เวอร์ชันเก่า เสี่ยงถูกขโมยข้อมูลและยึดบัญชีผู้ใช้งาน ควรเร่งอัปเดตแพตช์ทันที first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 13:17:57 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/iOS-1024x595.jpg",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152304 at https://www.blognone.com",
+      "title": "เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate ทำงานเร็วขึ้นกว่าเดิม",
+      "link": "https://www.blognone.com/node/152304",
+      "content": "เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate ทำงานเร็วขึ้นกว่าเดิม\n\n  \nBody\nกูเกิลเปิดตัวโมเดลสนทนาสด Gemini 4 Live และ Gemini 4 Live Translate ที่ทำงานได้เร็วกว่าโมเดลรุ่นก่อนหน้านี้ Gemini 3.8 Live และ Gemini 3.5 Live Translate\nกรณีของ Gemini 4 Live ทำงานได้เร็วกว่า Gemini 3.8 Live ถึง 3 เท่า ลดค่า latency (นับจากฝั่งเราพูดแล้วโมเดลเริ่มตอบ) ลงมาเหลือ 0.39 วินาที จากเดิมประมาณ 1 วินาที และนักพัฒนาสามารถปรับระดับการคิดของโมเดลให้เหมาะกับสภาพการณ์ใช้งานได้ ทำให้มันกลายเป็นโมเดลที่เก่งทั้งความเร็วและคุณภาพของคำตอบ\nส่วน Gemini 4 Live Translate ที่ใช้สำหรับการแปลภาษา ปรับปรุงเรื่องความเร็วของการตอบเช่นกัน ลดระยะเวลารอลงจากเกิน 3 วินาที ลงมาเหลือต่ำกว่า 2 วินาที ปรับปรุงคุณภาพของการเลือกคำ เสียงพูดที่เป็นธรรมชาติ และรู้จักรอจังหวะหากอีกฝ่ายพูด\nโมเดลทั้งสองตัวยังได้เสียงพูดใหม่กว่า 2,000 เสียง สามารถเรียกใช้ผ่าน Google AI Studio และ Gemini Live API\nตอนนี้ Gemini 4 Live ถูกใช้งานแล้วในแอพ Gemini, Google Search Live และ Gemini 4 Live Translate ถูกใช้ในแอพ Google Translate และ Google Meet ด้วย\nที่มา - Google\nmk\nThu, 03/12/2026 - 19:01",
+      "pubDate": "Thu, 03 Dec 2026 12:01:57 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152303 at https://www.blognone.com",
+      "title": "8 บริษัทเทคฯ ออกแถลงการณ์ร่วม สนับสนุนคำแนะนำ NSA เรื่องการใช้วิธีเข้ารหัสแบบ Post-Quantum",
+      "link": "https://www.blognone.com/node/152303",
+      "content": "8 บริษัทเทคฯ ออกแถลงการณ์ร่วม สนับสนุนคำแนะนำ NSA เรื่องการใช้วิธีเข้ารหัสแบบ Post-Quantum\n\n  \nBody\n8 บริษัทเทคโนโลยีรายใหญ่ของสหรัฐอเมริกา ได้แก่ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI และ Oracle ออกแถลงการณ์ร่วมกันหลัง NSA มีประกาศคำแนะนำให้องค์กรเริ่มปรับการเข้ารหัสไปเป็นอัลกอริทึมมาตรฐานที่ทนต่อคอมพิวเตอร์ควอนตัม  หรือ post-quantum cryptography (PQC) ซึ่งทั้ง 8 บริษัทบอกว่าสนับสนุนคำแนะนำดังกล่าวอย่างยิ่ง\nแถลงการณ์นี้บอกว่าทั้ง 8 บริษัทได้ทำงานร่วมกับองค์กรที่เกี่ยวข้องและรัฐบาลเพื่อผลักดันการเปลี่ยนแปลงนี้ให้มีผลกับทั้งเครือข่ายอินเทอร์เน็ตด้วย\nMatthew Prince ซีอีโอ Cloudflare โพสต์แสดงความเห็นเพิ่มเติมด้วยว่าคำแนะนำที่ดีที่สุดตอนนี้คือปฏิบัติตามคำแนะนำของ NSA ตอนนี้เรายังมีเวลาอีกพอสมควรก่อนที่วิธีการต่าง ๆ จะทำออกมาได้จริง\nที่มา: Anthropic\narjin\nThu, 03/12/2026 - 18:53",
+      "pubDate": "Thu, 03 Dec 2026 11:53:51 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/openai-spacex-deal-cursor-grok-build-astra",
+      "title": "OpenAI จับมือ SpaceX ให้ Grok Build ใช้โมเดลตัวตึง อย่าง GPT-6 รวมถึง Astra ต่อได้",
+      "link": "https://techsauce.co/ai/openai-spacex-deal-cursor-grok-build-astra",
+      "content": "OpenAI จับมือ SpaceX ให้ Grok Build (ชื่อเดิม Cursor) ใช้โมเดล GPT-6 รวมถึง Astra ต่อได้ แม้ Sam Altman กับ Elon Musk เพิ่งสู้คดีกันในศาลเมื่อกลางปี",
+      "pubDate": "Thu, 03 Dec 2026 16:46:12 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796290305_1200_x_800__%288%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2_5.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/tech-and-biz/thailand-semiconductor-what-thailand-makes-today",
+      "title": "ไทยสร้างชิปเองได้ไหม ? ถอดรหัสโอกาสและข้อจำกัดในสนามเซมิคอนดักเตอร์ยุคใหม่",
+      "link": "https://techsauce.co/tech-and-biz/thailand-semiconductor-what-thailand-makes-today",
+      "content": "แม้ยอดส่งออกเซมิคอนดักเตอร์ของไทยในปี 2024 จะสูงถึง 436,000 ล้านบาท และมีการเปิดโรงงานใหม่ของค่ายยักษ์ใหญ่อย่าง Analog Devices และ Infineon ในปี 2026 แต่ไทยยังไม่ได้ผลิตชิปครบวงจร โดยเน้นที่งานปลายน้ำ (OSAT) แผงวงจร และชิ้นส่วนเป็นหลัก",
+      "pubDate": "Thu, 03 Dec 2026 16:24:09 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796286262_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-03T145455.733.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/korean-man-claude-threat-anthropic-fbi-police-visit",
+      "title": "ชายเกาหลีใต้รำคาญ Claude ขู่ AI จะไปบึ้มออฟฟิศ Anthropic กลายเป็นเรื่องใหญ่ 8 วันต่อมา ตำรวจ FBI ตามมาจับถึงหน้าห้อง",
+      "link": "https://techsauce.co/news/korean-man-claude-threat-anthropic-fbi-police-visit",
+      "content": "ชายวัย 40 กว่าปีในเกาหลีใต้พิมพ์ข้อความขู่ Anthropic ใส่แชต Claude จนบริษัทส่งข้อมูลให้ FBI และตำรวจเกาหลีไปถึงหน้าห้องใน 8 วัน เปิดนโยบายที่ให้ส่งข้อมูลผู้ใช้ถึงรัฐได้ 4 กรณี พร้อมคำถามว่าขู่แชตบอตเอาผิดได้ไหม",
+      "pubDate": "Thu, 03 Dec 2026 15:33:41 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796286334_%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B5%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%A3%E0%B8%B3%E0%B8%84%E0%B8%B2%E0%B8%8D_Claude_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/tech-and-biz/reservepay-thai-payment-gateway-interview",
+      "title": "คุยกับ Reservepay ถึงการปั้น ‘ระบบรับชำระเงินยุคใหม่’ ที่ทำให้ T+0 ขายวันนี้ ได้เงินวันนี้ เกิดขึ้นได้จริงในไทย",
+      "link": "https://techsauce.co/tech-and-biz/reservepay-thai-payment-gateway-interview",
+      "content": "คุยกับสองผู้ก่อตั้ง Reservepay เบื้องหลังการสร้าง Payment Gateway ฝีมือคนไทยจากศูนย์ ชูมาตรฐาน T+0 ขายวันนี้ได้เงินวันนี้ พร้อม AI Smart Routing และบริการ 24/7",
+      "pubDate": "Thu, 03 Dec 2026 15:27:49 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796133538_1200X800_1.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18376",
+      "title": "Google ออกอัปเดต Chrome 158 แก้ไขช่องโหว่ 229 รายการ แนะผู้ใช้งานเร่งอัปเดต",
+      "link": "https://www.thaicert.or.th/2026/12/03/google-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-chrome-158-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/",
+      "content": "669/69 (IT) ประจำวันพฤหัสบดีที่ 3 ธันวาคม 2569 Google เ […]\nThe post Google ออกอัปเดต Chrome 158 แก้ไขช่องโหว่ 229 รายการ แนะผู้ใช้งานเร่งอัปเดต first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 07:40:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-2-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18375",
+      "title": "ธนาคารกลางประเทศกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีทางไซเบอร์ คาดเกี่ยวข้องกับ AI Agent Swarm",
+      "link": "https://www.thaicert.or.th/2026/12/03/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b9%80%e0%b8%97%e0%b8%a8%e0%b8%81%e0%b8%b2%e0%b8%99%e0%b8%b2%e0%b8%88%e0%b8%b3/",
+      "content": "668/69 (IT) ประจำวันพฤหัสบดีที่ 3 ธันวาคม 2569 ธนาคารกล […]\nThe post ธนาคารกลางประเทศกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีทางไซเบอร์ คาดเกี่ยวข้องกับ AI Agent Swarm first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 07:39:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-2-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18374",
+      "title": "Perplexity รายงานการป้องกันการโจมตีด้วย Autonomous AI ที่มุ่งขโมยข้อมูลรับรองระบบคลาวด์",
+      "link": "https://www.thaicert.or.th/2026/12/03/perplexity-%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88/",
+      "content": "667/69 (IT) ประจำวันพฤหัสบดีที่ 3 ธันวาคม 2569 Perplexi […]\nThe post Perplexity รายงานการป้องกันการโจมตีด้วย Autonomous AI ที่มุ่งขโมยข้อมูลรับรองระบบคลาวด์ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 07:38:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-2-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18391",
+      "title": "แจ้งเตือน พบการโจมตีช่องโหว่ระดับ Critical ใน Plugin WP Rocket เสี่ยงถูกเข้าควบคุมเว็บไซต์ WordPress",
+      "link": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-7/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน พบการโจมตีช่องโหว่ระดับ Critical ใน Plugin WP Rocket เสี่ยงถูกเข้าควบคุมเว็บไซต์ WordPress first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 07:07:43 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/WP-ROCKET-1024x566.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/scbx-appoints-arak-sutivong-new-ceo",
+      "title": "SCBX ตั้ง ดร.อารักษ์ สุธีวงศ์ นั่งตำแหน่ง CEO คนใหม่รับไม้ต่ออาทิตย์ นันทวิทยา มีผล 1 ม.ค. 2570",
+      "link": "https://techsauce.co/news/scbx-appoints-arak-sutivong-new-ceo",
+      "content": "SCBX แจ้งตลาดหลักทรัพย์ฯ แต่งตั้ง ดร.อารักษ์ สุธีวงศ์ เป็นกรรมการบริษัทและซีอีโอคนใหม่ มีผล 1 มกราคม 2570 รับไม้ต่อจากคุณอาทิตย์ นันทวิทยา ตามแผนที่วางไว้ตั้งแต่ปี 2568 โดย ธปท. เห็นชอบแล้ว",
+      "pubDate": "Thu, 03 Dec 2026 12:08:29 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796274454_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-03T120636.907.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/google-gemini-4-live-translate-launch",
+      "title": "เปิดตัว Gemini 4 Live อัปเกรดแปลภาษาสดกว่า 70 ภาษา เตรียมเอาใส่ Antigravity ทำให้สั่งแก้โค้ดด้วยเสียงได้แล้ว",
+      "link": "https://techsauce.co/ai/google-gemini-4-live-translate-launch",
+      "content": "Google เปิดตัว Gemini 4 Live และ Live Translate โมเดล Voice AI รุ่นใหม่ ตอบโต้ไวขึ้น 3 เท่าใน 0.39 วินาที แปลภาษาพูดสดกว่า 70 ภาษา",
+      "pubDate": "Thu, 03 Dec 2026 11:45:49 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796272704_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%287%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/healthtech/google-deepmind-cellgemma-predict-cell-drug-response",
+      "title": "Google DeepMind เปิดตัว ‘CellGemma’ AI ทำนายผลของยาต่อเซลล์ ช่วยจำลองยา 15,000 ตัว เหลือ 5 ตัวเข้าแล็บ ได้ CAR-T กำจัดเซลล์ที่มะเร็งที่ซ่อนอยู่",
+      "link": "https://techsauce.co/healthtech/google-deepmind-cellgemma-predict-cell-drug-response",
+      "content": "Google DeepMind เปิดตัว CellGemma โมเดล AI แบบเปิดที่ทำนายปฏิกิริยาเซลล์มนุษย์ต่อยา ฝึกจากเซลล์ 564 ล้านเซลล์ รันบนการ์ดจอตัวเดียว ทดลองในแล็บที่ UPenn ช่วยให้ CAR-T กำจัดเซลล์มะเร็งต่อมไทรอยด์ที่เคยมองไม่เห็นได้ โหลดฟรีภายใต้ Apache 2.0",
+      "pubDate": "Thu, 03 Dec 2026 11:41:39 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796272690_DeepMind_%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7_%E2%80%98CellGemma%E2%80%99_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18373",
+      "title": "แจ้งเตือน ช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root ผ่านอุปกรณ์ USB โดยไม่ต้องเข้าสู่ระบบ",
+      "link": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-usb2shell-%e0%b9%83%e0%b8%99-linux-kernel/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน ช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root ผ่านอุปกรณ์ USB โดยไม่ต้องเข้าสู่ระบบ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Thu, 03 Dec 2026 03:10:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/USB2Shell-1024x572.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.beartai.com/?p=1513537",
+      "title": "กรุงศรี-MUFG มองอนาคตเศรษฐกิจไทย เมื่อความยั่งยืนและอุตสาหกรรมชิปคือโจทย์ใหม่ของภาคการเงิน",
+      "link": "https://www.beartai.com/biz/executive/1513537/",
+      "content": "บทบาทของธนาคารในวันนี้อาจไม่ได้จำกัดอยู่แค่การรับฝากเงินและปล่อยสินเชื่ออีกต่อไป เมื่อโลกกำลังเผชิญกับการเปลี่ยนผ่านทั้งด้านสิ่งแวดล้อม เทคโนโลยี และโครงสร้างเศรษฐกิจ ภาคการเงินจึงเป็นหนึ่งในกลไกสำคัญที่สามารถกำหนดทิศทางได้ว่า เงินทุนจะไหลไปสู่อุตสาหกรรมแบบไหน และธุรกิจไทยจะปรับตัวได้เร็วแค่ไหน ย้อนกลับไปเมื่อ 2 ปีก่อน กรุงศรีประกาศจุดยืนในการเป็น Market Shaper หรือผู้มีบทบาทในการกำหนดทิศทางตลาดการเงินเพื่อความยั่งยืน ล่าสุดในงาน Together for Our Sustainable Future ผู้บริหารของกรุงศรีได้เปิดเผยความคืบหน้าและทิศทางการดำเนินธุรกิจ โดยมี 2 ประเด็นที่น่าสนใจ คือ การสนับสนุนภาคธุรกิจให้เปลี่ยนผ่านสู่ความยั่งยืน และการสร้างเครื่องยนต์เศรษฐกิจใหม่ให้กับประเทศไทยผ่านอุตสาหกรรมเทคโนโลยี เงินทุนกว่า 3.3 แสนล้านบาท กับการเปลี่ยนผ่านที่ไม่ใช่แค่เรื่องสิ่งแวดล้อม ดวงดาว วงค์พนิตกฤต ประธานกลุ่มสนับสนุนธุรกิจด้านการเงินและกลยุทธ์ ธนาคารกรุงศรีอยุธยา เปิดเผยว่า ปัจจุบันธนาคารตั้งเป้าหมายสนับสนุนทางการเงินแก่โครงการธุรกิจเพื่อสังคมและความยั่งยืน (Social and Sustainable Finance: SSF) ที่ 350,000 ล้านบาท ภายในปี 2573 โดย ณ สิ้นไตรมาส 3 ปี 2569 มีการสนับสนุนทางการเงินสะสมแล้ว 332,858 […]\nThe post กรุงศรี-MUFG มองอนาคตเศรษฐกิจไทย เมื่อความยั่งยืนและอุตสาหกรรมชิปคือโจทย์ใหม่ของภาคการเงิน appeared first on BT beartai.",
+      "pubDate": "Thu, 03 Dec 2026 02:57:25 +0000",
+      "source": "Beartai",
+      "category": "General",
+      "thumbnail": "https://www.beartai.com/wp-content/uploads/2026/12/Krungsri_Together-for-Sustainable-Future_03-600x401.jpg",
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "152300 at https://www.blognone.com",
+      "title": "Cerebras จับมือ NVIDIA ทำระบบไฮบริด GB300 ทำงานคู่ชิป Cerebras CS-3 เร่งความเร็ว LLM",
+      "link": "https://www.blognone.com/node/152300",
+      "content": "Cerebras จับมือ NVIDIA ทำระบบไฮบริด GB300 ทำงานคู่ชิป Cerebras CS-3 เร่งความเร็ว LLM\n\n  \nBody\nCerebras ผู้ผลิตชิปเร่งความเร็ว AI ประกาศความร่วมมือกับ NVIDIA เปิดตัวระบบเซิร์ฟเวอร์ที่ใช้ชิปของทั้งสองบริษัททำงานร่วมกัน\nระบบเซิร์ฟเวอร์รุ่นแรกใช้ชิปยุคปัจจุบันคือแร็ค NVIDIA GB300 NVL72 เชื่อมต่อกับ Cerebras CS-3 โดยฝั่ง GB300 ทำหน้าที่ประมวลผล prompt ส่วน CS-3 รับผิดชอบการสร้างโทเคนให้ไหลออกมาเร็วมากพอ แล้วใช้ซอฟต์แวร์ NVIDIA Dynamo ช่วยประสานงานให้ทั้งสองฝั่งทำงานด้วยกันราบรื่น ผ่าน KV cache และ scheduling\nCerebras บอกว่าการแยกส่วนการประมวลผล (disaggregated solutions) จะช่วยให้การรันโมเดลมีประสิทธิภาพมากขึ้น เพื่อตอบสนองการใช้งานยุค agent ที่ต้องใช้โทเคนมากขึ้น ระบบเซิร์ฟเวอร์แบบไฮบริดนี้จะเริ่มให้บริการผ่าน Cerebras Cloud ภายในสิ้นปี 2027\nส่วนในปีหน้า 2027 ระบบนี้จะอัพเกรดเป็น  NVIDIA Vera Rubin NVL72 และระบบที่ใช้ชิป Cerebras CS-4/CS-5 รวมถึง Cerebras จะศึกษาการใช้ เทคโนโลยีการเชื่อมต่อ NVLink Fusion และ ดีไซน์เซิร์ฟเวอร์ NVIDIA MGX กับระบบเซิร์ฟเวอร์ของตัวเองในอนาคตด้วย\nเมื่อเดือนกรกฎาคมที่ผ่านมา Cerebras ประกาศความร่วมมือลักษณะเดียวกันกับ AMD ไปก่อนแล้ว\nที่มา - Cerebras\nmk\nThu, 03/12/2026 - 09:47",
+      "pubDate": "Thu, 03 Dec 2026 02:47:38 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/openai-dot-chatgpt-plus-proactive-assistant",
+      "title": "dot เปิดให้ ChatGPT Plus ใช้แล้ว ช่วยตามงาน จัดตาราง โดยไม่ต้องสั่งทุกขั้น",
+      "link": "https://techsauce.co/ai/openai-dot-chatgpt-plus-proactive-assistant",
+      "content": "OpenAI เปิดให้ผู้ใช้ ChatGPT Plus ทั่วโลกใช้งาน dot ผู้ช่วย AI ส่วนตัวที่ช่วยติดตามงานอย่างต่อเนื่อง ตรวจตารางนัดหมาย และเสนอความช่วยเหลือได้ก่อนที่ผู้ใช้จะถาม โดยขยายการเข้าถึงจากแผนที่รองรับอยู่เดิม",
+      "pubDate": "Thu, 03 Dec 2026 08:15:24 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796260514_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%2851%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152299 at https://www.blognone.com",
+      "title": "NSA ออกประกาศแนะนำให้ทุกองค์กรหันไปใช้กระบวนการเข้ารหัสทนคอมพิวเตอร์ควอนตัมทันที",
+      "link": "https://www.blognone.com/node/152299",
+      "content": "NSA ออกประกาศแนะนำให้ทุกองค์กรหันไปใช้กระบวนการเข้ารหัสทนคอมพิวเตอร์ควอนตัมทันที\n\n  \nBody\nNSA ออกประกาศแนะนำว่าทุกองค์กรต้องเริ่มกระบวนการปรับการเข้ารหัสไปสู่อัลกอริทึมที่ทนต่อคอมพิวเตอร์ควอนตัม (post-quantum cryptography - PQC) ทันที ก่อนที่ระบบเหล่านี้จะถูกโจมตีได้\nคำแนะนำแยกลำดับตั้งแต่\nจัดทำรายการการเข้ารหัสทั้งหมดในองค์กร ตั้งแต่การเชื่อมต่อ, VPN, การเซ็นไฟล์และโค้ด, Wi-Fi, หรือบัตรยืนยันตัวตนอื่นๆ\nย้ายการเชื่อมต่อที่พร้อมแล้วก่อน เช่น TLS ในเซิร์ฟเวอร์ที่สามารถอัปเกรดและคอนฟิกกระบวนการเข้ารหัสได้ทันที\nเลือกหน่วยงานออกใบรับรองที่รองรับ PQC\nเปลี่ยนใบรับรองต่างๆ เช่น ใบรับรองเข้ารหัสการเชื่อมต่อ, การเซ็นยืนยันซอฟต์แวร์\nอัปเกรดซอฟต์แวร์ไปยังเวอร์ชั่นที่รองรับ PQC\nทำรายการระบบที่อัปเกรดไม่ได้ วางมาตรการเพิ่มเติมตามความจำเป็น เช่น จำกัดการใช้งาน แยกออกจากระบบอื่นๆ\nก่อนหน้านี้มีข่าวลือว่ามีห้องวิจัย AI ที่สามารถถอดรหัส RSA-2048 ได้สำเร็จ แม้ภายหลัง Anthropic จะออกรายงานชี้จุดอ่อนกระบวนการเข้ารหัสที่ไม่เกี่ยวกับการถอดรหัส RSA แต่ก็ยังมีความกังวลว่ากระบวนการเข้ารหัสแบบเดิมๆ นั้นจะทนต่อการโจมตีไปได้นานเพียงใด\nที่มา - NSA\nlew\nThu, 03/12/2026 - 08:14",
+      "pubDate": "Thu, 03 Dec 2026 01:14:06 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
     },
     {
       "id": "152298 at https://www.blognone.com",
@@ -112,61 +354,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=172841",
-      "title": "ยกระดับเกราะป้องกันไซเบอร์สู่อนาคตด้วย Post-Quantum Cryptography จาก Thales",
-      "link": "https://www.techtalkthai.com/securing-the-future-with-thales-post-quantum-cryptography/",
-      "content": "การมาถึงของเทคโนโลยี Quantum Computing กำลังพลิกโฉมโลกดิจิทัลครั้งสำคัญ ในขณะที่พลังการประมวลผลมหาศาลนี้ช่วยปลดล็อกนวัตกรรมใหม่ๆ แต่ในอีกด้านหนึ่ง ก็กลายเป็นภัยคุกคามโดยตรงต่อระบบความมั่นคงปลอดภัยทางไซเบอร์ในปัจจุบัน เนื่องจากอัลกอริธึมการเข้ารหัสแบบดั้งเดิมอย่าง RSA และ ECC ที่องค์กรใช้ปกป้องข้อมูลสำคัญมาอย่างยาวนาน อาจถูกถอดรหัสได้อย่างรวดเร็วด้วยคอมพิวเตอร์ควอนตัม นอกจากนี้ ภัยคุกคามรูปแบบ “ดักเก็บข้อมูลวันนี้ เพื่อรอถอดรหัสในอนาคต” (Harvest Now, Decrypt Later – HNDL) ได้เริ่มต้นขึ้นแล้ว โดยแฮ็กเกอร์จะดักจับข้อมูลที่มีอายุการเก็บรักษายาวนาน เช่น ความลับทางการค้า ข้อมูลส่วนบุคคล หรือข้อมูลความมั่นคงของรัฐไว้ตั้งแต่ตอนนี้ เพื่อรอถอดรหัสในวันที่เทคโนโลยีควอนตัมพร้อมใช้งาน การเปลี่ยนผ่านสู่ยุค Post-Quantum Cryptography (PQC) หรือ Quantum-Safe จึงไม่ใช่เรื่องไกลตัวอีกต่อไป แต่เป็นภารกิจเร่งด่วนที่องค์กรต้องลงมือวางแผนตั้งแต่วันนี้ Post-Quantum Cryptography คืออะไร ทำไมต้องเตรียมพร้อมตั้งแต่วันนี้ Post-Quantum Cryptography (PQC) คือ วิทยาการเข้ารหัสลับยุคใหม่ที่ออกแบบอัลกอริธึมทางคณิตศาสตร์ขึ้นมาเพื่อป้องกันการโจมตีและถอดรหัสจากทั้งระบบคอมพิวเตอร์ในปัจจุบันและระบบคอมพิวเตอร์ควอนตัม โดยสามารถทำงานร่วมกับโครงสร้างพื้นฐานสารสนเทศและระบบ IT ที่ใช้งานอยู่ได้ทันทีโดยไม่จำเป็นต้องเปลี่ยนฮาร์ดแวร์ให้เป็นระบบคอมพิวเตอร์ควอนตัมแต่อย่างใด PQC ไม่ได้จำกัดอยู่แค่การป้องกันภัยคุกคามทางไซเบอร์ในอนาคต แต่เป็นความจำเป็นเร่งด่วนในปัจจุบันด้วยเหตุผลหลัก 3 ประการ …",
-      "pubDate": "Wed, 02 Dec 2026 09:05:41 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/thales_logo_2027.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/scbx-singapore-fintech-festival-2026",
-      "title": "SCBX นำนวัตกรรม FinTech ฝีมือคนไทย โชว์ศักยภาพเทคโนโลยีการเงินแห่งอนาคตในงาน Singapore FinTech Festival 2026",
-      "link": "https://techsauce.co/news/scbx-singapore-fintech-festival-2026",
-      "content": "กลุ่ม SCBX นำแนวคิด “Future of Intelligent Finance” ไปจัดแสดงที่ SCBX Pavilion ในงาน Singapore FinTech Festival 2026 ผสานศักยภาพด้าน AI, Data, Digital Asset และ Agentic AI ผ่านระบบนิเวศธุรกิจของกลุ่ม",
-      "pubDate": "Wed, 02 Dec 2026 15:44:46 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796197498_body1.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/thai-samsung-appoints-sitthichok-president",
-      "title": "ไทยซัมซุงมีประธานบริษัทเป็นคนไทยคนแรก สิทธิโชค นพชินบุตร นั่งหัวเรือ",
-      "link": "https://techsauce.co/news/thai-samsung-appoints-sitthichok-president",
-      "content": "ไทยซัมซุงแต่งตั้ง สิทธิโชค นพชินบุตร เป็นประธานบริษัท โดยบริษัทระบุว่าเป็นผู้บริหารชาวไทยคนแรกในตำแหน่งผู้นำสูงสุด และเขายังดูแลธุรกิจมือถือของซัมซุงในไทย เมียนมา และลาวต่อไป",
-      "pubDate": "Wed, 02 Dec 2026 15:01:56 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796197634_thai-samsung-appoints-sitthichok-president-body-1-2400x1600.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "152295 at https://www.blognone.com",
-      "title": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า",
-      "link": "https://www.blognone.com/node/152295",
-      "content": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า\n\n  \nBody\nAWS เปิดตัวชิปเทรนปัญญาประดิษฐ์ Trainium3SR ซึ่งเป็นการนำชิป Trainium 3 ที่เปิดตัวปลายปี 2025 มาจับคู่กับชิปที่เป็น SRAM (static RAM) เพื่อเพิ่มประสิทธิภาพและประหยัดพลังงานมากขึ้น\nAWS บอกว่าชิปปัญญาประดิษฐ์มักใช้แรมแบนด์วิดท์สูงตระกูล high-bandwidth memory (HBM) เพื่อให้โอนถ่ายข้อมูลได้เร็วพอ แต่ถ้าเอา HBM ที่เร็วที่สุดมาเทียบ SRAM ก็คนละระดับอย่างดี ปัญหาคอขวดของการส่งข้อมูลจะหมดไปเมื่อเปลี่ยนเป็น SRAM\nAWS ไม่ได้โชว์ตัวเลขของ Trainium3SR ตรงๆ แต่บอกว่าการรัน โมเดล Ergo ตัวใหม่ล่าสุด บน Trainium 3 ตัวธรรมดา ได้ความเร็วเอาท์พุต 400 โทเคนต่อวินาที แต่เมื่อรันบนระบบไฮบริด Trainium3 + Trainium3SR ความเร็วเพิ่มมาเป็น 2,200 โทเคนต่อวินาที หรือเพิ่มขึ้นมากกว่า 5 เท่า\nAWS ยังประกาศปรับตัวเลขของชิปรุ่นหน้า Trainium4 ว่าเดิมทีตั้งเป้าประสิทธิภาพประมวลผลเพิ่ม 6 เท่า, แบนด์วิดท์แรมเพิ่ม 4 เท่า เทียบกับ Trainium3 แต่ตอนนี้ตัวเลขที่ได้คือ ประสิทธิภาพประมวลผลเพิ่ม 10 เท่า, แบนด์วิดท์แรมเพิ่ม 5 เท่า, ขนาดแรมที่รองรับเพิ่ม 2 เท่าแล้ว ชิป Trainium4 จะเปิดตัวในช่วงครึ่งหลังของปี 2027\nที่มา - AWS\n\nmk\nWed, 02/12/2026 - 14:59",
-      "pubDate": "Wed, 02 Dec 2026 07:59:20 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172827",
-      "title": "เมื่อ Workflow อนุมัติงานไม่พออีกต่อไป: รู้จัก beflex Enterprise BPM สำหรับองค์กรยุค AI [Guest Post]",
-      "link": "https://www.techtalkthai.com/bcircle-introduces-to-beflex-enterprise-bpm-in-ai-era-guest-post/",
-      "content": "ใช้ AI ใน Workflow พร้อมตรวจสอบย้อนหลังได้ ปรับกฎธุรกิจโดยไม่ต้องรื้อระบบ และองค์กรควบคุมแพลตฟอร์มได้เองในระยะยาวองค์กรจำนวนมากเริ่ม Digital Transformation ด้วยการเปลี่ยนแบบฟอร์มกระดาษและอีเมลเป็น Workflow ออนไลน์ แต่เมื่อการทำงานขยายข้ามแผนก ความท้าทายไม่ได้จบที่การส่งงานให้เร็วขึ้น ทุกครั้งที่นโยบายเปลี่ยนวงเงินอนุมัติต้องกลับไปแก้ Workflow พนักงานยังคีย์ข้อมูลเดิมซ้ำในหลายระบบ งานค้างเกิน SLA โดยไม่มีใครรู้ตัว และเมื่อต้องตรวจสอบก็ยากจะตอบว่าแต่ละขั้นตอนเกิดอะไรขึ้น ยิ่งเมื่อองค์กรเริ่มนำ AI เข้ามาช่วยงาน ก็ยิ่งต้องควบคุมได้ว่า AI ทำอะไรในกระบวนการ และตรวจสอบย้อนหลังได้ คำถามจึงเปลี่ยนจาก “ส่งงานอนุมัติให้เร็วขึ้นได้อย่างไร” เป็น “บริหารและปรับปรุงกระบวนการแบบ End-to-End ทั้งงานของคน ระบบ และ AI ได้อย่างไร” — นี่คือแนวคิดของ Enterprise Business Process Management (BPM) หัวใจสำคัญของ BPM คือ BPMN 2.0 สำหรับออกแบบเส้นทางกระบวนการ และ DMN สำหรับแยกกฎทางธุรกิจออกจาก Workflow …",
-      "pubDate": "Wed, 02 Dec 2026 07:47:30 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/beflex_Enterprise-scaled.jpg",
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://www.thaicert.or.th/?p=18366",
       "title": "แจ้งเตือน! พบแคมเปญ TrojanPony แฝงมัลแวร์ในส่วนเสริม AI ปลอม เสี่ยงถูกขโมยรหัสผ่านและข้อมูลสำคัญ",
       "link": "https://www.thaicert.or.th/2026/12/02/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-trojanpony-%e0%b9%81%e0%b8%9d%e0%b8%87/",
@@ -176,28 +363,6 @@
       "category": "ภัยคุกคามทางไซเบอร์",
       "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/TrojanPony-1024x595.jpg",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/mtl-longevity-partner-smile-hospital-network-2027-iclaim",
-      "title": "ก้าวใหม่เมืองไทยประกันชีวิต สู่ Longevity Partner เต็มรูปแบบ",
-      "link": "https://techsauce.co/news/mtl-longevity-partner-smile-hospital-network-2027-iclaim",
-      "content": "เปิดมุมมอง สาระ ล่ำซำ สะท้อนวิกฤตไทยเสี่ยง \"แก่แล้วจน\" สวนทางค่ารักษาพุ่ง 12% พร้อมกางแผน MTL Smile Hospital Network ปี 2570 ผนึก iClaim",
-      "pubDate": "Wed, 02 Dec 2026 14:29:39 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796196428_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-02T141502.540.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "152294 at https://www.blognone.com",
-      "title": "Google รวมบริการกำหนดแหล่งข่าวที่แสดงผลใน Search AI เป็น Favorites พร้อมเปิดให้ใช้งานทั่วโลก",
-      "link": "https://www.blognone.com/node/152294",
-      "content": "Google รวมบริการกำหนดแหล่งข่าวที่แสดงผลใน Search AI เป็น Favorites พร้อมเปิดให้ใช้งานทั่วโลก\n\n  \nBody\nกูเกิลขยายบริการที่ผู้ใช้งานสามารถกำหนดแหล่งข่าวที่ต้องการอ่าน (preferred sources) โดยรวมเข้ากับ Follows ใน Discover เพื่อรองรับการบริการ AI ต่าง ๆ ในการค้นหาข้อมูลเป็นชื่อใหม่ Favorites\nแหล่งข่าวที่ถูกกำหนดเป็น Favorites จะถูกเลือกมาแสดงผลทั้งใน Top Stories, Discover และฟีเจอร์ที่เกี่ยวกับ AI ของบริการ Search ค้นหาข้อมูล หากผู้ใช้งานเคยกำหนดค่า preferred sources ไว้ก่อนแล้ว จะถูกแปลงมาเป็น Favorites ใหม่ทันที\nค่าที่กำหนดไว้จะอยู่ในโปรไฟล์ของ Search ซึ่งกูเกิลก็ขยายบริการนี้ไปให้ผู้ใช้งานทั่วโลกพร้อมกัน จากเดิมให้บริการจำกัดบางประเทศ\nสำหรับฝั่งผู้ผลิตเนื้อหา กูเกิลได้เพิ่มการดูข้อมูลเชิงลึกทั้ง อัตราการคลิกผ่านฟีเจอร์ AI, อัตราการถูกแสดงผลใน Search AI ตามกลุ่มคำค้นหา และอื่น ๆ\nที่มา: กูเกิล\narjin\nWed, 02/12/2026 - 14:27",
-      "pubDate": "Wed, 02 Dec 2026 07:27:22 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18345",
@@ -233,50 +398,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/news/why-claude-blocked-china-hong-kong-macau-anthropic-supported-regions",
-      "title": "เปิดเหตุผลที่ Anthropic ไล่ปิดบัญชี Claude ในจีน ฮ่องกง มาเก๊า ทั้งที่ ‘ไม่เคยเปิดให้ใช้ตั้งแต่แรก’",
-      "link": "https://techsauce.co/news/why-claude-blocked-china-hong-kong-macau-anthropic-supported-regions",
-      "content": "ทำไม Claude ใช้ในจีน ฮ่องกง มาเก๊าไม่ได้ ถอดนโยบายพื้นที่ที่รองรับฉบับใหม่ของ Anthropic ที่ยึดตำแหน่งที่ตัวอยู่จริง เหตุผลด้านความมั่นคงและการดูดความสามารถโมเดล พร้อมสิ่งที่คนไทยควรรู้ก่อนเดินทาง",
-      "pubDate": "Wed, 02 Dec 2026 14:10:43 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796194919_Anthropic_%E0%B9%84%E0%B8%A5%E0%B9%88%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5_Claude_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/anthropic-launches-claude-apple-watch-app",
-      "title": "เปิดตัวแอป Claude บน Apple Watch รองรับการคุยด้วยเสียง",
-      "link": "https://techsauce.co/ai/anthropic-launches-claude-apple-watch-app",
-      "content": "Anthropic เปิดตัวแอป Claude บน Apple Watch เป็นครั้งแรก ผ่านการอัปเดตแอปบน iPhone ใช้ AI ได้จากข้อมือทั้งคุยด้วยเสียง เปลี่ยนโมเดล คุยต่อจากแชตเดิม และเรียกใช้จากหน้าปัด ก่อนที่ OpenAI จะมีแอปบนนาฬิกา",
-      "pubDate": "Wed, 02 Dec 2026 13:08:36 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796188904_1200_x_800__%288%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2_3.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/dhanin-chearavanont-national-outstanding-father-award-2026",
-      "title": "ธนินท์ เจียรวนนท์ รับรางวัลพ่อดีเด่นแห่งชาติ ปี 2569 พร้อมปาฐกถาพิเศษ “พลังของความเป็นพ่อ” ยกความดีให้คู่ชีวิต สะท้อนพลังครอบครัวสู่การสร้างสังคมผาสุก",
-      "link": "https://techsauce.co/news/dhanin-chearavanont-national-outstanding-father-award-2026",
-      "content": "ธนินท์ เจียรวนนท์ ประธานอาวุโสเครือซีพี รับรางวัลพ่อดีเด่นแห่งชาติ 2569 ภาคธุรกิจ พร้อมปาฐกถา ‘พลังของความเป็นพ่อ’ ยกความดี 70 คะแนนให้คุณหญิงเทวี และเล่าวิธีเลี้ยงลูกให้เป็นทั้งคนเก่งและคนดี",
-      "pubDate": "Wed, 02 Dec 2026 13:01:10 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796191097_%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%98%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B9%8C_%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%99%E0%B8%97%E0%B9%8C_800_%284%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172826",
-      "title": "Laravel เปิดตัวเฟรมเวิร์ก Rust เวอร์ชันเบต้า พร้อมขยาย Laravel Cloud รองรับ Rails, Django และ Go",
-      "link": "https://www.techtalkthai.com/laravel-launches-rust-framework-in-beta-and-opens-laravel-cloud-to-rails-django-and-go/",
-      "content": "Laravel ผู้พัฒนาเว็บเฟรมเวิร์กได้เปิดตัว Laravel Rust ซึ่งเป็นเฟรมเวิร์กแบบโอเพนซอร์สใหม่ในสถานะเบต้า โดยออกแบบมาเพื่อมอบประสบการณ์การใช้งานแบบครบวงจรให้แก่เหล่านักพัฒนาที่ใช้ภาษา Rust ในรูปแบบเดียวกับที่บริษัทได้นำเสนอให้แก่นักพัฒนา PHP มาตลอด 15 ปี การเปิดตัวครั้งนี้มาพร้อมกับการขยายบริการของ Laravel Cloud ซึ่งเป็นแพลตฟอร์มสำหรับแอปพลิเคชันแบบบริหารจัดการเต็มรูปแบบที่บริษัทได้เปิดตัวไปเมื่อเดือนกุมภาพันธ์ 2025 โดยในปัจจุบันแอปพลิเคชันที่สร้างด้วย Rails, Django, Node.js, Rust และ Go สามารถรันบนแพลตฟอร์มนี้ได้เคียงข้างกับแอปพลิเคชันที่ใช้ Laravel PHP, Symfony, Next.js และ Nuxt พร้อมด้วยทรัพยากรแอปพลิเคชัน ออโตสเกล และเวิร์กเกอร์ที่มีการบริหารจัดการสำหรับแต่ละแอปพลิเคชัน ทางบริษัทระบุว่า Laravel Rust ถูกออกแบบขึ้นใหม่ตั้งแต่ต้นโดยผู้ก่อตั้งและประธานเจ้าหน้าที่บริหาร Taylor Otwell ไม่ใช่การนำ Laravel PHP มาแปลทีละบรรทัด ทั้งนี้ Laravel ยังมุ่งเน้นนำเสนอเฟรมเวิร์กนี้ให้กับกลุ่มธุรกิจที่นักพัฒนา Laravel ได้ย้ายไปใช้ภาษา Rust แล้ว หัวใจสำคัญของบริการนี้คือไฟล์ไบนารีเพียงไฟล์เดียวที่สามารถนำไปดีพลอยได้ทันที และทำงานได้โดยไม่ต้องพึ่งพาตัวแปลภาษาหรือวงจรการบูตระบบ ทั้งนี้ ระบบกำหนดเส้นทาง …",
-      "pubDate": "Wed, 02 Dec 2026 05:53:39 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Laravel-logo.png",
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://it24hrs.com/?p=171240",
       "title": "Warren Buffett เสียชีวิตแล้วในวัย 96 ปี สองผู้นำ Apple ร่วมไว้อาลัย",
       "link": "https://it24hrs.com/2026/apple-warren-buffett-tribute/",
@@ -285,270 +406,6 @@
       "source": "IT24Hrs",
       "category": "General",
       "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172823",
-      "title": "Eon ระดมทุน 250 ล้านดอลลาร์ ช่วยองค์กรปกป้องและเตรียมข้อมูลให้พร้อมสำหรับ AI",
-      "link": "https://www.techtalkthai.com/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
-      "content": "สตาร์ทอัพแพลตฟอร์มข้อมูลบนคลาวด์ Eon เปิดเผยว่าบริษัทระดมทุนได้ 250 ล้านดอลลาร์ ด้วยมูลค่ากิจการ 7 พันล้านดอลลาร์ เพื่อนำไปใช้สนับสนุนการพัฒนาผลิตภัณฑ์ การขยายตลาดใหม่ และการเข้าซื้อกิจการ Eon ก่อตั้งขึ้นในปี 2024 โดยนำเสนอซอฟต์แวร์ที่ออกแบบมาเพื่อติดตามว่าบริษัทมีข้อมูลอะไรบ้าง ปกป้องข้อมูลเหล่านั้น และทำให้ข้อมูลดังกล่าวพร้อมสำหรับการใช้งานในแอปพลิเคชันปัญญาประดิษฐ์ ผลิตภัณฑ์แรกของบริษัทอย่าง Eon Data Protection มอบความสามารถในการกู้คืนบันทึกข้อมูลเฉพาะจากระบบสำรองข้อมูลที่ไม่สามารถแก้ไขได้และมีการแยกส่วนทางตรรกะ ข้อมูลจาก Eon ระบุว่าลูกค้าอย่าง SoFi Technologies สามารถลดกระบวนการกู้คืนข้อมูลที่เคยใช้เวลาเต็มวันให้เหลือเพียงไม่ถึง 5 นาที บริษัทอ้างว่าการสำรองข้อมูลแบบเพิ่มส่วนที่หลีกเลี่ยงการจัดเก็บข้อมูลซ้ำซ้อนช่วยลดต้นทุนโครงสร้างพื้นฐานในการสำรองข้อมูลได้อย่างมีนัยสำคัญ นอกจากนี้ Eon ยังระบุว่าการจัดเก็บข้อมูลสำรองในรูปแบบเปิดหมายความว่าประวัติการสำรองข้อมูลย้อนหลังหลายปีสามารถนำไปใช้สำหรับการวิเคราะห์และ AI ได้โดยไม่ต้องผ่านการกู้คืนข้อมูล เพื่อขยายการปกป้องดังกล่าวไปสู่เอเจนต์ AI ปัจจุบัน Eon ได้ค้นหาเอเจนต์ทั่วทั้งองค์กรโดยอัตโนมัติเพื่อสำรองข้อมูลเซสชันและการตั้งค่าของเอเจนต์เหล่านั้น ทีมงานยังสามารถตรวจสอบได้ว่าเอเจนต์แต่ละตัวสามารถเข้าถึงข้อมูลใดได้บ้าง ฟีเจอร์ที่เกี่ยวข้องอย่าง Eon Agent Rollback จะช่วยยกเลิกการเปลี่ยนแปลงที่เอเจนต์ทำกับข้อมูลของบริษัทโดยที่ยังคงรักษางานของบุคคลอื่นไว้ได้ หนึ่งในผลิตภัณฑ์ที่ Eon เปิดตัวในช่วงปีที่ผ่านมาคือ Eon Yukon ซึ่งเป็นเลเยอร์ข้อมูลที่รวมการนำเข้าข้อมูล การประมวลผล การดูแลรักษาตาราง …",
-      "pubDate": "Wed, 02 Dec 2026 05:33:19 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Eon-SeriesE.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172821",
-      "title": "AWS เปิดตัวเครื่องมือ Amazon Bedrock ใหม่สำหรับลดต้นทุนอินเฟอเรนซ์",
-      "link": "https://www.techtalkthai.com/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
-      "content": "Amazon Web Services ได้เปิดตัวเครื่องมือสองรายการที่ออกแบบมาเพื่อช่วยให้ลูกค้าสามารถลดค่าใช้จ่ายด้านอินเฟอเรนซ์ลงได้ เทคโนโลยีเหล่านี้เปิดตัวขึ้นในงาน AWS re:Invent ซึ่งเป็นงานประจำปีของยักษ์ใหญ่ด้านระบบคลาวด์ที่จัดขึ้นในเมืองลาสเวกัส รัฐเนวาดา โดยหน่วยงานของ Amazon ยังได้แนะนำบริการคลาวด์ใหม่ โมเดลภาษาขนาดใหญ่แบบโอเพนซอร์ส รวมถึงชิปรุ่นล่าสุดของบริษัทอีกด้วย เครื่องมือเพิ่มประสิทธิภาพด้านต้นทุนใหม่ทั้งสองรายการของ AWS สำหรับเวิร์กโหลดอินเฟอเรนซ์กำลังทยอยเปิดตัวบน Amazon Bedrock ซึ่งเป็นบริการที่ช่วยให้เข้าถึงโมเดลปัญญาประดิษฐ์หลายร้อยรายการจากทั้งบริษัทและพันธมิตร นอกจากนี้ยังมีเครื่องมือพัฒนาที่ช่วยอำนวยความสะดวกในงานต่าง ๆ เช่น การเชื่อมต่อเอเจนต์ AI เข้ากับระบบภายนอก เครื่องมือใหม่ชิ้นแรกคือ Amazon Bedrock Gateway ซึ่งไม่ได้เพียงทำงานร่วมกับโมเดลบน Bedrock เท่านั้น แต่ยังรวมถึง LLM ที่โฮสต์โดยผู้ให้บริการรายอื่นด้วย นอกจากนี้ ลูกค้ายังสามารถเชื่อมต่อเครื่องมือนี้เข้ากับโมเดลที่ทำงานบนโครงสร้างพื้นฐานภายในของตนเองได้อีกด้วย Bedrock Gateway ช่วยให้ผู้ดูแลระบบสามารถควบคุมได้ว่าพนักงานคนใดสามารถเข้าถึง LLM ใดได้บ้าง นอกจากนี้ยังช่วยป้องกันค่าใช้จ่ายด้านอินเฟอเรนซ์ที่บานปลาย โดยเมื่อผู้ใช้กำลังจะใช้จ่ายถึงขีดจำกัดที่บริษัทกำหนดไว้ Bedrock Gateway จะแจ้งเตือนผู้ดูแลระบบหรือบล็อกการเข้าถึงโมเดลโดยอัตโนมัติ เครื่องมือดังกล่าวจะบล็อกการใช้งาน LLM ที่มากเกินไปโดยอาศัยบริการระบุตัวตนอย่าง Okta และ Microsoft Entra …",
-      "pubDate": "Wed, 02 Dec 2026 05:16:23 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/06/AWS.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172819",
-      "title": "Nvidia เผยตัวอย่าง Nemotron 4 โมเดลเรือธงรุ่นใหม่",
-      "link": "https://www.techtalkthai.com/nvidia-nemotron-4-preview/",
-      "content": "Nvidia มีแผนที่จะเปิดซอร์สโค้ดชุดโมเดลปัญญาประดิษฐ์ที่ได้รับการปรับแต่งมาสำหรับงานด้านความรู้และงานที่เน้นความคุ้มค่าด้านต้นทุน โดยยักษ์ใหญ่ด้านชิปรายนี้ได้เผยตัวอย่างอัลกอริทึมดังกล่าวในงาน GTC DC ที่จัดขึ้นในกรุงวอชิงตัน ดี.ซี. ตระกูลโมเดลแบบเปิดรุ่นเรือธงใหม่ของ Nvidia มีชื่อว่า Nemotron 4 โดยบริษัทวางแผนที่จะปล่อยอัลกอริทึมตัวแรกในซีรีส์นี้คือ Nemotron 4 Super ในช่วงต้นปีหน้า ซึ่งได้รับการปรับแต่งมาเพื่อขับเคลื่อนเอเจนต์ AI ที่ต้องทำงานด้านความรู้ที่ใช้ระยะเวลานาน Nvidia ระบุในบล็อกโพสต์ว่าโมเดลนี้ “มีประสิทธิภาพการประมวลผลสูงขึ้นถึง 5 เท่าในการทดสอบด้านการเขียนโปรแกรม คณิตศาสตร์ และการใช้หลายภาษา” ทั้งนี้ในการประกาศไม่ได้ระบุจุดอ้างอิงที่ชัดเจนสำหรับผลลัพธ์ดังกล่าว แต่มีการคาดการณ์ว่า Nemotron 4 Super อาจมีความเร็วมากกว่ารุ่นก่อนหน้าอย่าง Nemotron 3 Super ถึง 5 เท่า ในอนาคตจะมีอัลกอริทึม Nemotron 4 อีกสองรุ่นตามมา รุ่นแรกคือ Ultra ซึ่งจะสามารถจัดการกับงานที่ซับซ้อนกว่ารุ่น Super ในขณะที่รุ่น Lightning จะแลกคุณภาพผลลัพธ์บางส่วนเพื่อเพิ่มประสิทธิภาพในการใช้ฮาร์ดแวร์ ทั้งนี้ Nvidia ยังไม่ได้กำหนดวันที่เปิดให้ใช้งานสำหรับทั้งสองรุ่น บริษัทได้เปิดเผยว่าโมเดล Nemotron …",
-      "pubDate": "Wed, 02 Dec 2026 05:00:20 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2025/12/nvidia-headquarters-banner-2025.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172569",
-      "title": "Fairtex เดินหน้าวางระบบ ERP เร่งสร้างความเติบโตให้กับธุรกิจอย่างมั่นคง ด้วยโซลูชัน Infor และ Cuscen จาก Triforce",
-      "link": "https://www.techtalkthai.com/triforce-fairtex-accelerates-growth-with-infor-cuscen-erp/",
-      "content": "มวยไทยนั้นได้กลายเป็นหนึ่งใน Soft Power สำคัญของประเทศไทย ที่นอกจากจะเป็นตัวกลางในการเผยแพร่ศิลปะการต่อสู้ประจำชาติไปสู่สายตาชาวโลกแล้ว มวยไทยก็ยังเป็นอีกหนึ่งโอกาสที่ทำให้ธุรกิจไทยสามารถเติบโตได้อย่างรวดเร็วมั่นคง Fairtex ผู้ผลิตและส่งออกอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA)การเติบโตสู่ระดับโลกของ Fairtex นี้ ได้สร้างความท้าทายในการบริหารธุรกิจและการเงิน ทำให้ Fairtex ได้ตัดสินใจปรับใช้งาน ERP ในการบริหารธุรกิจอย่างเป็นระบบ เพื่อรองรับและช่วยให้การเติบโตในแบบก้าวกระโดดนี้เป็นไปอย่างมั่นใจ     ในบทความนี้ เราจะพาทุกท่านไปรู้จักกับธุรกิจของ Fairtex พร้อมการตัดสินใจใช้ระบบ ERP ในแบบผสมผสานระหว่าง Infor SunSystems Cloud ที่มีความโดดเด่นด้านการบริหารจัดการบัญชีและจัดทำรายงานทางการเงินในเชิงลึกเพื่อให้ผู้บริหารสามารถวิเคราะห์ตัดสินใจและวางแผนธุรกิจได้อย่างแม่นยำ และ Cuscen ERP ที่มีจุดเด่นด้านการบริหารจัดการวัตถุดิบ และการผลิต ซึ่งเป็นอีกหัวใจสำคัญของ Fairtex ในฐานะของผู้ผลิตเสื้อผ้าและอุปกรณ์กีฬาในระดับพรีเมี่ยมนั่นเอง Fairtex: ผู้ส่งออกและผู้ผลิตอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับอุตสาหกรรมมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA) ที่มีลูกค้าอยู่ทั่วโลก หากพูดถึงมวยไทย Fairtex หรือ บริษัท แฟร์เท็กซ์ อีควิปเม้นท์ จำกัด คงเป็นหนึ่งในชื่อที่มีความสัมพันธ์กับมวยไทยอย่างที่ปฏิเสธไม่ได้ ในฐานะของผู้ส่งออกและผู้ผลิตอุปกรณ์การต่อสู้และเสื้อผ้าสำหรับอุตสาหกรรมมวยไทยและศิลปะการต่อสู้แบบผสมผสาน (MMA) ชั้นนำ ที่มีโรงงานอยู่ในประเทศไทย …",
-      "pubDate": "Wed, 02 Dec 2026 04:39:50 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/11/images-640x162.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/gs1-thailand-annual-meeting-2026-smart-barcode-digital-labeling-dpp",
-      "title": "GS1 Thailand เปิดทิศทางปี 2570 ดัน SMART Barcode ยกระดับธุรกิจไทยสู่ตลาดโลก ภายใต้การนำของ ‘พิภพ โชควัฒนา’",
-      "link": "https://techsauce.co/news/gs1-thailand-annual-meeting-2026-smart-barcode-digital-labeling-dpp",
-      "content": "GS1 Thailand ประกาศทิศทางปี 2570 ภายใต้ประธานวาระใหม่ พิภพ โชควัฒนา เดินหน้า SMART Barcode ร่วมกับ อย. และเครือ CP ขยายฉลากดิจิทัล และเตรียมผู้ส่งออกไทยรับกฎ DPP ของยุโรป ในงานที่เปิดให้คนทั่วไปร่วมครั้งแรก",
-      "pubDate": "Wed, 02 Dec 2026 11:09:25 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796106307_SMART_Barcode_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172810",
-      "title": "อธิปไตยทางดิจิทัลในยุค AI: ทางเลือก การควบคุม และอิสระที่กำหนดได้เอง [PR]",
-      "link": "https://www.techtalkthai.com/red-hat-digital-sovereignty-in-the-ai-era-pr/",
-      "content": "ช่วงไม่กี่ปีที่ผ่านมา การใช้ AI เป็นเหมือนช่วงทดลองสนามที่ทุกอุตสาหกรรมต่างเร่งทดสอบ LLM และทำการทดสอบต้นแบบ (proof of concept: PoC) อย่างรวดเร็ว เพื่อดูความเป็นไปได้ต่าง ๆ แต่ช่วงเวลาแห่งการลองผิดลองถูกนั้นได้จบลงอย่างเป็นทางการแล้ว ปัจจุบัน AI ได้ก้าวเข้ามาเป็นส่วนหนึ่งของการดำเนินงานหลักในองค์กร และเปลี่ยนสถานะจากแนวคิดใหม่ ๆ ไปสู่เกณฑ์สำคัญที่ใช้ตัดสินใจในการจัดซื้อจัดจ้างเชิงกลยุทธ์   Credit: Red Hat เมื่อ AI เข้ามารับผิดชอบงานที่สำคัญต่อองค์กร ผู้บริหารระดับสูงจึงต้องเผชิญกับโจทย์ยากว่า จะขยายขีดความสามารถของ AI ให้รวดเร็วได้อย่างไร โดยไม่ต้องสูญเสียการมีอำนาจควบคุมข้อมูล เทคโนโลยี และการดำเนินธุรกิจของตนเอง รายงานล่าสุดจาก Forrester เรื่อง The Top 10 Trends In Sovereign AI, 2026 ระบุว่า sovereign AI (AI ที่องค์กรหรือประเทศมีอำนาจควบคุมจัดการได้เอง) กำลังขยายตัวอย่างรวดเร็วครอบคลุมทุกระดับชั้นของเทคโนโลยี ตั้งแต่ชั้นโครงสร้างพื้นฐาน โมเดล ข้อมูล ไปจนถึงรูปแบบการดำเนินงาน ปัจจัยหลักมาจากแรงกดดันทางภูมิรัฐศาสตร์ …",
-      "pubDate": "Wed, 02 Dec 2026 03:53:26 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2021/02/cover-redhat-600x314.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "152293 at https://www.blognone.com",
-      "title": "YouTube ออก Recap สรุปไฮไลท์และพฤติกรรมการดูเนื้อหาต่าง ๆ ตลอดปีที่ผ่านมา",
-      "link": "https://www.blognone.com/node/152293",
-      "content": "YouTube ออก Recap สรุปไฮไลท์และพฤติกรรมการดูเนื้อหาต่าง ๆ ตลอดปีที่ผ่านมา\n\n  \nBody\nYouTube ออกหน้าสรุปพฤติกรรมและไฮไลท์การรับชมคอนเทนต์บนแพลตฟอร์มสำหรับผู้ใช้งานแต่ละคนตลอดปีที่ผ่านมาในชื่อ YouTube Recap โดยมีเนื้อหา 13 ส่วน ทั้งพฤติกรรมการรับชม ความสนใจ ไฮไลท์แต่ละเดือน หัวข้อที่ดูมากที่สุด สรุปออกมาเป็นธีมต่าง ๆ โดยมีทั้งส่วน YouTube Recap และ YouTube Music Recap\nสำหรับปีนี้ YouTube Recap ยังเพิ่มลูกเล่นให้ดูประวัติย้อนหลังของปีก่อนหน้า ย้อนไป 6 ปี เพื่อนำเสนอรูปแบบการรับชม-ฟังเนื้อหาที่เปลี่ยนไปของแต่ละคน\nผู้ใช้งานที่เป็นครีเอเตอร์มีช่องของตนเอง และมีผู้ติดตามมากกว่า 5,000 คน ในหน้า Recap จะมีสรุปภาพรวมของผู้ติดตามอีกด้วย\nRecap เริ่มแสดงผลแล้วในแอป YouTube สำหรับผู้ใช้งานทั่วโลก หรือเข้าผ่าน youtube.com/recap ได้เช่นกัน\nที่มา: YouTube\narjin\nWed, 02/12/2026 - 10:47",
-      "pubDate": "Wed, 02 Dec 2026 03:47:10 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172811",
-      "title": "Microsoft เพิ่มระบบตรวจสอบ CAPTCHA บน Entra ID MFA ป้องกันการโจมตีอัตโนมัติผ่าน SMS และ Voice",
-      "link": "https://www.techtalkthai.com/microsoft-entra-id-mfa/",
-      "content": "Microsoft เพิ่มมาตรการป้องกัน Automated Fraud บนบริการยืนยันตัวตน Microsoft Entra ID สำหรับบัญชีผู้ใช้งานที่ยังใช้ Multifactor Authentication หรือ MFA ผ่านระบบโทรศัพท์อย่าง SMS และ Voice Call โดยอัปเดตล่าสุดระบุว่า ระบบยืนยันตัวตนรูปแบบ Anti-bot หรือ CAPTCHA ตามระดับความเสี่ยงเริ่มทยอยเปิดใช้งานตั้งแต่ช่วงกลางเดือนพฤศจิกายน 2026 เป็นต้นมา กลไกนี้ทำงานเฉพาะเมื่อระบบตรวจพบความพยายามทำ MFA ที่เข้าข่ายพฤติกรรมอัตโนมัติหรือน่าสงสัย โดยจะแสดงหน้าต่างให้ผู้ใช้งานยืนยันตัวตนผ่าน CAPTCHA ก่อนที่ Microsoft จะส่งรหัสยืนยันทาง SMS หรือโทรออกเพื่อแจ้งรหัส การเปลี่ยนแปลงนี้ส่งผลโดยตรงต่อองค์กรที่ใช้บริการ Microsoft 365 และเปิดใช้งาน MFA ผ่านข้อความหรือโทรศัพท์สำหรับ Microsoft Entra ID อย่างไรก็ตาม Microsoft ได้แจ้งเตือนผู้ดูแลระบบไอทีให้ระมัดระวังเรื่องการตั้งค่าความปลอดภัยเครือข่าย เนื่องจากนโยบาย Firewall, Proxy หรือระบบคัดกรองเว็บไซต์ที่เข้มงวดเกินไปอาจขัดขวางการโหลดหน้าต่างตรวจสอบดังกล่าว ส่งผลให้ผู้ใช้งานไม่สามารถรับรหัส SMS หรือสายเรียกเข้าได้ …",
-      "pubDate": "Wed, 02 Dec 2026 03:19:01 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-02T101730.389-640x336.jpg",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18342",
-      "title": "แจ้งเตือน! พบแคมเปญ React2Keys ใช้ช่องโหว่ React2Shell โจมตีเซิร์ฟเวอร์ ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ ส่งผลกระทบต่อระบบที่ใช้ React Server Components และ Next.js",
-      "link": "https://www.thaicert.or.th/2026/12/02/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-react2keys-%e0%b9%83%e0%b8%8a%e0%b9%89/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! พบแคมเปญ React2Keys ใช้ช่องโหว่ React2Shell โจมตีเซิร์ฟเวอร์ ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ ส่งผลกระทบต่อระบบที่ใช้ React Server Components และ Next.js first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Wed, 02 Dec 2026 03:04:20 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/react2keys-1024x586.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172805",
-      "title": "GS1 Thailand เปิดทิศทางปี 2570 ดัน SMART Barcode ยกระดับธุรกิจไทยสู่ตลาดโลก ภายใต้การนำของ “นายพิภพ โชควัฒนา” [PR]",
-      "link": "https://www.techtalkthai.com/gs1-thailand-annual-meeting-2026-pr/",
-      "content": "ประสบความสำเร็จในการยกระดับงานประชุมสู่ Business Forum รูปแบบใหม่ กระแสตอบรับเกินคาด ผู้ร่วมงานคับคั่งตลอดวัน พร้อมชูความร่วมมือกับ อย. ด้าน Digital Labeling และเตรียมธุรกิจไทยรับกฎ DPP ของยุโรป บาร์โค้ดบนสินค้าที่เราคุ้นเคยไม่ได้มีไว้เพียงสแกนราคาที่จุดชำระเงิน แต่เป็นมาตรฐานสากลที่ช่วยระบุตัวตนและเชื่อมโยงข้อมูลสินค้า ตั้งแต่การผลิต คลังสินค้า การขนส่ง การจัดจำหน่าย ไปจนถึงมือผู้บริโภค โดยมี GS1 องค์กรระดับโลกที่ดูแลมาตรฐานดังกล่าว ผ่านเครือข่ายในประเทศต่าง ๆ รวมถึงสถาบันรหัสสากล (GS1 Thailand) ซึ่งดำเนินงานภายใต้สภาอุตสาหกรรมแห่งประเทศไทย GS1 Thailand ประสบความสำเร็จในการจัดงานประชุมใหญ่สามัญประจำปี 2569 (GS1 Thailand Annual Meeting 2026) ภายใต้แนวคิด “PASSPORT TO THE GLOBAL MARKET” เมื่อวันที่ 30 พฤศจิกายน 2569 ณ โรงแรมแกรนด์ เซนเตอร์ พอยต์ เพรสทีจ กรุงเทพ …",
-      "pubDate": "Wed, 02 Dec 2026 02:50:32 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gs1prkv-640x335.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/warren-buffett-dies-at-96",
-      "title": "Warren Buffett นักลงทุนตำนานแห่ง Berkshire Hathaway จากไปในวัย 96 ปี",
-      "link": "https://techsauce.co/news/warren-buffett-dies-at-96",
-      "content": "Berkshire Hathaway ประกาศเมื่อวันที่ 1 ธันวาคม 2026 ตามเวลาสหรัฐฯ ว่า Warren Buffett ประธานกิตติคุณ (Chairman Emeritus) ของบริษัท เสียชีวิตอย่างสงบด้วยวัย 96 ปี แถลงการณ์ของบริษัทไม่ได้ระบุสาเหตุการเสียชีวิต Buffett เป็นที่รู้จักในฉายา 'Oracle of Oma",
-      "pubDate": "Wed, 02 Dec 2026 07:41:32 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796172100_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%2850%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172791",
-      "title": "Amazon เปิดตัว Trainium3SR ใช้ชิป SRAM เร่ง AI Inference พร้อม Graviton5 Instance ใหม่และ Nitro v7",
-      "link": "https://www.techtalkthai.com/amazon-trainium3sr-sram-chip-faster-ai-inference-graviton5-nitro-v7/",
-      "content": "Amazon เปิดตัว Trainium3SR ระบบ AI Inference ที่จับคู่ Trainium3 กับชิปใหม่ที่ใช้ SRAM เพื่อเร่งการสร้าง Token ให้เร็วขึ้นและประหยัดพลังงานกว่าเดิม พร้อมเปิดตัว Graviton5 Instance ใหม่ 6 รุ่น, Nitro v7 และอัปเดตความคืบหน้าของ Trainium4 การตอบคำถามของโมเดล AI แบ่งออกเป็น 2 ช่วง ช่วงแรกคือ Prefill ที่โมเดลอ่าน Prompt ทั้งหมดและสร้าง Working Memory ของบทสนทนา ซึ่งใช้ Compute สูงและทำงานได้ดีบน Trainium3 ส่วนช่วงที่สองคือ Decode ที่โมเดลสร้างคำตอบออกมาทีละ Token โดยทุกครั้งที่สร้าง Token ใหม่ ชิปต้องอ่าน Weight ทั้งหมดของโมเดลจากหน่วยความจำ ความเร็วของ Decode จึงขึ้นอยู่กับการเคลื่อนย้ายข้อมูลเป็นหลัก แม้ชิป AI …",
-      "pubDate": "Tue, 01 Dec 2026 23:14:47 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/trainium-hero-amazon-news-640x360.jpeg",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172789",
-      "title": "Amazon เปิดตัว Ergo โมเดล AI แบบ Open-Weights ขนาด 1.1T Parameters สำหรับงาน Coding และ AI Agent",
-      "link": "https://www.techtalkthai.com/amazon-launches-ergo-open-weights-ai-model-for-coding-and-agents/",
-      "content": "Amazon เปิดตัว Ergo โมเดล Agentic Reasoning แบบ Open-Weights สำหรับงาน Software Engineering และ AI Agent ในองค์กร ใช้งานได้ทั้งบน Amazon Bedrock ด้วยความเร็วกว่า 400 Output Token ต่อวินาที และดาวน์โหลดไปรันบนฮาร์ดแวร์ของตัวเองได้ Amazon Ergo พัฒนาโดยทีม Amazon Frontier Model Research (FMR) เป็นโมเดลแบบ Mixture-of-Experts (MoE) Transformer ที่มี Parameter รวม 1.1T โดยมี Active Parameter 55B ต่อ Token รองรับ Context Window 1 ล้าน Token และ Output สูงสุด …",
-      "pubDate": "Tue, 01 Dec 2026 23:14:44 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2017/09/amazon_aws_logo_smile_banner-600x300.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18331",
-      "title": "แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้",
-      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-nfs2root-%e0%b8%9a%e0%b8%99%e0%b9%80/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! ช่องโหว่ NFS2ROOT บนเซิร์ฟเวอร์ NFS ของ Linux Kernel ที่เปิดโอกาสให้ผู้โจมตีเข้าถึงสิทธิ์ Root ได้ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 01 Dec 2026 13:20:13 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/NFS2Root-1024x576.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172701",
-      "title": "AwareAI Webinar: ทำไม AI ที่เดโมแล้ว “ว้าว” ถึงยังรันธุรกิจให้คุณไม่ได้จริง? [15 ธ.ค. | 14:00]",
-      "link": "https://www.techtalkthai.com/awareai-webinar-your-ai-demo-works-why-isnt-it-running-your-business/",
-      "content": "AwareAI ชวนผู้บริหารองค์กร หัวหน้าทีม IT, Data, Digital Transformation, Project Manager รวมถึง ผู้ที่สนใจและต้องการเห็นภาพรวมของความท้าทายในการออกแบบโซลูชันและสถาปัตยกรรมระบบ AI สำหรับองค์กร เข้าร่วมงานสัมมนาออนไลน์หัวข้อ “ทำไม AI ที่เดโมแล้ว “ว้าว” ถึงยังรันธุรกิจให้คุณไม่ได้จริง? Your AI Demo Works. Why Isn’t It Running Your Business? ร่วมหาคำตอบและแนวทางแก้ไข วันที่ 15 ธันวาคม 2026 เริ่มเวลา 14:00 น. ผ่านทาง Zoom Webinar หลายองค์กรในวันนี้ต่างเคยผ่านโมเมนต์ที่ตื่นเต้นกับการทำ Proof of Concept (PoC) หรือเดโม AI ที่ตอบคำถามได้แม่นยำ สร้างคอนเทนต์ได้รวดเร็ว หรือวิเคราะห์ข้อมูลได้น่าประทับใจ แต่เมื่อถึงเวลาต้องนำ AI เหล่านั้นขึ้นระบบจริง (Production) เพื่อใช้งานในระดับองค์กร …",
-      "pubDate": "Tue, 01 Dec 2026 12:53:32 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Facebook-1200-x-628@2x2.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172770",
-      "title": "Datadog ยกระดับการปฏิบัติการสู่ระบบอัตโนมัติเต็มรูปแบบด้วยความสามารถใหม่ของ Bits AI และ AI Control Plane [PR]",
-      "link": "https://www.techtalkthai.com/datadog-fully-automate-operation-by-bits-ai-and-ai-control-plane-pr/",
-      "content": "Datadog, Inc. แพลตฟอร์มชั้นนำด้าน Observability และ Security ที่ขับเคลื่อนด้วย AI ประกาศเปิดตัวความสามารถใหม่ของ Bits AI ที่ช่วยให้ AI Agent สามารถตรวจจับ ตรวจสอบสาเหตุ และแก้ไขปัญหาได้โดยอัตโนมัติ ตั้งแต่การแจ้งเตือนครั้งแรกไปจนถึงการกู้คืนระบบ นอกจากนี้ Datadog ยังประกาศเปิดตัว AI Control Plane ใหม่ ที่ช่วยให้องค์กรสามารถวิเคราะห์พฤติกรรมของ AI Agent ได้อย่างต่อเนื่อง พร้อมยกระดับคุณภาพการทำงานของ Agent ควบคู่ไปกับการบริหารจัดการความเสี่ยงและควบคุมต้นทุนในการใช้งาน คุณ Olivier Pomel ผู้ร่วมก่อตั้งและประธานเจ้าหน้าที่บริหารของ Datadog กล่าวว่า “การปล่อยให้ AI ทำงานได้ด้วยตนเองโดยปราศจากความสามารถในการมองเห็นและตรวจสอบการทำงาน ถือเป็นความเสี่ยงที่ไม่มีองค์กรใดสามารถแบกรับได้ ด้วยการเปิดตัวผลิตภัณฑ์และความสามารถใหม่ในครั้งนี้ Datadog ช่วยให้องค์กรสามารถขับเคลื่อนการทำงานของ AI ได้อย่างอิสระในสองด้าน ได้แก่ ความสามารถใหม่ของ Bits AI ที่สามารถดำเนินการแทนทีมวิศวกร และ AI Control …",
-      "pubDate": "Tue, 01 Dec 2026 11:02:40 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/datadogautomatedpr-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/slopaganda-oxford-word-of-the-year-2026",
-      "title": "รู้จัก Slopaganda คำแห่งปี 2026 จาก Oxford เทรนด์คอนเทนต์ AI ปั่นกระแสยุคใหม่",
-      "link": "https://techsauce.co/news/slopaganda-oxford-word-of-the-year-2026",
-      "content": "ทำความรู้จัก Slopaganda คำแห่งปี 2026 จาก Oxford เมื่อโฆษณาชวนเชื่อยุค AI ไม่จำเป็นต้องเนียนเหมือนจริง แค่ปั่นอารมณ์ให้คนขำและแชร์ต่อก็ชนะแล้ว",
-      "pubDate": "Tue, 01 Dec 2026 17:53:54 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796122301_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-01T174646.910.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172764",
-      "title": "ภัยไซเบอร์ยุค AI ระลอกใหม่ เร่งองค์กรไทยยกระดับระบบป้องกันภัยคุกคาม [PR]",
-      "link": "https://www.techtalkthai.com/google-cloud-warns-about-new-wave-of-cyber-attack-pr/",
-      "content": "รายงานภัยคุกคามทางไซเบอร์ระดับโลกล่าสุดจาก Google ระบุว่า องค์กรไทยจำเป็นต้องยกระดับการป้องกันภัยคุกคามทางไซเบอร์ให้มากกว่าเพียงการจัดตั้งทีมงานใหม่หรือการกำหนดมาตรการรับมือเพิ่มเติม เพื่อให้สามารถรับมือกับการโจมตีทางไซเบอร์ที่ใช้เครื่องมือ AI ซึ่งมีทั้งความรวดเร็ว ขอบเขตการโจมตีที่กว้างขวาง และความซับซ้อนที่เพิ่มสูงขึ้น รายงาน AI Threat Tracker ประจำไตรมาส 4 ปี 2569 พบว่า เครื่องมือ AI ช่วยให้ผู้ไม่หวังดีสามารถก่อเหตุโจมตีทางไซเบอร์ได้ง่ายและรวดเร็วยิ่งขึ้น รวมถึงเพิ่มจำนวนการโจมตีได้มากขึ้นอย่างมีนัยสำคัญ แม้ผู้โจมตีจะมีทักษะทางเทคนิคไม่สูงก็ตาม โดยรายงานได้ระบุแนวโน้มสำคัญหลายประการที่อาจส่งผลกระทบต่อองค์กรในประเทศไทย ดังนี้ “LLMjacking” หรือการลักลอบใช้เครื่องมือ AI ขององค์กร โดยอาชญากรไซเบอร์นำข้อมูลบัญชีเข้าสู่ระบบที่ขโมยมาใช้เข้าถึงเครื่องมือ AI ขององค์กร ก่อนนำสิทธิ์การใช้งานไปขายต่อในตลาดมืด ทำให้องค์กรเจ้าของบัญชีต้องแบกรับค่าใช้จ่ายจากการใช้งานที่ไม่ได้รับอนุญาต ซึ่งในบางกรณีสูงถึง 100,000 ดอลลาร์สหรัฐ (ประมาณ 3.3 ล้านบาท) ต่อวัน การฉ้อโกงบนแพลตฟอร์มอีคอมเมิร์ซและการขโมยข้อมูลส่วนบุคคลเพื่อสวมรอยตัวตนมีแนวโน้มเพิ่มสูงขึ้น เนื่องจากเครื่องมือ AI ช่วยให้แม้แต่ผู้ที่ไม่มีความเชี่ยวชาญด้านเทคนิคมากนักก็สามารถสร้างกลโกงออนไลน์ที่ซับซ้อนและใช้ภาษาไทยได้อย่างลื่นไหลในเวลาอันรวดเร็ว การโจมตีทางไซเบอร์ที่มุ่งเป้าไปยังภาคส่วนยุทธศาสตร์สำคัญ อาทิ ธนาคาร ธุรกิจโทรคมนาคม และสาธารณูปโภค มีแนวโน้มทวีความรวดเร็วและถี่ขึ้น โดยผู้โจมตีอาศัย LLM (Large Language …",
-      "pubDate": "Tue, 01 Dec 2026 10:48:26 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/googlethreatpr-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172760",
-      "title": "การ์ทเนอร์ คาดการณ์ อีก 4 ปี AI หนุนจ้างงานเพิ่ม 1.7 ล้านตำแหน่ง [PR]",
-      "link": "https://www.techtalkthai.com/gartner-predicts-on-ai-support-employment-pr/",
-      "content": "การ์ทเนอร์ อิงค์ บริษัทวิจัยและให้คำปรึกษาด้านข้อมูลเชิงลึกทางธุรกิจและเทคโนโลยี คาดการณ์ว่า อีกสี่ปีข้างหน้า (พ.ศ. 2573) AI จะผลักดันให้เกิดตำแหน่งงานใหม่เพิ่มขึ้นถึง 1.7 ล้านตำแหน่ง  การ์ทเนอร์ยังระบุว่า AI จะสร้างงานใหม่ได้มากกว่าจำนวนงานที่ถูก AI ทดแทน กล่าวคือจะก่อให้เกิดตำแหน่งงานใหม่ ๆ ถึง 10.6 ล้านตำแหน่ง ขณะที่ลดตำแหน่งงานเดิมลง 8.9 ล้านตำแหน่งทั่วโลก เฮเลน พอยเตอแวง (Helen Poitevin) รองประธานฝ่ายวิเคราะห์อาวุโสการ์ทเนอร์ กล่าวว่า “องค์กรที่นำ AI ไปประยุกต์ใช้ได้อย่างรุดหน้าที่สุด จะไม่มองว่า AI เป็นเพียงเครื่องมือทดแทนแรงงานมนุษย์ แต่จะมองว่าเป็นตัวเร่งพลิกโฉมการดำเนินงานและสร้างสมดุลใหม่ระหว่างศักยภาพบุคลากรกับเทคโนโลยี เพื่อชิงความได้เปรียบในตลาดที่เปลี่ยนแปลงตลอดเวลา โดยองค์กรเหล่านี้จะดำเนินการเพื่อสร้างความเชื่อมั่นว่ามูลค่าเศรษฐกิจของ AI นั้นมีมากกว่าแค่การเข้ามาแทนที่แรงงานคน” ในปี พ.ศ. 2569 หนึ่งในผลกระทบที่เด่นชัดที่สุดต่อตลาดแรงงาน คือการที่ผู้บริหารตัดสินใจ “ชะลอ” การสร้างตำแหน่งงานและการจ้างงานใหม่ลงถึง 1.3 ล้านตำแหน่ง ควบคู่ไปกับงานที่หายไปถึง 2.2 ล้านตำแหน่ง และการเกิดงานใหม่ราว 1.6 …",
-      "pubDate": "Tue, 01 Dec 2026 10:38:35 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/gartnertpr-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18330",
-      "title": "แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที",
-      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-12/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! ช่องโหว่ระดับ Critical ใน Erlang/OTP กระทบระบบที่เชื่อมต่อผ่าน TLS 1.2 และ DTLS 1.2 ควรเร่งอัปเดตแพตช์ทันที first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 01 Dec 2026 10:30:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Erlang_OTP-1024x576.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172754",
-      "title": "Scanner เปิดตัวระบบตรวจจับความผิดปกติผ่านการวิเคราะห์ล็อกสเกลใหญ่",
-      "link": "https://www.techtalkthai.com/scanner-launches-anomaly-detection-of-threats-across-log-analysis-at-scale/",
-      "content": "Scanner สตาร์ทอัพจากซานฟรานซิสโกที่ให้บริการแพลตฟอร์มข้อมูลด้านความมั่นคงปลอดภัยที่ช่วยให้สามารถวิเคราะห์ล็อกได้อย่างรวดเร็ว ได้ประกาศเปิดตัวระบบตรวจจับความผิดปกติ (anomaly detection) ซึ่งเป็นเครื่องมือตรวจจับภัยคุกคามด้วยปัญญาประดิษฐ์สำหรับองค์กร ในอุตสาหกรรมปัจจุบัน การตรวจจับตามค่าพื้นฐาน (baseline detection) เช่น การระบุพฤติกรรมผู้ใช้ที่เบี่ยงเบนไปจากปกติ เป็นสิ่งที่สามารถทำได้อยู่แล้ว ตัวอย่างเช่น เครื่องมือด้านความมั่นคงปลอดภัยแบบดั้งเดิมสามารถแจ้งเตือนได้หากผู้ใช้จู่ ๆ ทำการล็อกอินเพิ่มขึ้นเป็น 10 เท่าจากปกติ หรือมีการเรียกใช้งานผ่าน API มากผิดปกติ รวมถึงการล็อกอินจากประเทศใหม่ ๆ อย่างไรก็ตาม Scanner โต้แย้งว่าการสแกนตามค่าพื้นฐานนั้นมีค่าใช้จ่ายสูงและต้องอาศัยข้อมูลที่จัดเก็บย้อนหลังนานหลายสัปดาห์ บริษัทต่าง ๆ อาจจำเป็นต้องคัดเลือกข้อมูลที่จะนำมาใช้เพื่อหลีกเลี่ยงการจัดเก็บและเฝ้าสังเกตข้อมูลจำนวนมากเกินไปพร้อมกัน ซึ่งอาจทำให้สูญเสียสัญญาณที่มีประโยชน์ไป เครื่องมือด้านความมั่นคงปลอดภัยแบบดั้งเดิมมักคิดค่าบริการในราคาที่สูงสำหรับข้อมูลทุก ๆ กิกะไบต์ที่นำเข้าสู่ระบบ ทำให้ล็อกจำนวนมากยังคงไม่ได้รับการตรวจสอบ รวมถึงเซิร์ฟเวอร์สำหรับการสร้างซอฟต์แวร์และรีโพซิทอรีภายใน ซึ่งอาจกลายเป็นพื้นที่ลับตาที่ผู้บุกรุกสามารถเคลื่อนไหวได้โดยไม่มีใครเห็น Cliff Crosland ผู้ร่วมก่อตั้งและประธานเจ้าหน้าที่บริหารกล่าวว่า “ลองนึกภาพพิพิธภัณฑ์ที่สามารถจ่ายเงินเปิดกล้องวงจรปิดได้เพียง 10 ตัวจากทั้งหมด 100 ตัว นั่นคือวิธีที่บริษัทส่วนใหญ่จัดการกับล็อกด้านความมั่นคงปลอดภัยของตนในปัจจุบัน วิธีการนี้อาจใช้ได้ผลในตอนที่ผู้โจมตีเข้ามาทางประตูหน้าเพียงอย่างเดียว แต่ผู้โจมตีที่ใช้ AI ในปัจจุบันนั้นเข้ามาทางหลังคาและลิฟต์ขนของ” Scanner ทำการคำนวณค่าพื้นฐานทันทีที่มีล็อกเข้ามาและทำงานบนสถาปัตยกรรมดัชนีแบบกระจายศูนย์ ซึ่งสร้างประสิทธิภาพด้วยการประมวลผลแบบขนาน ทำให้สามารถเรียกใช้การตรวจจับเดิมอย่างต่อเนื่องกับทุกล็อกที่บริษัทจัดเก็บ ไม่ใช่เพียงแค่ข้อมูลกลุ่มเล็ก …",
-      "pubDate": "Tue, 01 Dec 2026 08:56:44 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Scanner-logo.png",
-      "readTime": "5 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18316",
-      "title": "easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย",
-      "link": "https://www.thaicert.or.th/2026/12/01/easydns-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%ab%e0%b8%95%e0%b8%b8%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5%e0%b8%a3%e0%b8%b1%e0%b9%88%e0%b8%a7%e0%b9%84/",
-      "content": "663/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 easyDNS ผู […]\nThe post easyDNS ยืนยันเหตุข้อมูลรั่วไหล พบ AWS Access Keys และค่าแฮชรหัสผ่านอีเมลถูกขโมย first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 01 Dec 2026 07:42:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-1024x768.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18315",
-      "title": "พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ จาก 400 องค์กร",
-      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-react2keys-%e0%b9%83%e0%b8%8a%e0%b9%89-ai-%e0%b8%82%e0%b9%82%e0%b8%a1%e0%b8%a2%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9/",
-      "content": "662/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 บริษัทด้าน […]\nThe post พบแคมเปญ React2Keys ใช้ AI ขโมยข้อมูลรับรองการเข้าถึงระบบกว่า 50,000 รายการ จาก 400 องค์กร first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 01 Dec 2026 07:41:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-1024x768.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18317",
-      "title": "หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น",
-      "link": "https://www.thaicert.or.th/2026/12/01/%e0%b8%ab%e0%b8%99%e0%b9%88%e0%b8%a7%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%a7%e0%b8%b2%e0%b8%a1%e0%b8%a1%e0%b8%b1%e0%b9%88%e0%b8%99%e0%b8%84%e0%b8%87%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84/",
-      "content": "661/69 (IT) ประจำวันอังคารที่ 1 ธันวาคม 2569 นักงานความ […]\nThe post หน่วยงานความมั่นคงทางไซเบอร์ของเยอรมนี เร่งตรวจสอบประเด็นข่าวการถอดรหัส RSA-2048 ได้สำเร็จ พร้อมแนะแนวทางเตรียมความพร้อมรับมือเบื้องต้น first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 01 Dec 2026 07:40:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-1024x768.png",
       "readTime": "1 นาที"
     },
     {
@@ -561,39 +418,6 @@
       "category": "General",
       "thumbnail": null,
       "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172752",
-      "title": "Dario Amodei เผยข้อเสนอนโยบาย AI พร้อมความพยายามด้านความปลอดภัยภายใน Anthropic",
-      "link": "https://www.techtalkthai.com/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
-      "content": "Dario Amodei ประธานเจ้าหน้าที่บริหารของ Anthropic ได้เผยแพร่ชุดข้อเสนอแนะสำหรับวิธีที่ผู้กำหนดนโยบายสามารถจัดการกับความเสี่ยงของปัญญาประดิษฐ์ เขาได้สรุปคำแนะนำเหล่านั้นไว้ในบทความขนาดยาวซึ่งครอบคลุมถึงความพยายามด้านความปลอดภัยภายในของบริษัทด้วย ตามคำกล่าวของ Amodei ทาง Anthropic ได้ตัดสินใจหยุดการพัฒนาโมเดลระดับแนวหน้าตัวถัดไปไว้ชั่วคราวเพื่อจัดการกับความเสี่ยงด้านความปลอดภัยที่อาจเกิดขึ้น โดยไม่กี่ชั่วโมงหลังจากบทความดังกล่าวถูกเผยแพร่ OpenAI ก็ได้ออกบล็อกโพสต์ที่ครอบคลุมประเด็นสำคัญหลายประการที่คล้ายคลึงกัน “ในโลกที่มีผู้เล่นจำนวนมากที่สามารถสร้าง AI ที่ทรงพลังได้ วิธีการดำเนินการมีความสำคัญอย่างยิ่ง” Amodei เขียนไว้ บทความดังกล่าวประกอบด้วยข้อเสนอแนะเชิงนโยบาย 5 ชุดที่ครอบคลุมหัวข้อย่อยด้านความปลอดภัยของ AI หลายประการ โดยคำแนะนำจำนวนมากมุ่งเน้นไปที่วิธีการที่ห้องปฏิบัติการ AI ใช้ตรวจจับความเสี่ยงต่าง ๆ ของ AI ตามความเห็นของ Amodei ห้องปฏิบัติการ AI ควรมีข้อกำหนดทางกฎหมายให้ต้องดำเนินการประเมินความเสี่ยงทุกครั้งที่เริ่มพัฒนาโมเดลใหม่หรือพยายามนำโมเดลไปใช้งานภายในองค์กร ผู้บริหารท่านนี้ให้เหตุผลว่าความพยายามในการตรวจสอบภายในเหล่านั้นควรควบคู่ไปกับการกำกับดูแลจากภายนอก โดยผู้ตรวจสอบภายนอกอาจเป็นหน่วยงานรัฐบาลกลางหรือองค์กรบุคคลที่สามที่ได้รับใบอนุญาตจากรัฐบาล Amodei ระบุ ผู้บริหารรายนี้ยังให้เหตุผลว่าโปรแกรมการกำกับดูแลไม่ควรตรวจสอบเพียงแค่โมเดลระดับแนวหน้าเท่านั้น แต่ยังรวมถึงมาตรการควบคุมด้านความมั่นคงปลอดภัยทางไซเบอร์ที่ปกป้องโมเดลเหล่านั้นด้วย Amodei แนะนำให้ผู้ตรวจสอบใช้การจำลองการโจมตีทางไซเบอร์เพื่อประเมินว่าห้องปฏิบัติการ AI สามารถปกป้องค่าน้ำหนักโมเดลจากการถูกขโมยได้ดีเพียงใด เขาเชื่อว่าโปรแกรมการเฝ้าระวังความเสี่ยงควรได้รับการสนับสนุนจากผู้ตรวจสอบอิสระที่มี “สิทธิ์เข้าถึงเสมือนพนักงาน” ในห้องปฏิบัติการ AI โดยผู้เชี่ยวชาญเหล่านี้จะมีหน้าที่ตรวจสอบแนวทางปฏิบัติและมาตรการควบคุมความเสี่ยงด้านความปลอดภัย AI ของบริษัทต่าง ๆ “หากไม่มีมาตรการนี้ …",
-      "pubDate": "Tue, 01 Dec 2026 05:40:41 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/10/Anthropic-security.png",
-      "readTime": "5 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172739",
-      "title": "ปกป้อง Smartphone และ Tablet สำหรับการทำงานให้ปลอดภัยจากภัยคุกคาม ด้วย SentinelOne Singularity Mobile",
-      "link": "https://www.techtalkthai.com/sentinelone-singularity-mobile/",
-      "content": "จากข่าวที่ผู้นำระดับประเทศของไทยได้รับการแจ้งเตือนถึงความเสี่ยงในการตกเป็นเป้าการโจมตีของ Pegasus Spyware บน iPhone รวมถึงข่าวสารจำนวนมากที่ประชาชนชาวไทยตกเป็นเหยื่อของภัยคุกคามหลากหลายรูปแบบทาง Smartphone และ Tablet อย่างต่อเนื่องนั้น ได้ทำให้ธุรกิจองค์กรไทยหันกลับมาตื่นตัวถึงการรักษาความมั่นคงปลอดภัยบน Smartphone และ Tablet ที่ปัจจุบันได้กลายเป็นเครื่องมือหลักในการทำงานกันอีกครั้ง ในบทความนี้ เราจะแนะนำถึงเทคโนโลยีในการตรวจจับภัยคุกคามบน Smartphone และ Tablet ในรูปแบบต่างๆ พร้อมทำความรู้จักกับโซลูชัน SentinelOne Singularity Mobile ที่สามารถช่วยตรวจจับและยับยั้งการโจมตีที่เกิดขึ้นบน Smartphone และ Tablet ทุกค่ายได้อย่างครบวงจรในหนึ่งเดียว ภัยคุกคามบน Smartphone และ Tablet กำลังเกิดขึ้นในหลากหลายรูปแบบ และทุกคนกำลังตกอยู่ในความเสี่ยงนี้ Smartphone และ Tablet ได้กลายเป็นหนึ่งในเป้าหมายการโจมตีสำคัญของเหล่าผู้ไม่ประสงค์ดีไปแล้วในทุกวันนี้ เนื่องจากอุปกรณ์เหล่านี้ได้กลายเป็นอุปกรณ์หลักในการใช้ชีวิตและการทำงานของผู้ใช้งานแต่ละคน ดังนั้นข้อมูลสำคัญจำนวนมากจึงถูกบันทึกอยู่ภายในอุปกรณ์เหล่านี้ ไม่ว่าจะเป็นข้อมูลส่วนบุคคล, รหัสผ่าน, Session การเข้าใช้งานระบบต่างๆ, Application ด้านการเงินและการทำงาน ในทางกลับกัน การรักษาความมั่นคงปลอดภัยบนอุปกรณ์ Smartphone และ Tablet นั้นกลับถูกละเลยจากผู้ใช้งานจำนวนมากรวมถึงธุรกิจองค์กรหลายแห่ง อีกทั้งรูปแบบการโจมตีอุปกรณ์เหล่านี้ก็มีด้วยกันหลากหลาย …",
-      "pubDate": "Tue, 01 Dec 2026 05:23:23 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/sentinelone_logo_h50.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172740",
-      "title": "Nuvacore สตาร์ทอัพโปรเซสเซอร์ AI เตรียมระดมทุนกว่า 200 ล้านดอลลาร์",
-      "link": "https://www.techtalkthai.com/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
-      "content": "Nuvacore สตาร์ทอัพที่พัฒนาหน่วยประมวลผลกลางสำหรับศูนย์ข้อมูล กำลังเตรียมปิดการระดมทุนรอบ Series A มูลค่ามากกว่า 200 ล้านดอลลาร์ ที่นำโดย Coatue Nuvacore ยังระบุว่าคาดว่า Arm Holdings จะเข้าร่วมการลงทุนในครั้งนี้ด้วย โดยบริษัทคาดว่าการระดมทุนรอบนี้จะทำให้บริษัทมีมูลค่ารวมสูงกว่า 2.2 พันล้านดอลลาร์ Nuvacore ก่อตั้งขึ้นเมื่อต้นปีนี้โดยผู้บริหารในอุตสาหกรรมชิปอย่าง Williams III, John Bruno และ Ram Srinivasan โดยสตาร์ทอัพผู้พัฒนา CPU สำหรับศูนย์ข้อมูลแห่งก่อนของพวกเขาที่ชื่อว่า Nuvia ถูกเข้าซื้อกิจการโดย Qualcomm ในปี 2021 ด้วยมูลค่า 1.4 พันล้านดอลลาร์ ก่อนหน้านี้ Williams เคยเป็นผู้นำทีม CPU ของ Apple ในขณะที่ Bruno และ Srinivasan เคยดำรงตำแหน่งระดับสูงในด้านวิศวกรรมที่ Google การเข้าร่วมลงทุนของ Arm ในครั้งนี้ถือเป็นเรื่องที่น่าจับตามองเป็นพิเศษ เนื่องจากทางบริษัทเคยฟ้องร้อง Qualcomm …",
-      "pubDate": "Tue, 01 Dec 2026 05:19:54 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/NUVACORE-logo.png",
-      "readTime": "2 นาที"
     },
     {
       "id": "https://www.beartai.com/?p=1513069",
@@ -660,39 +484,6 @@
       "category": "AI",
       "thumbnail": "https://it24hrs.com/wp-content/uploads/2026/11/chatgpt-wallet-ai-agent-payments-d.mp4",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "152161 at https://www.blognone.com",
-      "title": "จากเขียนโค้ดด้วย AI สู่การสร้าง Agent-Native Architecture เจาะลึกเนื้อหา Deep Tech จากงาน LINE THAILAND DEVELOPER CONFERENCE 2026",
-      "link": "https://www.blognone.com/node/152161",
-      "content": "จากเขียนโค้ดด้วย AI สู่การสร้าง Agent-Native Architecture เจาะลึกเนื้อหา Deep Tech จากงาน LINE THAILAND DEVELOPER CONFERENCE 2026\n\n  \nBody\nงาน LINE THAILAND DEVELOPER CONFERENCE 2026 ภายใต้ธีม Build the Next Frontier จัดขึ้นเมื่อวันเสาร์ที่ 17 ตุลาคม 2026 ที่ไบเทค บางนา มีการเล่าเรื่องถึงการนำ Agentic AI มาเติมความรู้ให้นักพัฒนา และผู้สนใจในเรื่องดังกล่าวจนสามารถนำไปต่อยอดในอาชีพ และสร้างโอกาสธุรกิจใหม่ได้อย่างมีประสิทธิภาพ\nแต่ที่มากกว่าแค่ข้อมูลภาพรวม Agentic AI และการประยุกต์ใช้ ภายในงานยังมีแทร็ก Deep Tech ที่เจาะลึกเนื้อหาการนำ Agentic AI ไปใช้อย่างเข้มข้น ผ่านผู้เชี่ยวชาญ และกรณีศึกษาที่ใช้กับระบบจริง ซึ่งเป็นแทร็กพลาดไม่ได้สำหรับคนทำงานสายเทคนิค เพราะหัวข้อทั้งหมดไม่ได้พูดถึงแค่ AI เขียนโค้ดให้เร็วขึ้นแค่ไหน? แต่พูดถึงคำถามที่ลึกกว่านั้น\nเพราะเมื่อ AI Agent เขียนโค้ดได้เร็วและเยอะขึ้น ทีมวิศวกรต้องปรับโครงสร้าง, กระบวนการ และโครงสร้างพื้นฐานอย่างไรเพื่อรองรับความเร็วนั้นได้อย่างปลอดภัย พูดง่าย ๆ คือการเปลี่ยนจาก การเขียนโค้ด ไปสู่การสร้าง Guardrails, Governance และ Infrastructure ที่แข็งแกร่ง สำหรับ AI Agent ซึ่งใครที่ไม่ได้ร่วมงาน หรือพลาดเนื้อหาจากแทร็กนี้ไป Blognone ได้สรุปเนื้อหาไว้ให้ดังนี้\n\nเมื่อ AI เขียนโค้ดเร็วขึ้น แต่ทีมตามไม่ทันแล้วจะแก้ไขอย่างไร\nหัวข้อแรกของแทร็ก Deep Tech เริ่มต้นกับ กิตติกร ประเสริฐศักดิ์ หรือแอดเปรม ผู้ก่อตั้ง และกรรมการผู้จัดการ BorntoDev ที่มาเจาะลึกของปัญหาทีมนักพัฒนาขนาดเล็ก หรือไม่เกิน 15 คน ที่นำ AI Agent มาใช้งาน แต่กลับติดปัญหา Bottleneck Paradox นั่นคือ AI Agent สามารถเขียนโค้ดและเปิด Pull Request (PR) ได้เร็วมาก จนทำให้ทีมมี PR ที่รอการรีวิวเพิ่มขึ้นถึงกว่า 441.5%\n\nสิ่งที่น่ากลัวกว่านั้นคือ AI ทำหน้าที่เป็น ตัวคูณ หากกระบวนการทำงานหรือข้อกำหนดเดิมของทีมไม่ชัดเจนอยู่แล้ว AI จะยิ่งขยายความผิดพลาดหรือคุณภาพที่ไม่ดีให้มากขึ้นตามไปด้วย และเนื่องจากความต้องการทางธุรกิจไม่สามารถลดลงได้ง่าย ๆ ทางออกจึงต้องอยู่ที่การปรับกระบวนการพัฒนาเอง ซึ่งบางทีมกว่าจะเจอก็เผชิญกับต้นทุนที่เพิ่มขึ้นไปแล้ว\nแอดเปรม จึงเสนอกรอบการแก้ปัญหาดังกล่าวเป็น 3 มิติ ดังนี้\nมิติแรกคือ Context Engineering หรือการจัดการข้อมูลนำเข้าให้ AI Agent ทำงานได้แม่นยำ โดยใช้ไฟล์สั้น ๆ อย่าง AGENTS.md กำหนดขอบเขตความรับผิดชอบและคำสั่งเฉพาะของแต่ละ Agent แทนการยัดเอกสารทั้งหมดให้อ่าน พร้อมทั้งใช้ Architecture Decision Record (ADR) บันทึกเหตุผลเบื้องหลังการตัดสินใจ เช่น ทำไมถึงตัดตัวแปรหนึ่งออก เพื่อให้ผู้รีวิวตรวจสอบง่ายขึ้น แทนที่จะต้องไล่อ่านโค้ดทั้งหมด\nมิติที่สองคือ Guardrails หรือการป้องกันความเสี่ยง โดยแทนที่จะพึ่งพาการสั่งงานด้วย Prompt ให้ฝังกฎเข้าไปใน Workflow ของโปรเจกต์โดยตรง ควบคู่กับการตรวจสอบการตั้งชื่อตัวแปร รัน Type Check และยืนยันว่าโค้ดตรงตามข้อกำหนดก่อนถึงมือมนุษย์ รวมถึงหลีกเลี่ยงการให้สิทธิ์ Root หรือข้ามการตรวจสอบสิทธิ์ให้ AI โดยแนะนำให้แยกบัญชีสำหรับงานของ AI ออกต่างหากเพื่อลดความเสี่ยง\nมิติที่สามคือ Workflow & Orchestration หรือการจัดการกระบวนการรีวิว ด้วยแนวทาง Red-Green-Refactor ให้ AI เขียนเทสต์ก่อนตามความต้องการทางธุรกิจ แล้วให้มนุษย์รีวิวเทสต์เหล่านั้นก่อนว่าตรงเป้าหมายหรือไม่ ก่อนให้ AI ลงมือเขียนโค้ดจริง นอกจากนี้ยังแบ่งระดับความเสี่ยงของงานเป็น\n\nTier 0 งานเล็กความเสี่ยงต่ำ ให้ AI ทำพร้อมตรวจอัตโนมัติ\nTier 1 งานทั่วไปที่ให้ Developer ตรวจสอบ\nTier 2 งานความเสี่ยงสูง เช่น Payment และ Authentication ซึ่งต้องให้ Senior Developer หรือผู้เชี่ยวชาญตรวจสอบ\nFastwork กับการวาง AI Infrastructure ในองค์กรขนาดกลาง\nมากันต่อที่กรณีศึกษาของ Fastwork ที่เล่าโดย ขจรศักดิ์ พีรพัฒนานนท์ Engineering Partner ของ Fastwork เพราะปัจจุบัน Fastwork เป็นองค์กรขนาดราว 100 คน มีวิศวกร 30 คน และเจอกับปัญหาการนำ AI มาใช้ในองค์กรมากมาย ไม่ว่าจะเป็นการจัดการ API Key ที่กระจัดกระจาย การติดตามการใช้งานและค่าใช้จ่ายที่อาจพุ่งขึ้นแบบไม่ทันตั้งตัว ความเร็วในการอัปเดตโมเดลใหม่ ๆ และการชั่งน้ำหนักระหว่างความปลอดภัย กับการกำกับดูแล กับวิสัยทัศน์ Move Fast ขององค์กร\n\nจุดที่น่าสนใจคือ Fastwork มองผู้ใช้งาน AI ภายในองค์กรเป็น 4 กลุ่มที่มีความต้องการต่างกันชัดเจน คือ\nวิศวกร: ผู้ต้องการโค้ดที่เข้าใจบริบท\nผู้ที่ไม่ใช่สายเทคนิค: ใช้งานแค่การถาม-ตอบจากฐานความรู้ภายใน\nทีมโปรดักต์: ทีมที่ต้องผนวก AI เข้าไปในผลิตภัณฑ์พร้อมควบคุมต้นทุนและการกำกับดูแล\nฝ่ายบริหาร: กลุ่มที่ต้องการความโปร่งใสเพื่อวางแผนงบประมาณ\nการแบ่งออกมาเป็น 4 กลุ่มทำให้เกิดหลักการออกแบบ รวมศูนย์การกำกับดูแล แต่กระจายประสบการณ์ใช้งานให้เหมาะกับแต่ละกลุ่ม\nในเชิงสถาปัตยกรรม Fastwork เลือกใช้ LiteLLM เป็น AI Gateway รวมศูนย์คำขอ API ทั้งหมด ทำให้มี endpoint เดียว จัดการคีย์ กำหนดงบประมาณและลิมิต Token ได้ รองรับผู้ให้บริการหลากหลายทั้ง OpenAI, Anthropic, Gemini ผ่าน SDK เดียวกัน ด้านการตรวจสอบย้อนหลังใช้ Langfuse เก็บข้อมูลต้นทุน Token และเวอร์ชันของ Prompt\nส่วนการจัดการบริบทการใช้งานจะแยกออกเป็นสองฝั่งชัดเจน เริ่มที่ Sourcebot สำหรับทีมวิศวกรใช้ค้นหาและจัดทำการบันทึกโค้ดเพื่อป้อนให้ AI Agent และ Onyx สำหรับจัดทำดัชนีเอกสารภายในอย่าง Jira, Slack, Confluence ให้บริการถาม-ตอบพร้อมอ้างอิงต่าง ๆ ซึ่งทั้งหมดอยู่ภายใต้แนวคิดการประกอบซอฟต์แวร์โอเพนซอร์สที่มีอยู่แล้วเข้าด้วยกัน แทนที่จะสร้างใหม่จากศูนย์\nMikelopster กับเทคนิคสอนให้ Agent ทำงานแทนทีม\nอีกช่วง Deep Tech ที่น่าสนใจคือ เทคนิคสอนให้ Agent ทำงานแทนทีม โดย ธนิศร์พนธ์ ปาณิวรรณ CTO ของ Apppi และเจ้าของช่อง Mikelopster เล่าให้ฟังว่า โจทย์หลักหลังจากนี้คือการลด Agent Loop หรือเวลาที่ Agent ใช้ในการประมวลผล และลดรอบการรีวิวของมนุษย์ ไปพร้อม ๆ กัน โดยไม่พึ่งพาคนตรวจสอบมากเกินไปจนเสียเวลา\n\nแนวคิดสำคัญคือการแลกเปลี่ยนระหว่าง Low Effort กับ High Effort หรือการลดจำนวนรอบที่โมเดลต้องวนหาคำตอบช่วยให้ Agent ทำงานเร็วขึ้น แต่ก็มักต้องการการรีวิวของมนุษย์เพิ่มขึ้นหากไม่มีการจัดการที่ดีพอ โดยเทคนิคที่น่าสนใจคือการใช้ Knowledge Distillation หรือดึงความน่าจะเป็นจากโมเดลขนาดใหญ่ที่มีความสามารถสูง เช่น Claude Opus มาช่วยกำกับหรือปรับจูนโมเดลขนาดเล็กที่เร็วกว่าอย่าง Gemini Flash ผ่านการกำหนด Skill Set ที่ชัดเจนและการใช้ Hook หรือการแทรกสคริปต์กับการตรวจในขั้นตอนต่าง ๆ\nการวางกรอบแบบนี้จะคล้ายกับให้ Senior Developer คอยกำกับ Junior ให้ทำงานถูกทาง ยิ่งโมเดลขนาดเล็กอย่าง Gemini Flash มีค่า TPS (Tokens Per Second) สูงกว่าโมเดลขนาดใหญ่ ทำให้เหมาะกับงานบางประเภทหากถูกสั่งงานอย่างถูกต้อง นอกจากนี้ ยังมีการใช้โมเดลเฉพาะทางสำหรับตัดสินใจ หรือ Decision Model เช่น Jev เพื่อประเมินอย่างรวดเร็วว่าผลลัพธ์ของ Agent ตรงตามเกณฑ์ที่กำหนดไว้หรือไม่ แทนที่จะพึ่งพาการรีวิวด้วยมือทั้งหมด\nในส่วนของปัญหาที่พบบ่อย วิทยากรพูดถึง Prompt Soup หรือ Prompt ที่คลุมเครือจนทำให้ Agent หลงทางหรือสร้างฟีเจอร์ที่ไม่จำเป็น และ Skill Hell ที่หมายถึงผลเสียจากการมี Skill ที่ซ้ำซ้อนมากเกินไปจนทำให้ Agent สับสน รวมถึงปัญหาความไม่มีประสิทธิภาพในการค้นหา ซึ่ง Mikelopster แนะนำให้ใช้เครื่องมืออย่าง Graphify เพื่อสร้างแผนที่ความสัมพันธ์ของโค้ดช่วยนำทางการค้นหาให้แม่นยำ\nสุดท้าย Mikelopster ย้ำว่า Agent ขนาดเล็กจะมีประสิทธิภาพสูงสำหรับงานเฉพาะทาง แต่โมเดลขนาดใหญ่ยังจำเป็นสำหรับกรณีการใช้งานในบริบทที่ Agent ไม่เคยพบมาก่อน ดังนั้นประโยชน์ที่แท้จริงจึงอยู่ที่การออกแบบ Process และ Workflow ที่ดีผ่านเทมเพลต สเปก และ Hook มากกว่าการยึดติดกับโมเดลใดโมเดลหนึ่ง\nแม้ทั้งสามหัวข้อจะมาจากบริบทต่างกัน ตั้งแต่ทีมเล็ก องค์กรระดับกลาง ไปจนถึงการออกแบบ Agent เฉพาะทาง แต่สิ่งที่พบเหมือนกันคือ ทุกองค์กรกำลังเผชิญคำถามเดียวกันว่า เมื่อ AI Agent เขียนโค้ดได้เร็วขึ้นเรื่อย ๆ จะทำอย่างไรให้ความเร็วนั้นไม่กลายเป็นความเสี่ยง คำตอบที่ทั้งสามหัวข้อชี้ไปทางเดียวกันคือการลงทุนสร้างโครงสร้างที่แข็งแกร่ง ไม่ว่าจะเป็นกระบวนการรีวิว ระบบกำกับดูแล หรือโครงสร้างพื้นฐานที่รองรับ Agent โดยเฉพาะ แทนที่จะมองว่า AI เป็นเพียงเครื่องมือเขียนโค้ดเร็ว ๆ\nนี่คือสาระสำคัญของแทร็ก Deep Tech ในงาน LINE THAILAND DEVELOPER CONFERENCE 2026 ที่สะท้อนให้เห็นว่าวงการพัฒนาซอฟต์แวร์ไทยกำลังก้าวข้ามคำถามว่า จะใช้ AI เขียนโค้ดอย่างไร ไปสู่คำถามที่ลึกกว่าว่า จะออกแบบ Ecosystem ให้ AI Agent ทำงานร่วมกับทีมได้อย่างปลอดภัยและยั่งยืนอย่างไร\nsponsored\nFri, 13/11/2026 - 11:00",
-      "pubDate": "Fri, 13 Nov 2026 04:00:56 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/LINE%20THAILAND/image4.jpg",
-      "readTime": "19 นาที"
-    },
-    {
-      "id": "152095 at https://www.blognone.com",
-      "title": "Influencer Marketing ยุคนี้ ต้องมี AI มาช่วยงาน Data ด้าน AnotherDot เลยเปิดตัวแพลตฟอร์มใหม่ ใช้ AI ช่วยแคมเปญต้ั้งแต่นัดหมาย ถึงสรุปผล",
-      "link": "https://www.blognone.com/node/152095",
-      "content": "Influencer Marketing ยุคนี้ ต้องมี AI มาช่วยงาน Data ด้าน AnotherDot เลยเปิดตัวแพลตฟอร์มใหม่ ใช้ AI ช่วยแคมเปญต้ั้งแต่นัดหมาย ถึงสรุปผล\n\n  \nBody\nAnotherDot แพลตฟอร์มอินฟลูเอนเซอร์มาร์เก็ตติ้งครบวงจร ร่วมกับพันธมิตร 3 ราย ได้แก่ iAM บริษัทบริหารศิลปินและอินฟลูเอนเซอร์, Plan B Media ผู้นำสื่อโฆษณานอกบ้าน และ Wisesight ผู้ให้บริการด้านข้อมูลโซเชียลมีเดีย เปิดตัวบริการ ‘End-to-End Influencer Marketing Platform’ แพลตฟอร์ม AI ที่ช่วยคัดเลือกอินฟลูเอนเซอร์ วางแผนแคมเปญ ดึงอินไซต์ และติดตามผลลัพธ์ครบจบในที่เดียว\nปัจจุบันตลาด Influencer Marketing ในประเทศไทยกำลังก้าวเข้าสู่ยุคเปลี่ยนผ่านครั้งสำคัญ จากข้อมูลของ Statista* คาดการณ์ว่าตลาดนี้จะมีอัตราการเติบโตอย่างต่อเนื่องเกือบ 10% ต่อปี ไปจนถึงปี 2030 สะท้อนให้เห็นว่าแบรนด์ต่างๆ กำลังโยกงบประมาณมาลงกับครีเอเตอร์มากขึ้นเรื่อยๆ ส่งผลให้มีอินฟลูเอนเซอร์หน้าใหม่เกิดขึ้นในตลาดทุกวัน แต่ภายใต้การเติบโตและความแข่งขันที่สูงนี้ แบรนด์และเอเจนซี่ต่างต้องเผชิญกับความจริงที่ว่า ยอดผู้ติดตามไม่ได้เป็นตัวการันตียอดวิวหรือยอดขายอีกต่อไป โจทย์สำคัญของการทำการตลาดอินฟลูเอนเซอร์ในยุคนี้จึงไม่ใช่การหาคนที่ดังที่สุด แต่คือการค้นหาคนที่เจาะกลุ่มเป้าหมายได้จริงและสอดคล้องไปกับภาพลักษณ์ของแบรนด์\n\nจากพฤติกรรมผู้ใช้งานจริงบนแพลตฟอร์ม AnotherDot พบว่ารูปแบบการค้นหาอินฟลูเอนเซอร์เปลี่ยนจากการค้นหาอินฟลูเอนเซอร์หมวดหมู่ทั่วไป เป็นการค้นหาตามพฤติกรรมและช่วงชีวิตจริงของอินฟลูเอนเซอร์ หรือค้นหาตามสายอาชีพเฉพาะทางเพื่อสร้างความน่าเชื่อถือ รวมถึงการทำการตลาดระดับภูมิภาคด้วยการค้นหาอินฟลูเอนเซอร์ในพื้นที่เพื่อเข้าถึงชุมชนท้องถิ่นอย่างแท้จริง\n\nแพลตฟอร์ม AnotherDot จึงถือเป็น ‘จุดเปลี่ยน’ ที่จะเข้ามาปรับเปลี่ยนการทำงานรูปแบบเดิม โดยเริ่มจากการค้นหาอินฟลูเอนเซอร์จากเนื้อหาที่โพสต์จริง ด้วย ‘Keyword’ ตามไลฟ์สไตล์ อาชีพ หรือพื้นที่จังหวัด ที่ไม่ว่าจะ ‘หาแบบไหนก็เจออินฟลูเอนเซอร์ที่ใช่’ นอกจากนั้นยังเชื่อมโยงทุกขั้นตอนเข้าไว้ด้วยกันในที่เดียว ตั้งแต่การเช็กอินไซต์ การวางแผนแคมเปญด้วย AI Planner การติดต่อประสานงาน รวบรวมโพสต์ ไปจนถึงการทำรายงานสรุปผลแคมเปญแบบอัตโนมัติ ซึ่งไม่เพียงแต่ช่วยลดระยะเวลาและภาระงาน Manual ลง แต่ยังช่วยประหยัดต้นทุนในการบริหารจัดการ และเพิ่มศักยภาพในการแข่งขันให้กับเอเจนซี่และแบรนด์ในยุค AI ได้โดยทันที\nคุณยุคลธร ไตรทิพพิสมัย ประธานเจ้าหน้าที่บริหาร บริษัท อนาเธอร์ ดอท จำกัด กล่าวว่า “ทุกวันนี้คนทำงานในอุตสาหกรรมอินฟลูเอนเซอร์ใช้เวลาส่วนใหญ่ไปกับงานหลังบ้าน AnotherDot ถูกสร้างมาเพื่อคืนเวลาให้คนทำงาน สามารถโฟกัสเรื่องการสร้าง Trust กับลูกค้า, Relationship กับอินฟลูเอนเซอร์ และ Creativity กับเนื้อหาคอนเทนต์ได้ดียิ่งขึ้น ในขณะเดียวกันก็เปิดโอกาสให้ครีเอเตอร์ตัวเล็กถูกค้นพบได้เท่าเทียมกัน เราตั้งเป้ารายได้ 300 ล้านบาทในปี 2028 และก้าวต่อไปคือแพลตฟอร์มที่ขับเคลื่อนด้วย AI ในทุกขั้นตอนให้เอเจนซี่ แบรนด์ และ SME ทำงานกับครีเอเตอร์ได้คล่องตัวที่สุด นี่คือจุดเปลี่ยนที่ให้อุตสาหกรรมนี้ไปได้ไวกว่าเดิม”\nในครั้งนี้ AnotherDot ยังได้ประกาศความร่วมมือครั้งสำคัญร่วมกับ 3 พันธมิตรชั้นนำ เพื่อยกระดับและขับเคลื่อนระบบนิเวศการตลาดอินฟลูเอนเซอร์ไทยให้แข็งแกร่งยิ่งขึ้นอย่างครบวงจร ได้แก่ บริษัท อินดิเพนเด้นท์ อาร์ทิสท์ เมเนจเม้นท์ จำกัด (iAM) ที่มาร่วมสร้างสีสันด้วยการนำศิลปินเข้าร่วมงานแถลงข่าว พร้อมช่วยสร้างการรับรู้และประชาสัมพันธ์แพลตฟอร์มผ่านพลังของศิลปินในสังกัด, บริษัท แพลน บี มีเดีย จำกัด (มหาชน) (Plan B Media) ผู้ให้บริการสื่อนอกบ้านรายใหญ่ที่จะเข้ามาสนับสนุนการประชาสัมพันธ์ AnotherDot ผ่านเครือข่ายสื่อนอกบ้านที่ครอบคลุมทั่วประเทศ และ บริษัท ไวซ์ไซท์ (ประเทศไทย) จำกัด (Wisesight) ผู้นำด้านการวิเคราะห์ข้อมูลโซเชียล ที่มาร่วมดึงศักยภาพเทคโนโลยีเข้ามาช่วยพัฒนาและเสริมความแข็งแกร่งของระบบหลังบ้าน เพื่อมอบโซลูชันที่แม่นยำและตอบโจทย์เอเจนซี่และแบรนด์ยุคใหม่ได้อย่างสมบูรณ์แบบ\n\nภายในงานยังมีการจัดเสวนาในหัวข้อ ‘The Future of Creator Economy’ โดยคุณยุคลธร ไตรทิพพิสมัย ประธานเจ้าหน้าที่บริหาร บริษัท อนาเธอร์ ดอท จำกัด ร่วมกับคุณกล้า ตั้งสุวรรณ ประธานเจ้าหน้าที่บริหาร บริษัทไวซ์ไซท์ (ประเทศไทย) จำกัด และคุณขจร เจียรนัยพานิชย์ นายกสมาคมคอนเทนต์ครีเอเตอร์ไทย (TCCA) โดยเล่าถึงจุดเปลี่ยนสำคัญของวงการอินฟลูเอนเซอร์ที่ก้าวผ่านยุคยอดไลก์สู่ยุคแห่งความจริงใจและผลลัพธ์ที่เกิดขึ้นจริง พร้อมการนำ Data และ AI เข้ามายกระดับมาตรฐานวงการ เพื่อสร้างระบบนิเวศ (Ecosystem) ที่เป็นธรรม ยั่งยืน และขับเคลื่อนเศรษฐกิจครีเอเตอร์ไทยไปข้างหน้าร่วมกันอีกด้วย\nsponsored\nWed, 04/11/2026 - 17:35",
-      "pubDate": "Wed, 04 Nov 2026 10:35:43 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/image1.jpg",
-      "readTime": "11 นาที"
-    },
-    {
-      "id": "152043 at https://www.blognone.com",
-      "title": "GeForce NOW powered by bro.game บริการ Cloud Gaming เซิร์ฟเวอร์ไทย เล่นเกม PC ระดับ AAA ด้วยพลัง GeForce RTX เริ่มต้น 99 บาทต่อวัน",
-      "link": "https://www.blognone.com/node/152043",
-      "content": "GeForce NOW powered by bro.game บริการ Cloud Gaming เซิร์ฟเวอร์ไทย เล่นเกม PC ระดับ AAA ด้วยพลัง GeForce RTX เริ่มต้น 99 บาทต่อวัน\n\n  \nBody\nGeForce NOW powered by bro.game บริการ Cloud Gaming เซิร์ฟเวอร์ไทย เล่นเกม PC ระดับ AAA ด้วยพลัง GeForce RTX เริ่มต้น 99 บาทต่อวัน\nในยุคที่เกมระดับ AAA กินสเปกโหดขึ้นเรื่อยๆ การต้องอัปเกรดคอมพิวเตอร์หรือวิ่งตามราคาการ์ดจอที่พุ่งสูงขึ้นกลายเป็นอุปสรรคที่ขวางกั้นความสนุกของเกมเมอร์หลายคน แต่ปัญหานี้กำลังจะหมดไปด้วย GeForce NOW powered by bro.game  บริการ Cloud Gaming จาก NVIDIA ที่ให้บริการโดย bro.game ซึ่งเป็น Alliance Partner อย่างเป็นทางการ รายแรกและรายเดียวในไทย มาพร้อมกับคอนเซปต์ เล่นได้ทุกที่ มันส์ได้ทุกจอ\n\nเซิร์ฟเวอร์อยู่กรุงเทพฯ ปิงหลักหน่วย สัมผัสพลัง RTX 4080 โดยไม่ต้องประกอบคอมใหม่\nอุปสรรคหนึ่งของเกมเมอร์คือ ต้องอัปเกรดคอมตามเกมใหม่ที่ออกมา แต่ GeForce NOW จัดการเรื่องนี้ โดยยกเอาฮาร์ดแวร์ระดับท็อปไปไว้บนคลาวด์ โดยมีแพ็กเกจให้ผู้ที่สนใจได้ใช้งาน ซึ่งสำหรับแพ็ก Ultimate จะได้เข้าถึงพลังการประมวลผลที่เทียบเท่าการ์ดจอ GeForce RTX 4080 รองรับการเปิด Ray Tracing (RTX ON), เทคโนโลยีอัปสเกลภาพ DLSS และ NVIDIA Reflex เพื่อให้สามารถเล่นเกมได้อย่างลื่นไหล\nและที่ถือเป็นหมัดเด็ดคือการตั้ง Data Center อยู่ใจกลางกรุงเทพมหานคร ทำให้แก้ปัญหาคลาสสิกของคลาวด์เกมมิ่งสมัยก่อนอย่างเรื่องความหน่วง (Latency) ผู้เล่นจะได้สัมผัสค่าปิง ในระดับหลักหน่วยเท่านั้น ทำให้การตอบสนองรวดเร็วแทบไม่ต่างจากการประมวลผลบนเครื่อง Local ของตัวเอง\n\nใช้ Mac ก็เล่นได้ ไม่หนักเครื่อง ไม่ต้องง้อ SSD ความจุสูง\nอีกหนึ่ง Pain Point ของเกมเมอร์ที่ใช้อุปกรณ์ Apple คือ อยากเล่นเกมแต่มักไม่มีเกมให้เล่น หรือสเปกกราฟิกออนบอร์ดไม่ไหว GeForce NOW เข้ามาปลดล็อกข้อจำกัดนี้ให้ผู้ใช้ Mac และ MacBook สามารถรันเกม PC กราฟิกหนักๆ ได้สบายๆ เรียกว่า การใช้ Mac ไม่ใช่ปัญหาอีกต่อไป\nนอกจากนี้ ตัวเกมทั้งหมดยังถูกดาวน์โหลดและแพตช์รอไว้แล้วบนเซิร์ฟเวอร์ แปลว่าเราสามารถข้ามขั้นตอนการดาวน์โหลดไฟล์เกมขนาดหลายสิบหรือหลายร้อย GB ประหยัดพื้นที่ SSD ในเครื่อง แถมคอมพิวเตอร์ก็ไม่ต้องแบกรับการประมวลผลหนัก ทำให้พัดลมไม่เสียงดัง เครื่องไม่ร้อน และไม่สูบแบตเตอรี่ โดยสามารถเข้าเล่นได้ง่ายๆ ผ่านแอป GeForce NOW โดยตรง หรือเล่นผ่าน Web Browser (Chrome, Edge, Safari, Firefox) ก็ได้เช่นกัน\nไม่เฉพาะเครื่อง Mac เท่านั้น แต่ GeForce NOW ยังรองรับ PC, มือถือและแท็บเล็ต, เครื่องเล่นพกพา, วีอาร์ และสมาร์ตทีวีกับ แอนดรอยด์ทีวี อีกด้วย\n\nแพ็กเกจราคาคุ้มค่า พร้อม Day Pass สำหรับรายวัน\nGeForce NOW powered by bro.game มีการออกแบบโครงสร้างราคาที่ตอบโจทย์ทั้งสาย Casual และ Hardcore โดยมีให้เลือกทั้งแบบ Day Pass (รายวัน) สำหรับมือใหม่ที่อยากลองสัมผัสเทคโนโลยี และแบบ Monthly (รายเดือน) สำหรับขาประจำเพื่อสะดวกกับการวางแผนการเล่น โดยมีรายละเอียด\nแพ็กเกจ Day Pass (เล่นภายใน 24 ชั่วโมง) มีตั้งแต่แพ็ก Performance ราคา 99 บาท (ความละเอียด 1440p / 60 FPS) และแพ็ก Ultimate ราคา 199 บาท (4K / 240 FPS) จำกัดเวลาเล่นต่อเนื่อง 4 ชั่วโมงต่อครั้ง\nแพ็กเกจ Monthly (รายเดือน) แพ็ก Performance ราคา 599 บาท จำกัดเวลาเล่นต่อเนื่อง 6 ชั่วโมงต่อครั้ง และแพ็ก Ultimate ราคา 999 บาท จำกัดเวลาเล่นต่อเนื่อง 8 ชั่วโมงต่อครั้ง (ทั้งสองแพ็กได้โควตาชั่วโมงเล่นรวม 100 ชั่วโมง/เดือน)\nแต่ละแพ็กเกจจะมีการจำกัดเวลาเล่น \"ต่อเซสชัน\" เอาไว้ (เช่น แพ็กรายเดือนเล่นได้ 6, 8 ชั่วโมงต่อเซสชัน) ซึ่งมองในมุมของการใช้ชีวิต นี่คือข้อดีที่ช่วยเป็น \"ตัวเตือน\" ให้เราลุกขึ้นไปพักสายตา ดื่มน้ำ ยืดเส้นยืดสาย และไม่นั่งแช่หน้าจอตลอดทั้งวัน หากเซสชันหมด ก็แค่เข้าคิวล็อกอินใหม่ ไม่ได้ห้ามเล่นต่อ แค่ช่วยเบรกจังหวะให้เราได้พักบ้างนั่นเอง\n\nสมัครปุ๊บ มีเกมเด็ดๆ อะไรรอให้เล่นอยู่บ้าง?\nสำหรับเกมเมอร์​ที่สนใจ ทำความเข้าใจก่อนว่า GeForce NOW ไม่ใช่สโตร์ขายเกม และไม่ได้เปิดให้เล่นเกมในโลกแบบบุฟเฟต์ แต่นิยามที่ถูกต้องคือบริการ \"เช่าคอมพิวเตอร์สเปกแรงบนคลาวด์\" เพื่อนำมาประมวลผลเกมที่เราเป็นเจ้าของอยู่แล้ว\nผู้ใช้เพียงแค่ผูกบัญชีหน้าร้านค้าออนไลน์ชั้นนำ เช่น Steam, Epic Games Store, Ubisoft Connect, Xbox หรือ Battle.net ระบบจะทำการตรวจเช็กกับคลังเกมส่วนตัว (Library) หากเกมที่เราซื้อไว้ตรงกับคลังเกมที่ GeForce NOW รองรับ (ปัจจุบันมีมากกว่า 2,300 เกม) ก็กดเปิดเล่นผ่านสเปกการ์ดจอระดับไฮเอนด์บนคลาวด์ได้ทันที โดยไม่ต้องดาวน์โหลดไฟล์เกมลงเครื่อง\n\nสำหรับเกมเปิดให้เล่นฟรี (Free-to-Play) ยอดนิยม เช่น Overwatch, Genshin Impact, Wuthering Waves หรือ Path of Exile ผู้ใช้สามารถผูกบัญชีกับแพลตฟอร์มและกดเล่นผ่านแพ็กเกจสมาชิก GeForce NOW ได้เลยทันที หรือจะเล่นเกมระดับ AAA ฟอร์มยักษ์ที่กินสเปกเครื่องอย่าง Monster Hunter Wilds ก็สามารถทำได้\nGeForce NOW powered by bro.game ยังได้รับการการันตีจากพาทเนอร์ระดับใหญ่ ไม่ว่าจะเป็น NVIDIA, True 5G, AIS, MSI และอีกมากมาย ที่มาร่วมเสริมแกร่งให้ Ecosystem ของ Cloud Gaming ในไทยสมบูรณ์แบบยิ่งขึ้น ใครที่สนใจอยากสัมผัสประสบการณ์คลาวด์เกมมิ่งระดับไฮเอนด์ สามารถดูรายละเอียดเพิ่มเติมได้ที่ https://go.bro.game/47HMTf9\nsponsored\nWed, 28/10/2026 - 16:30",
-      "pubDate": "Wed, 28 Oct 2026 09:30:26 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-10/image6.jpg",
-      "readTime": "12 นาที"
     },
     {
       "id": "https://www.beartai.com/?p=1509740",
@@ -891,17 +682,6 @@
       "category": "General",
       "thumbnail": "https://www.beartai.com/wp-content/uploads/2026/08/interview-fired-up-600x338.jpg",
       "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.beartai.com/?p=1504492",
-      "title": "‘Fired Up!’ ซีรีส์ HBO ออริจินัลที่เสิร์ฟตรงจากไต้หวัน ",
-      "link": "https://www.beartai.com/buzz/series/1504492/",
-      "content": "‘Fired Up!’ เป็นซีรีส์ดราม่าแนว coming-of-age ผลงาน HBO Original ที่เข้าฉายทาง HBO Max เมื่อวันที่ 31 กรกฎาคม มีความยาวทั้งหมด 12 ตอน ผลิตโดย DaMou Entertainment โปรดักชันเฮาส์จากไต้หวัน โดย ‘Fired Up!’ ดัดแปลงมาจากเว็บตูนชื่อดังของ Kakao Webtoon เรื่อง Itaewon Class ซึ่งเป็นผลงานสร้างสรรค์ของ Gwangjin ‘Fired Up!’ ถ่ายทอดเรื่องราวการเดินทางของ Chou Lu-yung (รับบทโดย Eric Chou) ที่พยายามสืบหาความจริงเบื้องหลังการจากไปของพ่อของเขา พร้อมทั้งผนึกกำลังร่วมกับกลุ่มเพื่อนสนิท เพื่อต่อสู้และรักษา Jin Lai Hao ร้านอาหารของครอบครัวเขาเอาไว้ ซีรีส์เรื่องนี้เป็นการรวมตัวของนักแสดงมากความสามารถ ซีรีส์เรื่องนี้พัฒนาโดย Chien Li-ying อำนวยการสร้างโดย Jayde Lin, Leo Chiang […]\nThe post ‘Fired Up!’ ซีรีส์ HBO ออริจินัลที่เสิร์ฟตรงจากไต้หวัน  appeared first on BT beartai.",
-      "pubDate": "Sat, 08 Aug 2026 04:25:40 +0000",
-      "source": "Beartai",
-      "category": "General",
-      "thumbnail": "https://www.beartai.com/wp-content/uploads/2026/08/Cover-Fire-Up-600x315.jpg",
-      "readTime": "2 นาที"
     }
   ]
 }
