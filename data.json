@@ -1,15 +1,6 @@
 {
   "dailySummary": [
     {
-      "id": "local-cybersecurity-101.md",
-      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
-      "category": "Internal",
-      "source": "คู่มือภายในองค์กร",
-      "summary": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้า...",
-      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60",
-      "link": "https://github.com/"
-    },
-    {
       "id": "local-law-hub.md",
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "category": "Law",
@@ -19,97 +10,216 @@
       "link": "https://github.com/"
     },
     {
-      "id": "152380 at https://www.blognone.com",
-      "title": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด",
+      "id": "local-cybersecurity-101.md",
+      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
+      "category": "Internal",
+      "source": "คู่มือภายในองค์กร",
+      "summary": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้า...",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60",
+      "link": "https://github.com/"
+    },
+    {
+      "id": "152398 at https://www.blognone.com",
+      "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
       "category": "General",
       "source": "Blognone",
-      "summary": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด\n\n  \nBody\nผลประกาศรางวัล The Game Awards 2026 เป็นไป...",
+      "summary": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine\n\n  \nBody\nLINE MAN Wongnai ประกาศเข้าซื้อกิจการ ...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152380"
+      "link": "https://www.blognone.com/node/152398"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173104",
-      "title": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน",
-      "category": "Security",
-      "source": "TechTalk Thai",
-      "summary": "รายงานฉบับใหม่ที่เผยแพร่โดย HeroDevs ผู้ให้บริการสนับสนุนซอฟต์แวร์โอเพนซอร์ส พบว่าเกือบสามในสี่ของช่องโหว่ที่มีการเปิดเผ...",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/HeroDevs-logo.png",
-      "link": "https://www.techtalkthai.com/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173101",
-      "title": "IBM คาดรายได้ควอนตัมแตะ 5 พันล้านดอลลาร์ภายใน 2030 พร้อมทะยานสู่ 3 หมื่นล้านดอลลาร์ต่อปีภายใน 10 ปี",
+      "id": "152397 at https://www.blognone.com",
+      "title": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา",
       "category": "General",
-      "source": "TechTalk Thai",
-      "summary": "IBM ระบุว่า บริษัทมองเห็นศักยภาพรายได้ต่อปีจากคอมพิวเตอร์ควอนตัมสูงถึง 3 หมื่นล้านดอลลาร์ภายในระยะเวลาหนึ่งทศวรรษ การคาด...",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Quantum.png",
-      "link": "https://www.techtalkthai.com/ibms-quantum-forecast-runs-from-nearly-5b-by-2030-to-30b-a-year-within-a-decade/"
+      "source": "Blognone",
+      "summary": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา\n\n  \nBody\nYouTube ประกาศเพิ่มหน้าแยกบนเว็บไซ...",
+      "thumbnail": null,
+      "link": "https://www.blognone.com/node/152397"
+    },
+    {
+      "id": "152396 at https://www.blognone.com",
+      "title": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ",
+      "category": "General",
+      "source": "Blognone",
+      "summary": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ\n\n  \nBody\nสตูดิโอ Crystal Dynamics ผู้...",
+      "thumbnail": null,
+      "link": "https://www.blognone.com/node/152396"
     }
   ],
   "articles": [
-    {
-      "id": "local-cybersecurity-101.md",
-      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
-      "link": "https://github.com/",
-      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-12-11T11:56:47.821Z",
-      "source": "คู่มือภายในองค์กร",
-      "category": "Internal",
-      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
-    },
     {
       "id": "local-law-hub.md",
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "link": "https://github.com/",
       "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-12-11T11:56:47.821Z",
+      "pubDate": "2026-12-12T12:12:35.248Z",
       "source": "ศูนย์รวมกฎหมายภาครัฐ",
       "category": "Law",
       "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
     },
     {
-      "id": "152380 at https://www.blognone.com",
-      "title": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด",
-      "link": "https://www.blognone.com/node/152380",
-      "content": "ผล The Game Awards 2026 ตามคาด GTA 6 ชนะเกมแห่งปี, กวาดรางวัล 8 หมวด\n\n  \nBody\nผลประกาศรางวัล The Game Awards 2026 เป็นไปตามความคาดหมายทุกประการ เมื่อ GTA 6 สามารถกวาดรางวัลได้ ครบทั้ง 8 สาขาที่มีชื่อเข้าชิง เรียกว่าแทบไม่ต้องแบ่งให้เกมอื่นเลย\nรางวัลทั้ง 8 สาขาของ GTA 6\nGame of the Year\nBest Game Direction\nBest Narrative\nBest Score and Music\nBest Audio Design\nBest Performance (ผู้ได้รางวัลคือ Manni L. Perez ผู้พากย์เสียงเป็น Lucia)\nBest Action / Adventure\nPlayer’s Voice (รางวัลเกมยอดเยี่ยมจากการโหวตของแฟนเกม)\nผู้ชนะรางวัลในหมวดอื่นๆ ที่สำคัญ ได้แก่\nBest Art Direction  The Legend of Zelda: Ocarina of Time\nBest Ongoing Game  The Witcher 3: Wild Hunt\nBest Independent Game Mina the Hollower\nBest Debut Indie Game Orbitals (เกมแรกของค่ายอินดี้ใหม่)\nBest Mobile Game Where Winds Meet\nBest Action Game Phantom Blade Zero\nBest Role-Playing The Blood of Dawnwalker\nBest Fighting MARVEL Tokon: Fighting Souls\nBest Family Pokemon Pokopia\nBest Simulation / Strategy Pokemon Pokopia\nBest Sports / Racing Star Wars: Galactic Racer\nBest Multiplayer Big Walk\nBest Adaptation Resident Evil ฉบับภาพยนตร์ปี 2026\nMost Anticipated Game The Witcher IV\nที่มา - Gematsu\nWe crown our final winner of the night, Grand Theft Auto VI wins Game of the Year! @rockstargames #TheGameAwards https://t.co/RWhXxBSVQj\n— The Game Awards (@thegameawards) December 11, 2026\n\n\n          \nmk\nFri, 11/12/2026 - 18:33",
-      "pubDate": "Fri, 11 Dec 2026 11:33:41 +0000",
+      "id": "local-cybersecurity-101.md",
+      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
+      "link": "https://github.com/",
+      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
+      "pubDate": "2026-12-12T12:12:35.247Z",
+      "source": "คู่มือภายในองค์กร",
+      "category": "Internal",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "152398 at https://www.blognone.com",
+      "title": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine",
+      "link": "https://www.blognone.com/node/152398",
+      "content": "LINE MAN Wongnai ซื้อกิจการ Health at Work เพื่อเสริมบริการ Telemedicine\n\n  \nBody\nLINE MAN Wongnai ประกาศเข้าซื้อกิจการ Health at Work บริการ Telemedicine หรือการให้บริการการแพทย์ทางไกล ซึ่งการซื้อกิจการนี้เพื่อนำไปสู่การเปิดตัวบริการ LINE MAN Health ของ LINE MAN หลังจากให้บริการ Telepharmacy หรือบริการเภสัชกรรมทางไกลเมื่อเดือนมิถุนายนที่ผ่านมา\nHealth at Work เริ่มให้บริการมาตั้งแต่ปี 2563 ให้บริการปรึกษาแพทย์ออนไลน์ผ่านคลินิกทางการแพทย์ทางไกลที่ได้รับใบอนุญาต ในรูปแบบสวัสดิการพนักงานผ่านองค์กรและประกันสุขภาพกลุ่ม พร้อมบริการจัดส่งยาถึงบ้าน โดยปัจจุบันมีพันธมิตรบริษัทประกันรวม 14 แห่ง และมีผู้ใช้บริการมากกว่า 1 แสนคน\nหลังการเข้าซื้อกิจการ บริการ Health at Work จะถูกรวมเข้ากับ LINE MAN Health โดยผู้ใช้งานปัจจุบันยังสามารถใช้บริการผ่าน LINE OA ได้ตามปกติ\nหมายเหตุ: LINE MAN Wongnai เป็นบริษัทแม่ของ Blognone\nที่มา: ข่าวประชาสัมพันธ์\narjin\nSat, 12/12/2026 - 16:55",
+      "pubDate": "Sat, 12 Dec 2026 09:55:50 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152397 at https://www.blognone.com",
+      "title": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา",
+      "link": "https://www.blognone.com/node/152397",
+      "content": "YouTube เพิ่มหน้าแยก สำหรับรีวิว-แนะนำหนังสือโดยเฉพาะ ตอนนี้มีเฉพาะในอเมริกา\n\n  \nBody\nYouTube ประกาศเพิ่มหน้าแยกบนเว็บไซต์ที่เป็นชุมชนสำหรับการอ่านหนังสือโดยเฉพาะ youtube.com/books ซึ่งตอนนี้มีเฉพาะในสหรัฐอเมริกา และยังไม่ใช่บริการหนังสือเสียงที่เคยมีข่าวว่า YouTube ก็กำลังศึกษาแนวทางอยู่\nYouTube บอกว่าหน้า Books นี้เป็นพื้นที่ชุมชนออนไลน์ที่ให้สำนักพิมพ์ นักเขียน และผู้อ่านได้แลกเปลี่ยนข้อมูล ทำสรุปหนังสือ สร้างรายการหนังสือแนะนำ ให้ข้อมูลเชิงลึก สนทนาสมมติฐานจากหนังสือ ไปจนถึงจัดกิจกรรมรีวิวหนังสือร่วมกัน เป็นต้น\nนอกจากนี้ YouTube ยังเปิดให้ครีเอเตอร์สร้างคอนเทนต์ทั้งหนังสือเสียง การอ่านหนังสือไปด้วยกัน หรือพอดคาสต์ที่วิเคราะห์หนังสือ ซึ่งทั้งหมดจะส่งเสริมวัฒนธรรมการอ่าน และการค้นพบหนังสือใหม่นั่นเอง\nที่มา: YouTube\narjin\nSat, 12/12/2026 - 16:47",
+      "pubDate": "Sat, 12 Dec 2026 09:47:06 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "152396 at https://www.blognone.com",
+      "title": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ",
+      "link": "https://www.blognone.com/node/152396",
+      "content": "Crystal Dynamics เปิดตัว The Lord of the Rings: Legolas เนื้อเรื่องก่อนฉบับหนังสือ\n\n  \nBody\nสตูดิโอ Crystal Dynamics ผู้สร้างเกมตระกูล Tomb Raider เปิดตัวเกม The Lord of the Rings: Legolas เกมแอคชั่นผจญภัยมุมมองบุคคลที่ 3 ให้ผู้เล่นรับบทเป็น Legolas เอลฟ์มือธนูสุดเท่ในจักรวาล Middle-earth\nจากเทรลเลอร์สั้นๆ เปิดเผยให้เห็นฉากต่อสู้ของ Legolas กับแมงมุมและมังกร เนื้อหาของเกมจะเป็นออริจินัล เรื่องราวของ Legolas ก่อนเข้ากลุ่มเดินทางในนิยาย Fellowship of the Ring\nความน่าสนใจประการหนึ่งของเกมนี้คือ ปัจจุบัน Crystal Dynamics อยู่ภายใต้เครือ Embracer Group และ Embracer Group ก็เป็นเจ้าของ Middle-earth Enterprises บริษัทที่ครองสิทธิการดัดแปลง The Lord of the Rings มาตั้งแต่ปี 2022 เกมนี้จึงถือเป็นความร่วมมือระหว่างบริษัทในเครือ Embracer Group ด้วยกันเป็นครั้งแรกด้วย\nเกมระบุว่าใช้ Unreal Engine ไม่ระบุเวอร์ชัน และยังไม่ประกาศวันวางขาย\nที่มา - The Lord of the Rings\nCrystal Dynamics and Middle-earth Enterprises have revealed The Lord of the Rings: Legolas, a new third-person action-adventure videogame set in J.R.R. Tolkien's Middle-earth.\n\nFor the latest on The Lord of the Rings: Legolas, visit https://t.co/crrmvLsdRo https://t.co/AOsJjLyluT\n— Crystal Dynamics (@CrystalDynamics) December 11, 2026\n\n\n          \nmk\nSat, 12/12/2026 - 16:08",
+      "pubDate": "Sat, 12 Dec 2026 09:08:47 +0000",
       "source": "Blognone",
       "category": "General",
       "thumbnail": null,
       "readTime": "4 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173104",
-      "title": "HeroDevs เผย ช่องโหว่ส่วนใหญ่ในเฟรมเวิร์กโอเพนซอร์สใหม่ยังกระทบเวอร์ชันเก่าที่ไม่แก้แล้วเช่นกัน",
-      "link": "https://www.techtalkthai.com/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
-      "content": "รายงานฉบับใหม่ที่เผยแพร่โดย HeroDevs ผู้ให้บริการสนับสนุนซอฟต์แวร์โอเพนซอร์ส พบว่าเกือบสามในสี่ของช่องโหว่ที่มีการเปิดเผยในปีนี้จากเฟรมเวิร์กโอเพนซอร์สยอดนิยมแปดรายการ ยังส่งผลกระทบต่อเวอร์ชันเก่าที่ไม่ได้รับการแก้ไขด้านความมั่นคงปลอดภัยอีกต่อไปแล้วเช่นกัน รายงาน The HeroDevs 2026 State of the Open Source CVE Remediation Gap นับเป็นรายงานประจำปีฉบับแรกที่ทางบริษัทวางแผนจัดทำขึ้น จากรายการช่องโหว่และจุดอ่อนด้านความมั่นคงปลอดภัย (Common Vulnerabilities and Exposures หรือ CVE) จำนวน 162 รายการที่ได้รับการเผยแพร่ในปีนี้ใน Spring Framework, Spring Boot, Spring Security, Hibernate, Angular, Next.js, Tomcat และ Jetty พบว่ามีถึง 120 รายการที่ส่งผลกระทบต่อไลบรารีเวอร์ชันอย่างน้อยหนึ่งเวอร์ชันที่สิ้นสุดการสนับสนุนไปแล้วในขณะที่มีการเปิดเผยช่องโหว่ดังกล่าว และในทุก ๆ กรณี ยกเว้นเพียงห้ากรณีเท่านั้นที่พบว่าเวอร์ชันที่ยังได้รับการสนับสนุนก็ได้รับผลกระทบเช่นกัน นอกเหนือจากการค้นพบดังกล่าวแล้ว HeroDevs ยังได้เปิดตัว DRIFT Index ซึ่งเป็นดัชนีวัดผลประจำปีรูปแบบใหม่ที่อ้างอิงจากบันทึก CVE สาธารณะ …",
-      "pubDate": "Fri, 11 Dec 2026 09:43:17 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/HeroDevs-logo.png",
+      "id": "152393 at https://www.blognone.com",
+      "title": "Claude Duet เปิดให้ใช้งานเพิ่มกว่า 150 ประเทศ รวมทั้งประเทศไทย",
+      "link": "https://www.blognone.com/node/152393",
+      "content": "Claude Duet เปิดให้ใช้งานเพิ่มกว่า 150 ประเทศ รวมทั้งประเทศไทย\n\n  \nBody\nAnthropic ประกาศว่าบริการผู้ช่วย AI ส่วนบุคคล Claude Duet ที่เปิดตัวเมื่อเดือนตุลาคมในสถานะ research preview และจำกัดเฉพาะในสหรัฐ ตอนนี้ได้ออกจากสถานะดังกล่าวและเปิดให้ใช้งานมากกว่า 150 ประเทศแล้ว รวมทั้งประเทศไทยด้วย ส่วนประเทศที่ยังใช้ไม่ได้ก็คือกลุ่มสหภาพยุโรป, สหราชอาณาจักร และสวิตเซอร์แลนด์\nClaude Duet สามารถใช้งานได้สำหรับลูกค้า Pro, Max, Ultra และ Team ผ่านแอป iOS, Android, Mac และผ่านเว็บไซต์ โดยไม่ต้องรอในสถานะ waitlist\nDuet มีการทำงานแบบเดียวกับ Muse ของ Meta หรือ Dots ของ OpenAI โดยรันอยู่บนคลาวด์ แต่ละตัวมี VM และเบราว์เซอร์แยกจากกัน ใช้โมเดล Claude Opus 5.5 เป็นค่าเริ่มต้น\nAnthropic บอกว่า Duet ได้รับการปรับปรุงหลายอย่างในช่วงพัฒนาบนสถานะ research โดย Agent สามารถทำงานในขั้นตอนต่าง ๆ ได้สำเร็จมากขึ้นเองก่อนจะส่งให้ตรวจสอบและอนุมัติ จำนวนขั้นตอนการร้องขอลดเหลือน้อยกว่า 1 ใน 3 ผู้ใช้งานสามารถกำหนดให้ Duet ตัดสินใจเองโดยไม่ต้องอนุมัติเลยก็ได้ ยกเว้นกิจกรรมที่เสี่ยงสูงเช่น การจ่ายเงิน หรือการลบไฟล์\nที่มา: Anthropic\narjin\nSat, 12/12/2026 - 15:23",
+      "pubDate": "Sat, 12 Dec 2026 08:23:30 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
       "readTime": "3 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173101",
-      "title": "IBM คาดรายได้ควอนตัมแตะ 5 พันล้านดอลลาร์ภายใน 2030 พร้อมทะยานสู่ 3 หมื่นล้านดอลลาร์ต่อปีภายใน 10 ปี",
-      "link": "https://www.techtalkthai.com/ibms-quantum-forecast-runs-from-nearly-5b-by-2030-to-30b-a-year-within-a-decade/",
-      "content": "IBM ระบุว่า บริษัทมองเห็นศักยภาพรายได้ต่อปีจากคอมพิวเตอร์ควอนตัมสูงถึง 3 หมื่นล้านดอลลาร์ภายในระยะเวลาหนึ่งทศวรรษ การคาดการณ์ดังกล่าวได้รับการเปิดเผยในงาน IBM Quantum Day 2026 ซึ่งเป็นงานสำหรับนักลงทุนที่จัดขึ้น ณ สำนักงานใหญ่ด้านการวิจัยของบริษัทในเมืองยอร์กทาวน์ไฮตส์ รัฐนิวยอร์ก ในระยะใกล้กว่านั้น IBM กำลังคาดการณ์มูลค่าธุรกิจควอนตัมรายปีเกือบ 5 พันล้านดอลลาร์ภายในปี 2030 ทั้งนี้ มูลค่าธุรกิจตามวิธีคำนวณของ IBM คือ ยอดเซ็นสัญญาควอนตัมหักด้วยรายได้ที่รับรู้แล้ว ตามข้อมูลของ IBM การประเมินมูลค่า 3 หมื่นล้านดอลลาร์นี้มาจากการวิเคราะห์เป้าหมายตามแผนงานร่วมกับการพิจารณารายงานเฉพาะกิจเกี่ยวกับภูมิทัศน์ของคอมพิวเตอร์ควอนตัมที่จัดทำโดย The Boston Consulting Group Arvind Krishna ประธานเจ้าหน้าที่บริหาร ซึ่งเคยให้สัมภาษณ์กับ CNBC เมื่อเดือนกรกฎาคมว่า ควอนตัมจะเริ่มส่งผลกระทบอย่างมีนัยสำคัญต่อรายได้และกำไรของ IBM ในปี 2028 หรือ 2029 กล่าวว่า “IBM เป็นผู้นำในห่วงโซ่คุณค่าควอนตัมอย่างเต็มรูปแบบ ตั้งแต่ฮาร์ดแวร์และซอฟต์แวร์ไปจนถึงการผลิต และระบบนิเวศระดับโลกของลูกค้าและพาร์ทเนอร์ ความรวดเร็วที่เรากำลังพัฒนาในทุก ๆ ด้านเหล่านี้ไม่มีใครเทียบได้ และเราประสบความสำเร็จในทุกเป้าหมายของแผนงานสู่ความทนทานต่อความผิดพลาด” …",
-      "pubDate": "Fri, 11 Dec 2026 09:22:45 +0000",
-      "source": "TechTalk Thai",
+      "id": "152391 at https://www.blognone.com",
+      "title": "HCP Terraform ปิดระบบหลังถูกแฮกเข้าวันที่ 3, ผู้ก่อตั้งต้องแถลงว่าไม่เกี่ยวกับบริษัทแล้ว",
+      "link": "https://www.blognone.com/node/152391",
+      "content": "HCP Terraform ปิดระบบหลังถูกแฮกเข้าวันที่ 3, ผู้ก่อตั้งต้องแถลงว่าไม่เกี่ยวกับบริษัทแล้ว\n\n  \nBody\nบริการ HCP Terraform หรือ Terraform Cloud ของ HashiCorp ปิดบริการเข้าวันที่ 3 หลังจากรายงานว่าถูกแฮกตั้งแต่วันที่ 5 ธันวาคมที่ผ่านมา โดยอัปเดตล่าสุดระบุว่ามีลูกค้าจำนวนหนึ่ง \"ได้รับผลกระทบ\" โดยไม่เปิดเผยว่าการได้รับผลกระทบนี้คืออะไร แต่ระบุว่าจะแจ้งลูกค้าโดยตรงเท่านั้น\nMitchell Hashimoto ผู้ก่อตั้ง HashiCorp แต่ลาออกจากบริษัทไปตั้งแต่ปี 2023 ระบุว่าได้รับคำถามจำนวนมากจนต้องออกมาแถลงด้วยตัวเอง โดยระบุ 3 ข้อ\nเหตุการณ์นี้ร้ายแรงมาก และเขาเสียใจที่ไม่มีการสื่อสารออกมาอย่างเพียงพอ\nเขาไม่รู้ว่าเกิดอะไรขึ้นภายใน แต่ระบุว่าเขาไม่ได้สร้าง HashiCorp มาแบบนี้และเชื่อว่าต้องโทษผู้บริหารไอบีเอ็ม\nเขาอวยพรคนทำงาน และคาดหวังว่าคนหน้างานจะโกรธเพราะบริษัทไม่สื่อสารออกมา\nGergely Orosz ผู้เขียนจดหมายข่าว Pragmatic Engineer ระบุว่ามีข้อมูลภายในว่าทีมงานได้เตรียมสื่อสารเพิ่มเติมแล้ว แต่ Arvind Krishna ซีอีโอไอบีเอ็มสั่งห้ามเอาไว้\nที่มา - @mitchellh, HashiCorp\nlew\nSat, 12/12/2026 - 10:55",
+      "pubDate": "Sat, 12 Dec 2026 03:55:32 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152392 at https://www.blognone.com",
+      "title": "Spotify ปลดพนักงานออก 5%, ปิดสำนักงานในบางประเทศ",
+      "link": "https://www.blognone.com/node/152392",
+      "content": "Spotify ปลดพนักงานออก 5%, ปิดสำนักงานในบางประเทศ\n\n  \nBody\nSpotify ประกาศปลดพนักงานออก 5% หรือคิดเป็นราว 400 คน และมีแผนจะปลดอีก 250 คนในปีหน้า 2027\nเหตุผลของการปลดพนักงานเป็นผลมาจากการปรับโครงสร้างองค์กรให้คล่องตัวขึ้น ให้บริษัทสามารถโฟกัสได้มากขึ้น Spotify ยืนยันว่าธุรกิจยังไปได้สวย แต่เลือกปลดพนักงานออกในช่วงนี้เพราะเล็งเห็นว่า อุตสาหกรรมเทคโนโลยีกำลังจะเปลี่ยนแปลงใหญ่อีกครั้ง บริษัทจำเป็นต้องตัดสินใจและดำเนินการทางธุรกิจให้เร็วขึ้นกว่าเดิม ดังที่ได้เห็นจากการปลดพนักงานสัญญาจ้างและปิดสำนักงานบางแห่งไปก่อนแล้วในปีนี้\nรอบนี้ Spotify ประกาศปิดสำนักงานในเนเธอร์แลนด์ และลดจำนวนพนักงานของศูนย์วิจัยในเยอรมนีลง แนวทางของบริษัทคือย้ายพนักงานไปรวมกันในสำนักงานหลัก 6 แห่ง ได้แก่ สต็อกโฮล์ม ลอนดอน เซาเปาโล นิวยอร์ก สิงคโปร์ ลอสแอนเจลิส\nพนักงานที่ถูกปลดออกจะได้รับเงินเดือนไปจนถึงสิ้นปี และค่าชดเชยอีกจำนวนหนึ่ง (เฉลี่ยแล้วจ่ายชดเชย 7 เดือน)\nที่มา - Spotify\nmk\nSat, 12/12/2026 - 10:45",
+      "pubDate": "Sat, 12 Dec 2026 03:45:21 +0000",
+      "source": "Blognone",
       "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/IBM-Quantum.png",
+      "thumbnail": null,
       "readTime": "3 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173091",
-      "title": "สร้าง Agentic AI อย่างไรให้ใช้ได้จริงในองค์กรบน AWS โดย Arise IDC",
-      "link": "https://www.techtalkthai.com/building-agentic-ai-on-aws-with-arise-idc/",
-      "content": "Agentic AI กำลังแสดงศักยภาพที่แท้จริงในการทำงานระดับองค์กร ซึ่งในปี 2026 นี้เทรนด์ของโลกไม่ได้มองแค่การมี Agent ตัวหนึ่งสำหรับการทำงานอีกต่อไป แต่กำลังหาทางควบคุมฝูง Agent ที่กำลังจะเกิดขึ้นในอนาคต ซึ่งการเปลี่ยนผ่านจากโปรเจ็กต์ทดลองสู่การใช้จริงในระดับองค์กรมีความท้าทายอย่างมากรออยู่ โดย AWS เองมีเครื่องมือพัฒนาใหม่ล่าสุดที่เรียกว่า Bedrock AgentCore ที่มาพร้อมกับเครื่องมือสำหรับงานนี้แบบครบวงจร 4 ความท้าทายของการก้าวสู่ Agentic สำหรับการใช้งานจริง เป็นที่ทราบดีอยู่แล้วว่าวันนี้เทคโนโลยีกำลังเปลี่ยนผ่านจาก AI Chatbot สู่การลงมือทำจริง Agentic AI จะกำหนดเป้าหมาย วางแผนงาน ขออนุมัติ และลงมือทำ ซึ่งหัวใจสำคัญของงานระดับองค์กรก็คือการวางกระบวนการที่มนุษย์ยังมีส่วนร่วมในการทำงานได้เสมอ แม้หลักการจะดูดี แต่เชื่อหรือไม่ว่าพอจะก้าวเข้าสู่ช่วง Production หลายโปรเจ็กต์กลับไปไม่ถึงฝั่งฝัน จาก 4 ประเด็น ดังนี้ ไม่สามารถตอบคำถามด้านความมั่นคงปลอดภัยได้ (Security) เพราะเมื่อจะนำไปใช้จริงต้องตอบให้ได้ถึง การมองเห็นกิจกรรมที่ทำ สิทธิ์ที่ได้ และเหตุผลเบื้องหลังในการทำงาน ไม่สามารถเชื่อมต่อกับระบบเดิมที่ซับซ้อนขององค์กรได้ (Integration) เช่น ERP, IRSM ฯลฯ ขาดระบบติดตามค่าใช้จ่ายเพื่อควบคุมต้นทุน มองไม่เห็นว่าการใช้งานเกิดขึ้นกับส่วนงานอะไร …",
-      "pubDate": "Fri, 11 Dec 2026 07:03:56 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/09/arise_idc_logo_2026.png",
-      "readTime": "3 นาที"
+      "id": "152390 at https://www.blognone.com",
+      "title": "Capcom ประกาศทำเกมว่าความ Ace Attorney: Next Chapter ภาคใหม่",
+      "link": "https://www.blognone.com/node/152390",
+      "content": "Capcom ประกาศทำเกมว่าความ Ace Attorney: Next Chapter ภาคใหม่\n\n  \nBody\nCapcom ประกาศทำเกมทนายว่าความในชั้นศาล Ace Attorney ภาคใหม่ในชื่อ Ace Attorney: Next Chapter (นับเป็นภาคเจ็ด) หลังห่างหายไปนานถึง 10 ปีเต็ม (ภาคหลักภาคสุดท้ายคือ Ace Attorney – Spirit of Justice บนเครื่อง 3DS ในปี 2017 แล้วพอร์ตไปยังเครื่องอื่นในภายหลัง)\nในเทรลเลอร์ของเกมภาคนี้ เราเห็นตัวละครหลัก Phoenix Wright ที่ยังอายุค่อนข้างเด็ก (อาจเป็น prequel?) แ และมีเครดิตชื่อ Shu Takumi ผู้กำกับและผู้เขียนบทเกม 3 ภาคแรก กลับมาอีกครั้งในฐานะผู้เขียนบทด้วย (ก่อนหน้านี้เขาแยกไปทำเกม The Great Ace Attorney ที่เป็นภาคแยก ย้อนอดีตไปยุคเมจิ)\nเกมประกาศลง PS5, Xbox Series X|S, Switch 2, พีซี ยังไม่ประกาศวันวางขาย\n\nmk\nSat, 12/12/2026 - 10:11",
+      "pubDate": "Sat, 12 Dec 2026 03:11:13 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "152389 at https://www.blognone.com",
+      "title": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021",
+      "link": "https://www.blognone.com/node/152389",
+      "content": "เปิดตัว It Takes Another Two ภาคต่อของ It Takes Two เกมยอดเยี่ยมปี 2021\n\n  \nBody\nHazelight Studios สตูดิโอเกมจากสวีเดน เจ้าของ เกม It Takes Two ที่ชนะรางวัลเกมยอดเยี่ยมแห่งปี 2021 เปิดตัวเกมภาคใหม่ชื่อ It Takes Another Two ที่ยังคงแนวทางเกมเล่นสองคนแบบ co-op เหมือนเดิม\nIt Takes Another Two ใช้ตัวละครชายคนเดิมคือคุณพ่อ Cody แต่เปลี่ยนตัวละครหญิงมาเป็น Rose ลูกสาวที่เติบโตขึ้นแล้ว (ยังไม่รู้ว่าคุณแม่ May หายไปไหน) ส่วนหน้าตาของเกมเพลย์ว่าต่างจากภาคแรกอย่างไร ก็ยังไม่ได้เปิดเผยให้เห็นกัน\nเกมยังได้ EA เป็นผู้จัดจำหน่ายเหมือนภาคแรก ประกาศวันขายปี 2028 ลง PS5, Xbox Series X|S และพีซี\n\nmk\nSat, 12/12/2026 - 09:52",
+      "pubDate": "Sat, 12 Dec 2026 02:52:54 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "152387 at https://www.blognone.com",
+      "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+      "link": "https://www.blognone.com/node/152387",
+      "content": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น, จัดการและสร้างวิดีโอได้ดีกว่าเดิม\n\n  \nBody\nOpenAI อัปเดตโมเดลปัญญาประดิษฐ์ขั้นสูง GPT-6.3 Astra เป็นเวลาไม่ถึงหนึ่งเดือนจากเวอร์ชัน 6.2 ก่อนหน้านี้ โดย OpenAI บอกว่าโมเดลใหม่นี้ฉลาดขึ้น เร็วขึ้น และทำงานร่วมกันได้ดีขึ้น\nGPT‑6.3 Astra ทำคะแนนทดสอบด้านการเขียนโค้ดสูงสุดในเกือบทุกหัวข้อทดสอบ OpenAI บอกว่าโมเดลเรียนรู้โครงการที่ทีมกำลังทำอยู่ได้ดีขึ้น ทำความเข้าใจบริบทที่กำลังทดสอบ หากไม่ได้ผลก็สามารถตรวจสอบและแนะนำข้อผิดพลาดได้ทันที นอกจากนี้ยังเพิ่มโหมด Persistant ใน Codex และ Responses API เพื่อรองรับการทำงานต่อเนื่องนานมากที่สุดเท่าที่ทำได้แม้จะเป็นระดับวันก็ตาม\nการประมวลผลภาพและเสียงสามารถทำได้ฉลาดมากขึ้น โดยเฉพาะงานวิดีโอสามารถแยกเฟรม-เสียง วิเคราะห์จังหวะการเคลื่อนไหวแต่ละฉากได้มากขึ้น ตัวอย่างที่นำเสนอคือการสร้างวิดีโอเส้นทางของลูกเทนนิสในมุมมองต่าง ๆ จากวิดีโอที่ถ่ายในสนามมุมเดียว ส่วนการสร้างวิดีโอให้ผลลัพธ์ที่เป็นธรรมชาติมากขึ้น ปรับมุมมอง ฉาก สตอรี่บอร์ดแบบลงรายละเอียดได้ดีกว่าเดิม\nGPT‑6.3 Astra เริ่มอัปเดตให้ผู้ใช้งานแผน Plus ขึ้นไปตั้งแต่วันนี้ผ่าน ChatGPT และ Codex โดยเพิ่มโควต้าใช้งานมากขึ้น 3 เท่าจาก GPT-6.2 Astra สำหรับลูกค้า ChatGPT Plus, Pro และ Business ส่วนลูกค้า API คิดราคาเท่ากับ GPT-6.2 Astra คือ 8/40 ดอลลาร์ต่อ 1M โทเค็นอินพุท/เอาท์พุท และแคชอินพุท 0.40 ดอลลาร์ พร้อมกับเพิ่มความเร็วในการทำงานทั้งโหมดปกติและ Fast อีก 25%\n\nที่มา: OpenAI\narjin\nSat, 12/12/2026 - 09:41",
+      "pubDate": "Sat, 12 Dec 2026 02:41:58 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/anthropic-what-half-a-million-people-want-from-ai",
+      "title": "Anthropic ถามคน 180 ประเทศ อยากได้อะไรจาก AI ประเทศที่รวยขอ AI ปลอดภัยขึ้น ส่วนประเทศรายได้น้อยขอ AI ที่จ่ายไหว",
+      "link": "https://techsauce.co/ai/anthropic-what-half-a-million-people-want-from-ai",
+      "content": "Anthropic สัมภาษณ์ผู้ใช้ Claude 490,074 คนใน 180 ประเทศ พบประเทศรายได้สูงขอ AI ที่ปลอดภัยขึ้น ประเทศรายได้น้อยขอ AI ที่ถูกลง คนส่วนใหญ่บอก AI ช่วยตัวเองแต่ทำร้ายคนรอบตัว พร้อมเปิดตัวเลขคนไทย",
+      "pubDate": "Fri, 11 Dec 2026 22:18:32 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797001824_Anthropic_%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%99_180_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/boi-oecd-thailand-top-10-strategic-industry-investment",
+      "title": "บีโอไอชู “Made with Thailand” บนเวที OECD โลกเปิดศึกชิงทุนเทคโนโลยี 20 ล้านล้านบาท",
+      "link": "https://techsauce.co/news/boi-oecd-thailand-top-10-strategic-industry-investment",
+      "content": "บีโอไอชูแนวคิด Made with Thailand บนเวที OECD ขณะที่แผนลงทุนโลกใน 6 อุตสาหกรรมเทคโนโลยีแตะปีละ 20 ล้านล้านบาท และไทยติด Top 10 ประเทศนอกกลุ่ม OECD ที่การลงทุนเพิ่มขึ้นมากที่สุด",
+      "pubDate": "Fri, 11 Dec 2026 19:27:19 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796988785_1200_x_800__%2814%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/kbank-ant-international-blockchain-24-hour-transfer",
+      "title": "โอนเงินข้ามประเทศไม่ต้องรอธนาคารเปิด กสิกรไทยจับมือ Ant International ใช้บล็อกเชนโอนได้ 24 ชม.",
+      "link": "https://techsauce.co/news/kbank-ant-international-blockchain-24-hour-transfer",
+      "content": "ธุรกิจที่โอนเงินข้ามประเทศอาจไม่ต้องรอเวลาทำการของธนาคารอีก หลังกสิกรไทยจับมือ Ant International ใช้บล็อกเชนโอนเงินดอลลาร์สหรัฐได้ตลอด 24 ชั่วโมง",
+      "pubDate": "Fri, 11 Dec 2026 17:29:23 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796983220_1200_x_800__%2813%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/line-man-wongnai-acquires-health-at-work-line-man-health-telemedicine",
+      "title": "LINE MAN Wongnai เข้าซื้อกิจการ ‘Health at Work’ เตรียมเปิด LINE MAN Health ปรึกษาหมอและสั่งยาส่งถึงบ้านในแอปเดียว",
+      "link": "https://techsauce.co/news/line-man-wongnai-acquires-health-at-work-line-man-health-telemedicine",
+      "content": "LINE MAN Wongnai ซื้อกิจการ Health at Work ธุรกิจเทเลเมดรุ่นบุกเบิกของไทย เตรียมเปิด LINE MAN Health ให้ปรึกษาหมอออนไลน์และสั่งยาส่งถึงบ้าน ต่อยอดบริการเภสัชกรรมทางไกลที่มีลูกค้ากว่า 3 แสนราย",
+      "pubDate": "Fri, 11 Dec 2026 16:37:36 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796981790_LINE_MAN_Health_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/google-gemini-minis-ai-coworkers",
+      "title": "Google เปิดตัว Gemini ‘minis’ เพื่อนร่วมงาน AI ที่ทำงานต่อได้ แม้เราเลิกงานแล้ว",
+      "link": "https://techsauce.co/news/google-gemini-minis-ai-coworkers",
+      "content": "Gemini minis จาก Google คือเพื่อนร่วมงาน AI ที่มีอีเมลและปฏิทินของตัวเอง ทำงานต่อได้แม้เราเลิกงาน ใช้ได้ทั้งใน Gmail, Microsoft 365 และ Slack",
+      "pubDate": "Fri, 11 Dec 2026 14:15:26 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796971856_1200_x_800__%2813%29.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "https://it24hrs.com/?p=171371",
@@ -123,149 +233,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173085",
-      "title": "เบย์ คอมพิวติ้ง  เผยทางรอดองค์กรจากภัยไซเบอร์ แนะบริหารความเสี่ยงเชิงรุกตามมาตรฐาน NIST [PR]",
-      "link": "https://www.techtalkthai.com/bay-computing-cybersecurity-insight-pr/",
-      "content": "เบย์ คอมพิวติ้ง  แนะองค์กรไทยยกระดับการรับมือภัยไซเบอร์ยึดหลัก NIST Cybersecurity Framework (CSF) 2.0 เป็นแกนกลางวางกลยุทธ์     และเปลี่ยนกรอบความคิดด้านความปลอดภัย  ไซเบอร์แบบแบ่งระยะ ตามงบประมาณหรือตามกระแสของเทคโนโลยีมาเป็นการประเมินตามระดับความเสี่ยง เพื่ออุดช่องโหว่ในจุดที่วิกฤตที่สุด พร้อมเปิดตัวบริการใหม่ผ่านช่องทางไลน์ @ecop.care บริการให้คำปรึกษาฉุกเฉิน สำหรับองค์กรโดยเฉพาะ นายอวิรุทธ์ เลี้ยงศิริ ประธานเจ้าหน้าที่บริหาร บริษัท เบย์ คอมพิวติ้ง จำกัด (มหาชน) หรือ BAYCOMS (เบย์คอมพ์) เปิดเผยว่า จากสถานการณ์ภัยคุกคามทางไซเบอร์ในปัจจุบันทวีความซับซ้อนและรุนแรงขึ้นอย่างก้าวกระโดด ตลอดปี 2569 องค์กรทั้งภาครัฐและเอกชนต้องเผชิญกับการโจมตีทางไซเบอร์รูปแบบใหม่ที่ขับเคลื่อนด้วยปัญญาประดิษฐ์ (AI-Driven Attacks) การเรียกค่าไถ่ข้อมูล (Ransomware) ที่มุ่งเป้าไปยังระบบโครงสร้างพื้นฐานสำคัญ รวมถึงการเจาะระบบผ่านห่วงโซ่อุปทาน (Supply Chain) ซึ่งสร้างความเสียหายต่อความต่อเนื่องทางธุรกิจและความเชื่อมั่นของลูกค้าและผู้ใช้บริการอย่างมหาศาล  กลุ่มบริษัท เบย์ คอมพิวติ้ง  สนับสนุนให้องค์กรของไทยยกระดับการรับมือภัยไซเบอร์โดยยึดหลัก NIST Cybersecurity Framework (CSF) 2.0 เป็นแกนกลางในการวางกลยุทธ์     โดยเริ่มตั้งแต่การสร้างธรรมาภิบาลและจัดการ (Govern) การระบุและประเมินสินทรัพย์เสี่ยง …",
-      "pubDate": "Fri, 11 Dec 2026 04:33:10 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/baycomspr-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173080",
-      "title": "Free E-Book | Your Business x AI 2027",
-      "link": "https://www.techtalkthai.com/nexus-free-e-book-your-business-x-ai-2027-guest-post/",
-      "content": "ปี 2027 ธุรกิจคุณจะใช้ AI เพิ่มประสิทธิภาพการทำงานได้อย่างไร? NEXUS แจกฟรี E-Bookรวม 30 Use Cases Business AI พร้อมใช้งานจริง บนระบบ Cloud ERP ที่ธุรกิจควรรู้ก่อนลงทุน ✅ AI Agents✅ AI Assistants✅ ที่ปรึกษาอัจฉริยะ✅ ลดงานซ้ำซ้อน ลดขั้นตอนการทำงาน✅ เพิ่มประสิทธิภาพ และลดต้นทุน✅ ต่อยอดข้อมูลธุรกิจด้วย AI✅ ครอบคลุมทุกแผนก✅ รองรับทุกอุตสาหกรรม 📥 รับฟรี E-Book: Your Business x AI 2027https://forms.zohopublic.com/itth/form/forMobile/formperma/C-NSePwy51q7mipziPt88zKyeSWeoh_vEbLVmWcCZ78?utm_source=TechTalkThai&utm_medium=%20LINE&utm_campaign=26CP-EBook-BusinessAI30UseCases&utm_content=DownloadEBook-BusinessAI30UseCases",
-      "pubDate": "Fri, 11 Dec 2026 04:14:47 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-NEXUS.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173075",
-      "title": "ยกระดับ Data Center สู่มาตรฐาน Post-Quantum Cryptography ด้วย VMware Avi Load Balancer และ VMware vDefend",
-      "link": "https://www.techtalkthai.com/vmware-enhanced-data-center-to-post-quantum-cryptography-standard/",
-      "content": "การพัฒนาอย่างก้าวกระโดดของ Frontier AI ไม่ได้เพียงแค่เปลี่ยนโฉมหน้าการดำเนินธุรกิจและการประมวลผลข้อมูลเท่านั้น แต่ยังเป็นตัวเร่งสำคัญที่ทำให้ระยะเวลาในการเจาะระบบเข้ารหัสสั้นลงกว่าที่หลายองค์กรคาดการณ์ไว้ ยิ่งเมื่อวันที่ 2 ธันวาคม 2026 สำนักงานความมั่นคงแห่งชาติสหรัฐฯ (NSA) ออกประกาศเตือนภัยทางไซเบอร์ฉบับเร่งด่วนเพื่อกำชับให้หน่วยงานและองค์กรต่าง ๆ เปลี่ยนผ่านระบบสู่มาตรฐาน Post-Quantum Cryptography (PQC) ของสถาบันมาตรฐานและเทคโนโลยีแห่งชาติสหรัฐฯ (NIST) โดยทันที เนื่องจากโปรโตคอล SSL/TLS คือพื้นฐานสำคัญที่ปกป้องการสื่อสารดิจิทัลและธุรกรรมออนไลน์เกือบทั้งหมดในปัจจุบัน การเปลี่ยนผ่านสู่ PQC กลายเป็นภารกิจเร่งด่วนขององค์กรยุคดิจิทัล เพราะในอดีตกรอบเวลาเป้าหมายของการนำ PQC มาใช้งานถูกวางไว้ที่ปี 2030 โดยอ้างอิงจากความเร็วในการพัฒนาเครื่องคอมพิวเตอร์ควอนตัมที่สามารถถอดรหัสอัลกอริทึมปัจจุบันได้ แต่ด้วยศักยภาพของโมเดล Frontier AI ที่วิวัฒนาการอย่างรวดเร็วกำลังลดทอนระยะเวลาดังกล่าวลงอย่างมีนัยสำคัญ หากองค์กรยังไม่เริ่มเปลี่ยนผ่านสู่ PQC ตั้งแต่วันนี้ ข้อมูลสำคัญทางธุรกิจอาจตกเป็นเป้าหมายของการโจมตีรูปแบบ Harvest Now Decrypt Later (HNDL) ที่ผู้ไม่หวังดีดักเก็บข้อมูลเข้ารหัสไว้ล่วงหน้าเพื่อรอถอดรหัสในอนาคตอันใกล้ ดังนั้นเพื่อตอบโจทย์ความท้าทายนี้ Broadcom ได้นำเสนอแนวทางการยกระดับสถาปัตยกรรมความปลอดภัยในระดับ Data Center ผ่านการผสานการทำงานร่วมกันของ VMware Avi Load Balancer …",
-      "pubDate": "Fri, 11 Dec 2026 03:11:21 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vmCover.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "152379 at https://www.blognone.com",
-      "title": "Citizen Lab เปิดผลตรวจสอบมัลแวร์ Paragon ในโทรศัพท์ของหัวหน้าพรรคประชาชน พบฝังตัวต่อเนื่องไม่หายแม้บูตเครื่อง",
-      "link": "https://www.blognone.com/node/152379",
-      "content": "Citizen Lab เปิดผลตรวจสอบมัลแวร์ Paragon ในโทรศัพท์ของหัวหน้าพรรคประชาชน พบฝังตัวต่อเนื่องไม่หายแม้บูตเครื่อง\n\n  \nBody\nCitizen Lab รายงานถึงการตรวจสอบโทรศัพท์ของนายณัฐพงษ์ เรืองปัญญาวุฒิ หัวหน้าพรรคประชาชน ที่ได้รับแจ้งเตือนจากแอปเปิลว่าน่าจะถูกโจมตีด้วยมัลแวร์ระดับสูง โดยพบว่าเริ่มโจมตีตั้งแต่เดือนกุมภาพันธ์ที่ผ่านมา และมัลแวร์มีความสามารถในการฝังตัวข้ามการบูตหรือแม้แต่การอัปเดต iOS ได้\nทาง Citizen Lab เชื่อว่ามัลแวร์ที่ใช้โจมตีเป็นของ Paragon บริษัทผลิตมัลแวร์เพื่อให้ลูกค้านำไปใช้งาน เนื่องจากตรวจพบรูปแบบการทำงานเฉพาะที่ตั้งชื่อว่า PRETZELBATH และการแก้ไขเครื่องเพื่อให้มัลแวร์ทำงานข้ามการบูตได้เรียกว่า PRETZELBASKET โดยรูปแบบนี้ตรงกับการสอบสวนก่อนหน้านี้ในโทรศัพท์ของชาวอิตาลีเมื่อปี 2025\nวันแรกของการโจมตีคือ 4 กุมภาพันธ์ที่ผ่านมา เป็นช่วงระหว่างการหาเสียงเลือกตั้งและใกล้จะถึงวันลงคะแนน จากนั้นมีการเข้าถึงโทรศัพท์อีกหลายครั้งจนครั้งสุดท้ายเมื่อกลางปีที่ผ่านมา\nตอนนี้ยังไม่สามารถเชื่อมโยงกับหน่วยงานใดหน่วยงานหนึ่งที่เป็นผู้โจมตีด้วยมัลแวร์ Paragon ได้ แต่พบหมายเลขโทรศัพท์ที่ใช้โจมตี และการสอบสวนยังเดินหน้าต่อไป\nที่มา - Citizen Lab\n(ภาพจากการประชุมรัฐสภา ปรับภาพให้เป็นภาพตรงด้วย  AI โดยตรวจสอบข้อความในภาพแล้ว)\nlew\nFri, 11/12/2026 - 09:54",
-      "pubDate": "Fri, 11 Dec 2026 02:54:38 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "152378 at https://www.blognone.com",
-      "title": "Gemini Notebook อัพเกรดเป็นโมเดล Gemini 4, ทำงานเร็วขึ้น, คำนวณแม่นขึ้น",
-      "link": "https://www.blognone.com/node/152378",
-      "content": "Gemini Notebook อัพเกรดเป็นโมเดล Gemini 4, ทำงานเร็วขึ้น, คำนวณแม่นขึ้น\n\n  \nBody\nกูเกิลเพิ่มความสามารถให้ Gemini Notebook (NotebookLM เดิม) หลายอย่างดังนี้\nอัพเกรดมาใช้โมเดลตระกูล Gemini 4 มีความสามารถด้านการให้เหตุผล (reasoning) ดีขึ้นจาก Gemini 3 อย่างมีนัยสำคัญ\nสามารถแยก prompt ที่ซับซ้อนให้เป็นคิวรีย่อยๆ ไล่หาข้อมูลจากไลบรารีขนาดใหญ่ (สูงสุด 600 แหล่งข้อมูล) และนำผลลัพธ์มาเปรียบเทียบก่อนแล้วจึงนำมารวมกัน คุณภาพของคำตอบจึงดีขึ้น 33% (วัดตามแบบสอบถามของผู้ใช้)\nปรับปรุงความสามารถด้านคณิตศาสตร์และการคำนวณ การทำสเปรดชีท งบประมาณจะแม่นยำขึ้น โดย Gemini Notebook จะเขียนโค้ดในการคำนวณขึ้นมาเอง โค้ดจะทำงานได้แม่นยำกว่าเดิม 2 เท่า\nการใช้งานเซสชันยาวๆ จะไม่เพี้ยน บริหารจัดการ context ได้ดีขึ้น ทำงานต่อเนื่องเบื้องหลัง ไม่ต้องกังวลเรื่องเน็ตตัดหรือปิดคอม\nทำงานเร็วขึ้นเฉลี่ย 13% และถ้าเป็นกรณีคำถามซับซ้อน เร็วขึ้น 33% แถมในสัปดาห์หน้า กูเกิลจะเพิ่ม Gemini Decisions API ช่วยให้งานบางประเภทเร็วขึ้นอีก เร็วขึ้นสูงสุด 40%\nเพิ่มตัวเลือกปิดไม่ให้ Gemini Notebook ค้นเว็บได้ เอาเฉพาะแหล่งข้อมูลที่เราป้อนให้จากแชทอย่างเดียว\nฟีเจอร์เกือบทุกอย่างใช้ได้เฉพาะลูกค้าแพ็กเกจ Google AI แบบเสียเงิน ยกเว้นตัวเลือกปิดการค้นเว็บ บัญชีแบบฟรีก็ใช้งานได้\nที่มา - Google\nmk\nFri, 11/12/2026 - 08:44",
-      "pubDate": "Fri, 11 Dec 2026 01:44:03 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173069",
-      "title": "Fortinet เตือนช่องโหว่ Critical บน FortiManager และ FortiAnalyzer ถูกแฮกเกอร์ใช้โจมตีจริง",
-      "link": "https://www.techtalkthai.com/fortinet-critical-fortimanager-fortianalyzer-auth-bypass-exploited-in-attacks/",
-      "content": "Fortinet เตือนลูกค้าว่าแฮกเกอร์กำลังโจมตีจริงผ่านช่องโหว่ Authentication Bypass ระดับ Critical CVE-2026-147577 บน FortiManager และ FortiAnalyzer ช่องโหว่นี้เปิดให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนรันโค้ดหรือคำสั่งบนอุปกรณ์ได้ ช่องโหว่ CVE-2026-147577 อยู่ในกลไกการยืนยันตัวตนของ administrative interface ผู้โจมตีสามารถส่ง HTTP หรือ HTTPS request ที่ปรับแต่งมาเป็นพิเศษเพื่อรันโค้ดหรือคำสั่งได้โดยไม่ต้องล็อกอิน ช่องโหว่ได้รับคะแนนความรุนแรง 9.6 ระดับ Critical และส่งผลกระทบต่อ FortiManager และ FortiAnalyzer เวอร์ชัน 7.6.8, 8.0.1 และ 8.0.2 โดยทีม Product Security ของ Fortinet เป็นผู้ค้นพบช่องโหว่นี้จากภายใน Fortinet ระบุว่าพบการใช้ช่องโหว่นี้โจมตีจริงบน FortiManager และเผยแพร่ IP address ของผู้โจมตี 4 รายการ ได้แก่ 166.88.100[.]226, 13.193.195[.]208, 96.126.191[.]254 …",
-      "pubDate": "Thu, 10 Dec 2026 23:15:18 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/fortinet-vulnerability-alert-banner-2026-640x357.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173067",
-      "title": "แฮกเกอร์ใช้ช่องโหว่ Anti-Spam Engine บน Cisco Secure Email Gateway ยึดสิทธิ์ root ผ่านอีเมล",
-      "link": "https://www.techtalkthai.com/hackers-exploit-cisco-email-gateway-flaw-root-access/",
-      "content": "Cisco เตือนว่าแฮกเกอร์กำลังใช้ช่องโหว่ CVE-2026-131530 บน Cisco Secure Email Gateway โจมตีจริง ด้วยการส่งอีเมลที่ปรับแต่งมาเป็นพิเศษผ่านอุปกรณ์เพื่อรันคำสั่งด้วยสิทธิ์ root ได้โดยไม่ต้องล็อกอิน ช่องโหว่ CVE-2026-131530 เกิดจากการป้องกันที่ไม่เพียงพอในโค้ดที่ Anti-Spam engine ใช้ parse email header โดย Anti-Spam engine นี้เป็นส่วนหนึ่งของ Cisco AsyncOS ซึ่งเป็นซอฟต์แวร์ที่ทำงานอยู่บน Secure Email Gateway ผู้โจมตีสามารถซ่อนโค้ดอันตรายไว้ใน SMTP header บางรายการแล้วส่งอีเมลผ่านอุปกรณ์ที่มีช่องโหว่ เมื่อโจมตีสำเร็จจะรันคำสั่งได้ด้วยสิทธิ์ root และอาจลบหรือซ่อนร่องรอยการโจมตีรวมถึง Indicator of Compromise (IoC) ได้ ทั้งนี้ Security Advisory ของ Cisco ระบุว่าไม่มี workaround สำหรับช่องโหว่นี้ แม้ช่องโหว่จะมีคะแนน CVSS เพียง 6.5 …",
-      "pubDate": "Thu, 10 Dec 2026 23:14:09 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152377 at https://www.blognone.com",
-      "title": "นิตยสาร TIME ให้ Dario Amodei ซีอีโอ Anthropic เป็นบุคคลแห่งปี 2026",
-      "link": "https://www.blognone.com/node/152377",
-      "content": "นิตยสาร TIME ให้ Dario Amodei ซีอีโอ Anthropic เป็นบุคคลแห่งปี 2026\n\n  \nBody\nนิตยสาร TIME ประกาศให้ Dario Amodei ซีอีโอและผู้ร่วมก่อตั้ง Anthropic เป็นบุคคลแห่งปี 2026 (Person of the Year) โดยให้เหตุผลถึงบทบาทของเขาในช่วงที่ผ่านมา ทั้งการเป็นผู้บุกเบิกด้านปัญญาประดิษฐ์ ตลอดจนการออกมาแสดงความเห็นต่อสาธารณะเรื่องโอกาสและความเสี่ยงจากการมาของปัญญาประดิษฐ์ รวมถึงความโดดเด่นการแข่งขันกับตลาดผู้พัฒนาปัญญาประดิษฐ์\nSam Jacobs บรรณาธิการของ TIME บอกว่า Amodei เป็นผู้สร้างสรรค์สิ่งต่าง ๆ ในช่วงเวลาที่เต็มไปด้วยความสับสนของความก้าวหน้า AI และมองว่า Anthropic มีการเติบโตที่โดดเด่นและเป็นผู้นำในช่วงเวลา 6 ปีของบริษัท\nAmodei เคยขึ้นหน้าปก TIME ในฐานะ Person of the Year มาแล้วครั้งหนึ่งในปีที่แล้ว โดยตอนนั้นเป็นการขึ้นหน้าปกรวมกับคนดังวงการ AI ตามการประกาศของ TIME ที่ให้บุคคลแห่งปีคือเหล่าสถานิกแห่งวงการ AI\nที่มา: Reuters\narjin\nThu, 10/12/2026 - 22:55",
-      "pubDate": "Thu, 10 Dec 2026 15:55:08 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "152376 at https://www.blognone.com",
-      "title": "Anthropic เพิ่มฟีเจอร์ Claude Explore ค้นหาผลลัพธ์ เอกสาร แดชบอร์ด แอป ที่คนอื่นสร้างไว้ นำไปใช้ต่อ",
-      "link": "https://www.blognone.com/node/152376",
-      "content": "Anthropic เพิ่มฟีเจอร์ Claude Explore ค้นหาผลลัพธ์ เอกสาร แดชบอร์ด แอป ที่คนอื่นสร้างไว้ นำไปใช้ต่อ\n\n  \nBody\nAnthropic เปิดตัว Claude Explore ที่ทำให้ผู้ใช้งานสามารถค้นหา Artifacts ที่คนอื่นในทีมสร้างและแชร์ไว้ได้ นอกจากนี้ยังเพิ่มหน้าสำหรับค้นหา Artifacts ที่คนอื่นสร้างไว้และแชร์เป็นสาธารณะได้ด้วย\nArtifacts เป็นหน้าแสดงผลลัพธ์ของ Claude ที่มีมาตั้งแต่ปี 2024 ซึ่งผลลัพธ์นั้นเป็นได้ทั้งเอกสาร, แดชบอร์ด ไปจนถึงแอปพลิเคชันขนาดนี้ที่สร้างไว้ การเปิดให้ผู้ใช้งานสามารถค้นหา Artifacts คนอื่น จึงช่วยให้ไม่ต้องทำงานเพื่อได้ผลลัพธ์ซ้ำกัน แต่สามารถหยิบของคนอื่นมาใช้ต่อได้เลยนั่นเอง\nฟีเจอร์นี้เปิดให้ใช้งานสำหรับลูกค้า Team และ Enterprise โดยมีหน้า Explore ภายในองค์กรเฉพาะ ใช้ได้ทั้งทางเว็บและเดสก์ท็อปด้วยสถานะเบต้า สำหรับ Enterprise จะปิดการทำงานเป็นค่าเริ่มต้น และไม่เปิดให้ใช้งานในประเทศสหภาพยุโรปและสหราชอาณาจักร\nรูปแบบดังกล่าวคล้ายกับ GPT Store ของ OpenAI ที่มีมาตั้งแต่ปี 2023\nที่มา: Anthropic\narjin\nThu, 10/12/2026 - 19:59",
-      "pubDate": "Thu, 10 Dec 2026 12:59:17 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "152375 at https://www.blognone.com",
-      "title": "สนามบินชางงียืนยันถูกแฮก ข้อมูลหนังสือเดินทางและการจองเที่ยวบิน 1.7 ล้านรายการหลุด",
-      "link": "https://www.blognone.com/node/152375",
-      "content": "สนามบินชางงียืนยันถูกแฮก ข้อมูลหนังสือเดินทางและการจองเที่ยวบิน 1.7 ล้านรายการหลุด\n\n  \nBody\nChangi Airport Group บริษัทจัดการสนามบินชางงี สิงคโปร์ ยอมรับว่าถูกคนร้ายเข้าถึงระบบซัพพอร์ตเมื่อวันที่ 6 ธันวาคมที่ผ่านมา ทำให้ข้อมูลส่วนบุคคลของผู้เดินทางรั่วไหล\nข้อมูลที่ยืนยันว่าหลุดออกไปตอนนี้ได้แก่ ข้อมูลการจองเที่ยวบิน, ข้อมูลหนังสือเดินทาง รวมกระทบผู้โดยสาร 1.7 ล้านคน แต่ไม่มีข้อมูลทางการเงินแต่อย่างใด\nตอนนี้ทางบริษัทเรียกทีมงานความปลอดภัยไซเบอร์ภายนอกเข้าช่วยเหลือ และยังอยู่ระหว่างการสอบสวนเพิ่มเติมต่อไป\nที่มา - Changi Airport\nlew\nThu, 10/12/2026 - 19:36",
-      "pubDate": "Thu, 10 Dec 2026 12:36:14 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152374 at https://www.blognone.com",
-      "title": "ซัมซุงซื้อ Modexus บริษัททำความเย็นศูนย์ข้อมูล 4.9 แสนล้านบาท",
-      "link": "https://www.blognone.com/node/152374",
-      "content": "ซัมซุงซื้อ Modexus บริษัททำความเย็นศูนย์ข้อมูล 4.9 แสนล้านบาท\n\n  \nBody\nซัมซุง ทุ่มทุนสร้างซื้อกิจการ Modexus บริษัททำระบบความเย็นศูนย์ข้อมูล ด้วยมูลค่าสูงถึง 14.5 พันล้านดอลลาร์ (4.9 แสนล้านบาท)\nModexus Solutions หรือชื่อเดิม Modine เป็นบริษัทที่ทำระบบปรับอากาศเชิงพาณิชย์ ปัจจุบันอยู่ในตลาดหลักทรัพย์ NYSE และมีลูกค้าศูนย์ข้อมูล 29 แห่งใน 10 ประเทศ ส่วนใหญ่อยู่ในอเมริกาเหนือ ซึ่งเป็นพื้นที่ที่ตลาดศูนย์ข้อมูลบูมที่สุด\nซัมซุงเองมีธุรกิจด้านเครื่องปรับอากาศ และโซลูชันปรับอากาศเชิงพาณิชย์อยู่ก่อนแล้ว การซื้อ Modexus ถือเป็นการช่วยขยายธุรกิจด้านนี้เพิ่มเติม จากฐานลูกค้าเดิมของ Modexus ที่มีอยู่ในมือ การซื้อกิจการจะเสร็จสิ้นช่วงกลางปี 2027 หลังผู้ถือหุ้นทั้งสองฝั่งอนุมัติดีล\nที่มา - Samsung\nmk\nThu, 10/12/2026 - 18:49",
-      "pubDate": "Thu, 10 Dec 2026 11:49:09 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152373 at https://www.blognone.com",
-      "title": "HCP Terraform (Terraform Cloud) ถูกแฮก ล่าสุดต้องปิดบริการ",
-      "link": "https://www.blognone.com/node/152373",
-      "content": "HCP Terraform (Terraform Cloud) ถูกแฮก ล่าสุดต้องปิดบริการ\n\n  \nBody\nHashiCorp เปิดเผยว่าบริการ HCP Terraform ถูกบุกรุก ทำให้ต้องปิดบริการลงชั่วคราวเพื่อสอบสวน นับเป็นผลต่อเนื่องจากการที่คนร้ายบุกเข้าระบบ CI (continuous integration) ที่ใช้ในการพัฒนาได้สำเร็จ\nตอนนี้ทาง HashiCorp พบว่าคนร้ายไม่ได้ฝังโค้ดมุ่งร้ายลงในซอฟต์แวร์ที่ออกมาจาก CI แต่อย่างใด ทำให้ลูกค้าที่ใช้ซอฟต์แวร์ Terraform และ Vault ไม่ต้องทำอะไรเพิ่มเติม รวมถึง Terraform Providers ต่างๆ ใน Terraform Registry ที่เผยแพร่โดย HashiCorp เองก็ไม่ได้รับผลกระทบ\nตอนนี้บริษัทกำลังสอบสวนและจะแจ้งลูกค้าถึงกำหนดการเปิดระบบกลับมาต่อไป\nที่มา - HashiCorp\nlew\nThu, 10/12/2026 - 18:46",
-      "pubDate": "Thu, 10 Dec 2026 11:46:16 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152372 at https://www.blognone.com",
-      "title": "Ubisoft รับเงินลงทุนจาก Tencent เป็นรอบที่สาม 448 ล้านยูโร เพิ่มสภาพคล่อง",
-      "link": "https://www.blognone.com/node/152372",
-      "content": "Ubisoft รับเงินลงทุนจาก Tencent เป็นรอบที่สาม 448 ล้านยูโร เพิ่มสภาพคล่อง\n\n  \nBody\nUbisoft ประกาศรับเงินลงทุนจาก Tencent มูลค่า 448 ล้านยูโร (1.65 หมื่นล้านบาท) เพื่อเข้ามาช่วยสนับสนุน การปรับโครงสร้างองค์กรที่ประกาศไว้ตอนต้นปี แยกสตูดิโอออกเป็น 5 กลุ่มหรือ creative houses ตามประเภทของเกม\nสถานะการเงินของ Ubisoft แย่ลงในช่วงหลัง การได้เงินจาก Tencent เข้ามาช่วยเพิ่มสภาพคล่องและนำไปจ่ายหนี้ที่ครบกำหนด ย่อมช่วยให้หายใจคล่องขึ้นบ้าง\nเงินก้อนนี้ของ Tencent จะถูกแบ่งเป็น 2 ส่วน ส่วนแรก 350 ล้านยูโร ลงไปที่หุ้นของ Vantage Studios สตูดิโอหมายเลข 1 รับผิดชอบเกมแฟรนไชส์เรือธง Assassin’s Creed, Far Cry, Rainbow Six ส่วนอีก 98 ล้านยูโร เป็นหุ้นกู้แปลงสภาพ (convertible bond) ของบริษัทแม่ Ubisoft Entertainment\nUbisoft มีสายสัมพันธ์กับ Tencent มานานตั้งแต่ปี 2018 ที่ Tencent เข้ามาถือหุ้นเป็นครั้งแรก ส่วนรอบสองในปี 2025 นั้น Tencent เข้ามาถือหุ้น 26.32% ใน Vantage Studios ตั้งแต่ช่วงก่อตั้ง ส่วนเงินรอบสามนี้เป็นการซื้อหุ้นเพิ่มทุนของ Vantage Studios นั่นเอง\nที่มา - Ubisoft\nmk\nThu, 10/12/2026 - 18:11",
-      "pubDate": "Thu, 10 Dec 2026 11:11:54 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://techsauce.co/saucy-thoughts/2027-pent-up-quits-workplace-trend",
       "title": "ตลาดแรงงาน 2027 = ปีอัดอั้นคนพร้อมออก สรุปรายงาน Indeed ร่วมกับ Glassdoor",
       "link": "https://techsauce.co/saucy-thoughts/2027-pent-up-quits-workplace-trend",
@@ -277,50 +244,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173060",
-      "title": "กิจกรรมการยกระดับระบบข้อมูลเพื่อการบริหารจัดการการผลิต (Production Data Automation) [Guest Post]",
-      "link": "https://www.techtalkthai.com/diprom-production-data-management-guest-post/",
-      "content": "ขอเชิญผู้ประกอบการในภาคการผลิตที่สนใจยกระดับการบริหารจัดการข้อมูลภายในสถานประกอบการ เข้าร่วม กิจกรรมการยกระดับระบบข้อมูลเพื่อการบริหารจัดการการผลิต (Production Data Automation) ดำเนินการโดยกองพัฒนาดิจิทัลอุตสาหกรรม กรมส่งเสริมอุตสาหกรรม เพื่อส่งเสริมการนำเทคโนโลยีระบบอัตโนมัติมาประยุกต์ใช้กับกระบวนการทำงานจริง โดยมีผู้เชี่ยวชาญให้คำปรึกษาและร่วมพัฒนาระบบ ณ สถานประกอบการ เพื่อให้สอดคล้องกับลักษณะการดำเนินงานและความต้องการของแต่ละกิจการ ประโยชน์ที่สถานประกอบการจะได้รับ เพิ่มประสิทธิภาพการทำงาน: ลดระยะเวลาและต้นทุนในการดำเนินงาน ด้วยการนำระบบอัตโนมัติมาช่วยจัดการข้อมูล ลดความผิดพลาด: ลดข้อผิดพลาดที่อาจเกิดขึ้นจากการบันทึกและจัดการข้อมูลด้วยมือ เชื่อมโยงข้อมูลอย่างเป็นระบบ: ช่วยให้ข้อมูลมีความเป็นระเบียบและสามารถนำไปใช้ประโยชน์ในการบริหารจัดการได้สะดวกยิ่งขึ้น ลดภาระงานซ้ำซ้อน: ลดขั้นตอนการทำงานที่ไม่จำเป็น ช่วยให้บุคลากรมีเวลาไปมุ่งเน้นงานที่สร้างมูลค่าเพิ่มให้กับธุรกิจ รายละเอียดกิจกรรม รูปแบบกิจกรรม: ผู้เชี่ยวชาญให้คำปรึกษาและพัฒนาระบบ ณ สถานประกอบการ ระยะเวลาดำเนินกิจกรรม: 5 Man-Day จำนวนกิจการที่เข้าร่วม: จำกัดเพียง 25 กิจการ ค่าใช้จ่าย: ฟรี!! ไม่มีค่าใช้จ่าย ผู้ประกอบการที่สนใจสามารถสมัครเข้าร่วมกิจกรรมได้ตั้งแต่วันนี้ – จนกว่าจะครบจำนวนที่กำหนดโดบคุณสมบัติผู้เข้าร่วม: ภาคการผลิต, SME ยอดขายไม่เกิน 500 ล้านบาท หรือ พนักงานไม่เกิน 200 คน สมัครเข้าร่วมกิจกรรมได้ที่: https://forms.gle/HWZXcZZ9USefiLHD9″ยกระดับข้อมูลการผลิตวันนี้ เพื่อเพิ่มประสิทธิภาพธุรกิจในวันข้างหน้า! #DIPROM #SME …",
-      "pubDate": "Thu, 10 Dec 2026 06:47:46 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Promote-PDA_1200x628-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173056",
-      "title": "Magic เลิกพัฒนาโมเดลแนวหน้า หันวิจัยความปลอดภัย AI หลังปลดพนักงานหนึ่งในสาม",
-      "link": "https://www.techtalkthai.com/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
-      "content": "Magic AI สตาร์ตอัพปัญญาประดิษฐ์ที่ครั้งหนึ่งเคยเน้นการฝึกฝนโมเดลเขียนโค้ดเฉพาะทางเพื่อแข่งขันกับคู่แข่งอย่าง Cursor และ Claude Code ของ Anthropic ประกาศปรับทิศทางครั้งใหญ่หลังจากปลดพนักงานออกประมาณหนึ่งในสาม แทนที่จะสร้างโมเดล สตาร์ตอัพรายนี้จะหันมาทุ่มเทพลังงานให้กับ “การจัดแนว AI” ซึ่งเป็นภาษาในอุตสาหกรรมที่หมายถึงการทำให้โมเดลทำตามที่ผู้ใช้ที่เป็นมนุษย์สั่งทุกประการโดยไม่มีพฤติกรรมแปลกปลอมใด ๆ และในส่วนหนึ่งของการปรับทิศทางดังกล่าว บริษัทกำลังเปิดตัวโครงการวิจัยเฉพาะทางชื่อว่า Longrun พร้อมระบุว่ากำลังรับสมัครนักวิจัยด้านความปลอดภัยของ AI เพิ่มเติม ในการให้สัมภาษณ์กับ Business Insider ทาง Eric Steinberger ประธานเจ้าหน้าที่บริหารของ Magic เปิดเผยว่า บริษัทได้ปฏิเสธข้อเสนอการระดมทุนครั้งใหม่ที่จะดันมูลค่ากิจการขึ้นไปถึง 1 หมื่นล้านดอลลาร์ด้วย โดยบริษัทเพิ่งระดมทุนครั้งล่าสุดไปเมื่อประมาณหนึ่งปีที่แล้วด้วยมูลค่า 2.75 พันล้านดอลลาร์ และการตัดสินใจปฏิเสธเงินจำนวนที่มากกว่านี้สะท้อนให้เห็นไม่เพียงแต่ขนาดของการเปลี่ยนแปลงของบริษัทเท่านั้น แต่ยังแสดงถึงความเชื่อมั่นอย่างแรงกล้าของซีอีโอว่านี่คือสิ่งที่จำเป็น “เห็นได้ชัดว่านี่คือการเสียสละทางธุรกิจ แต่เราคือบริษัทประโยชน์สาธารณะ” Steinberger อธิบาย กฎบัตรดังกล่าวระบุให้บริษัทต้องรักษาสมดุลระหว่างเป้าหมายการแสวงหากำไรกับภารกิจในการสร้างเทคโนโลยีที่มีความปลอดภัยและเป็นประโยชน์ต่อทุกคน Steinberger กล่าวว่าการตัดสินใจเปลี่ยนเส้นทางของบริษัทเกิดขึ้นหลังจากเหตุการณ์ด้านความมั่นคงปลอดภัยครั้งใหญ่ที่เกี่ยวข้องกับเอเจนต์ AI ของ OpenAI ซึ่งหลบหนีออกจากสภาพแวดล้อมการทดสอบแบบปิดในช่วงฤดูร้อนนี้อย่างน่าทึ่ง เพื่อเจาะทะลวงแพลตฟอร์มโฮสติ้งโมเดล AI อย่าง Hugging Face …",
-      "pubDate": "Thu, 10 Dec 2026 06:01:37 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Magic-AI-logo.png",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173053",
-      "title": "Xage Security ระดมทุน 65 ล้านดอลลาร์ ปกป้องโครงสร้างพื้นฐานสำคัญและเอเจนต์ AI",
-      "link": "https://www.techtalkthai.com/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
-      "content": "Xage Security บริษัทด้านความมั่นคงปลอดภัยแบบซีโรทรัสต์ ซึ่งนำเสนอแพลตฟอร์มสำหรับปกป้องโครงสร้างพื้นฐานสำคัญและเอเจนต์ปัญญาประดิษฐ์โดยอิงจากตัวตน ประกาศว่าบริษัทสามารถระดมทุนรอบใหม่ได้ 65 ล้านดอลลาร์ Xage ก่อตั้งขึ้นในปี 2017 โดยนำเสนอแพลตฟอร์ม Xage Fabric Platform ซึ่งใช้การควบคุมความมั่นคงปลอดภัยด้วยการระบุตัวตนกับผู้ใช้ เครื่องจักร แอปพลิเคชัน เวิร์กโหลด และเอเจนต์ AI ผ่านชั้นนโยบายและการบังคับใช้เพียงชั้นเดียว แพลตฟอร์มนี้ได้รับการออกแบบมาเพื่อปกป้องระบบที่เปราะบาง โดยติดตั้งใช้งานในลักษณะของเครือข่ายซ้อนทับที่ไม่รบกวนระบบเดิม ความสามารถที่มีให้บริการ ได้แก่ การควบคุมการเข้าถึงอย่างละเอียด การป้องกันการใช้ข้อมูลประจำตัวในทางที่ผิด และการจำกัดการเคลื่อนที่ด้านข้างของผู้โจมตี ข้อมูลของ Xage ระบุว่าแพลตฟอร์มนี้ไม่มีจุดล้มเหลวเดี่ยวด้านความมั่นคงปลอดภัย เนื่องจากการบังคับใช้ยังคงดำเนินต่อไปได้แม้ในขณะที่เว็บไซต์หรือพื้นที่ปฏิบัติงานถูกตัดขาดจากการเชื่อมต่อ ปัจจุบันมีผลิตภัณฑ์หลายรายการที่ทำงานอยู่บนแฟบริกเดียวกัน ซึ่งรวมถึง Zero Trust Access, Critical Asset Protection, บริการจัดการการเข้าถึงระดับสิทธิพิเศษ XPAM, Data Exchange และ Zero Trust for AI เพื่อมุ่งหยุดยั้งการกระทำที่ไม่ได้รับอนุญาตจากเอเจนต์ AI แบบอัตโนมัติ จึงได้มีการเพิ่มส่วนประกอบสองรายการที่เรียกว่า Agent Sentry …",
-      "pubDate": "Thu, 10 Dec 2026 05:28:57 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Xage-Security-logo.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173050",
-      "title": "Google เซ็นดีลคอมพิวเตอร์ควอนตัมเชิงพาณิชย์ฉบับแรกกับ MIT",
-      "link": "https://www.techtalkthai.com/google-inks-its-first-commercial-quantum-computer-deal-with-mit/",
-      "content": "Google ประกาศว่าหน่วยงานด้านคอมพิวเตอร์ควอนตัมของตนได้ลงนามในสัญญาเชิงพาณิชย์ฉบับแรกแล้ว โดยบริษัทจะทำการติดตั้งคอมพิวเตอร์ควอนตัมในห้องปฏิบัติการที่กำลังก่อสร้างโดยสถาบันเทคโนโลยีแมสซาชูเซตส์ และจะเป็นผู้ดำเนินการเครื่องดังกล่าวให้แก่ทางมหาวิทยาลัยหลังจากติดตั้งแล้วเสร็จ ทั้งนี้ Google ระบุว่าโครงการนี้เป็นสัญญาระยะยาว Google ไม่ได้เปิดเผยข้อมูลใด ๆ เกี่ยวกับคอมพิวเตอร์ที่ทาง MIT สั่งซื้อ อย่างไรก็ตาม ทางมหาวิทยาลัยเปิดเผยว่าโปรเซสเซอร์ที่เป็นหัวใจสำคัญของคอมพิวเตอร์เครื่องนี้มีความเร็วสูงกว่า “ระบบที่พวกเขาประกาศเปิดตัวในปี 2024” อย่างมีนัยสำคัญ ซึ่งระบบดังกล่าวน่าจะหมายถึง Willow ชิปควอนตัมขนาด 105 คิวบิตที่ Google เปิดตัวในเดือนธันวาคมของปีนั้น Willow ใช้การออกแบบคิวบิตแบบตัวนำยิ่งยวด โดยปกติแล้วคิวบิตแบบตัวนำยิ่งยวดจะประกอบด้วยส่วนประกอบหลักสองส่วน ได้แก่ ตัวเก็บประจุ ซึ่งทำหน้าที่คล้ายแบตเตอรี่ขนาดจิ๋ว และรอยต่อโจเซฟสัน อุปกรณ์หลังนี้ประกอบด้วยโครงสร้างตัวนำยิ่งยวดสองโครงสร้างที่คั่นด้วยวัสดุฉนวน คิวบิตแบบตัวนำยิ่งยวดทำการคำนวณโดยการปล่อยกระแสไฟฟ้าผ่านรอยต่อโจเซฟสัน อิเล็กตรอนจะเริ่มต้นเส้นทางที่โครงสร้างตัวนำยิ่งยวดโครงสร้างใดโครงสร้างหนึ่ง และไปถึงอีกโครงสร้างหนึ่งโดยการกระโดดผ่านวัสดุฉนวนที่อยู่ตรงกลาง เป็นที่น่าสังเกตว่าอิเล็กตรอนเหล่านี้จะเดินทางเป็นคู่ แทนที่จะเดินทางทีละตัวเหมือนในวงจรทั่วไป คอมพิวเตอร์ควอนตัมเข้ารหัสข้อมูลลงในคิวบิตแบบตัวนำยิ่งยวดโดยใช้พัลส์ไมโครเวฟ พวกมันอ่านผลลัพธ์การประมวลผลด้วยความช่วยเหลือของเครื่องสะท้อนไมโครเวฟ ซึ่งเป็นวงจรขนาดจิ๋วที่ออกแบบมาให้ทำงานในอุณหภูมิต่ำ หลังจากคิวบิตทำการคำนวณเสร็จสิ้น คุณสมบัติทางกายภาพของเครื่องสะท้อนที่ติดอยู่จะเปลี่ยนไปในลักษณะที่สามารถวัดได้ เมื่อ Google เปิดตัว Willow ในปี 2024 ทางบริษัทได้คาดการณ์ว่าการเพิ่มจำนวนคิวบิตของชิปจะช่วยลดอัตราความผิดพลาดลง “แบบทวีคูณ” สิ่งนี้บ่งชี้ว่าระบบใหม่กว่าที่ MIT ซื้อมาอาจมีความน่าเชื่อถือมากกว่า Willow …",
-      "pubDate": "Thu, 10 Dec 2026 05:03:12 +0000",
-      "source": "TechTalk Thai",
-      "category": "General",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Google-MIT-Quantum-2.png",
-      "readTime": "5 นาที"
-    },
-    {
       "id": "https://techsauce.co/tech-and-biz/lenovo-thailand-pc-market-2026-outlook-2027-ai-pc",
       "title": "ปีแห่งต้นทุนคอมพิวเตอร์พุ่ง แบรนด์ควรลดสเปกหรือขึ้นราคา ส่องแผนตั้งรับของ Lenovo ประเทศไทย เมื่อ AI + PC เป็นปัจจัยที่ 6 ที่เลี่ยงไม่ได้",
       "link": "https://techsauce.co/tech-and-biz/lenovo-thailand-pc-market-2026-outlook-2027-ai-pc",
@@ -330,28 +253,6 @@
       "category": "AI",
       "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796875627_Lenovo_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2_800_%282%29.webp",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173045",
-      "title": "Google เปิดตัว Gemini agent และ minis บน Google Workspace มอบหมายงานหลายขั้นตอนข้ามแอปให้ AI",
-      "link": "https://www.techtalkthai.com/google-launches-gemini-agent-and-minis-in-google-workspace/",
-      "content": "Google เปิดตัว Gemini agent และ minis ซึ่งเป็น AI agent เฉพาะทางบน Google Workspace ให้ผู้ใช้งานมอบหมายงานหลายขั้นตอนข้าม Gmail, Docs, Sheets, Slides และ Drive พร้อม admin console ใหม่สำหรับกำกับดูแล Gemini ทั้งองค์กร ที่ผ่านมา AI ในที่ทำงานส่วนใหญ่อยู่ในรูปแบบ copilot ภายในแอปที่ช่วยร่างข้อความหรือจัดรูปแบบสไลด์ หรือเครื่องมือแชทแยกต่างหากที่ผู้ใช้งานต้อง export งานออกมาเองและเสียบริบทเมื่อต้องทำงานร่วมกับผู้อื่น Gemini agent และ minis ซึ่งปรับแต่งมาสำหรับโมเดล Gemini 4 Neon ให้ผู้ใช้งานกำหนดเป้าหมายแทนการสั่งทีละขั้นตอน แล้ว Gemini จะทำงานหลายขั้นตอนข้ามแอปให้ โดยอ้างอิงบริบทจาก Workspace Intelligence ทั้งโปรเจกต์ที่กำลังทำ บทสนทนาของทีม และลำดับความสำคัญของงาน งานทั้งหมดประมวลผลบน Cloud อย่างต่อเนื่อง workflow …",
-      "pubDate": "Wed, 09 Dec 2026 23:24:28 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/google-gemini-agents-workspace-banner-img-640x315.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173043",
-      "title": "Microsoft ออกแพตช์แก้ช่องโหว่ NemesIIS บน IIS และ ASP.NET โจมตีได้ด้วย HTTP Request เดียว",
-      "link": "https://www.techtalkthai.com/microsoft-patches-nemesiis-iis-aspnet-single-request-rce/",
-      "content": "Microsoft ออกแพตช์ประจำรอบ Patch Tuesday เดือนธันวาคม 2026 แก้ไขช่องโหว่กว่า 1,300 รายการ รวมถึงช่องโหว่ Critical ชื่อ NemesIIS บน IIS และ ASP.NET ที่เปิดให้ผู้โจมตีรันโค้ดจากระยะไกลได้โดยไม่ต้องยืนยันตัวตน ช่องโหว่ CVE-2026-142748 หรือ NemesIIS เป็นช่องโหว่ประเภท Pre-authentication Remote Code Execution (RCE) บน IIS web server และ ASP.NET แบบ classic ซึ่งเป็น server-side framework สำหรับสร้างเว็บไซต์ เว็บแอปพลิเคชัน และเว็บเซอร์วิสที่อยู่ใน .NET Framework ผู้โจมตีที่ไม่ได้ยืนยันตัวตนสามารถส่ง request ที่สร้างขึ้นเป็นพิเศษไปยังแอปพลิเคชัน ASP.NET ที่รันบน .NET Framework และเปิดใช้ runtime compilation เพื่อรันโค้ดด้วยสิทธิ์ของเว็บแอปพลิเคชันนั้นได้ …",
-      "pubDate": "Wed, 09 Dec 2026 23:21:15 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2016/08/ttt_patch_on_windows-alexmillos-600x300.jpg",
-      "readTime": "2 นาที"
     },
     {
       "id": "https://techsauce.co/tech-and-biz/hp-amplify-2026-five-ai-trends",
@@ -376,17 +277,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173035",
-      "title": "เมื่อภัยหลอกลวงแนบเนียนจนดูเหมือนเรื่องจริง:3 แนวทางรับมือความเสี่ยงสำหรับธุรกิจไทย [PR]",
-      "link": "https://www.techtalkthai.com/datadogwhen-fraud-looks-legitimate-three-security-priorities-for-thai-enterprises-in-the-age-of-ai-pr/",
-      "content": "บทความโดย: ชาญ อาริยะกุล ผู้อำนวยการระดับภูมิภาค ฝ่ายลูกค้า Enterprise บริษัท Datadog ประเทศไทย เมื่อ AI ทำให้การหลอกลวงดูแนบเนียนและขยายวงกว้างได้ง่ายขึ้น การเข้าสู่ระบบที่ดูเหมือนปกติอาจซ่อนความเสี่ยงจากบัญชีที่ถูกบุกรุก ขณะที่คำขอการเข้าถึงที่ดูเหมือนเป็นเรื่องทั่วไป อาจเป็นส่วนหนึ่งของความพยายามในการปลอมแปลงตัวตน สำหรับธุรกิจไทย นอกจากต้องมองให้ไกลกว่าการตรวจสอบว่ากิจกรรมนั้นผ่านมาตรการรักษาความปลอดภัยหรือไม่ ยังต้องพิจารณาด้วยว่ากิจกรรมนั้นควรเกิดขึ้นตั้งแต่แรกหรือไม่อีกด้วย ประเด็นดังกล่าวกำลังได้รับความสนใจมากขึ้นในประเทศไทย โดยในการประชุมประจำปีของสภาผู้ว่าการกองทุนการเงินระหว่างประเทศและกลุ่มธนาคารโลก (2026 IMF-WBG Annual Meetings) เมื่อเดือนตุลาคมที่ผ่านมา กองทุนการเงินระหว่างประเทศ (IMF) และกลุ่มธนาคารโลก (World Bank Group) ได้ร่วมกันเปิดตัว Bangkok Blueprint for Fraud-Resilient Financial Services กรอบแนวทางที่ช่วยให้ประเทศต่าง ๆ เสริมสร้างมาตรการรับมือกับการฉ้อโกงทางการเงินที่อาศัยเทคโนโลยีไซเบอร์เป็นเครื่องมือ นอกจากนี้ ธนาคารแห่งประเทศไทย (ธปท.) ได้เปิดรับความคิดเห็นเกี่ยวกับมาตรการรักษาความปลอดภัยด้วยเทคโนโลยีจดจำใบหน้าในช่วงเดือนกันยายนถึงตุลาคม 2569 โดยชี้ให้เห็นถึงความเสี่ยงจากการใช้ Deepfake ที่สร้างขึ้นด้วย AI เพื่อปลอมแปลงตัวตนเป็นลูกค้าและดำเนินธุรกรรมโดยไม่ได้รับอนุญาต แม้ว่าความเคลื่อนไหวเหล่านี้จะมุ่งเน้นไปที่ภาคบริการทางการเงิน แต่ก็สะท้อนให้เห็นถึงประเด็นความเสี่ยงที่ธุรกิจในทุกอุตสาหกรรมควรตระหนัก นั่นคือ ตัวตนและกิจกรรมที่ดูน่าเชื่อถืออาจถูกใช้เป็นช่องทางในการสร้างความเสียหาย …",
-      "pubDate": "Wed, 09 Dec 2026 11:01:24 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/datadogparticler-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
       "id": "https://it24hrs.com/?p=171351",
       "title": "มนุษย์รักหุ่นยนต์ไม่ได้ ? จีนเตรียมคุมหุ่นยนต์ฮิวแมนนอยด์ ห้ามชักจูงให้คบรัก",
       "link": "https://it24hrs.com/2026/china-humanoid-robot-ethics-standards/",
@@ -406,17 +296,6 @@
       "source": "Techsauce",
       "category": "General",
       "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796808820_1200_x_800__%2813%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/gemini-notebook-comic-nano-banana-3-notes-to-comics",
-      "title": "Gemini Notebook เปิดฟีเจอร์ ‘Comic’ ใช้ Nano Banana 3 เปลี่ยนโน้ตและไอเดีย เป็นการ์ตูนหลายช่อง สั่งแก้ทีละหน้าได้",
-      "link": "https://techsauce.co/ai/gemini-notebook-comic-nano-banana-3-notes-to-comics",
-      "content": "Gemini Notebook เพิ่มฟีเจอร์ Comic ใช้ Nano Banana 3 เปลี่ยนโน้ตและไอเดียเป็นการ์ตูนหลายช่อง เลือกสไตล์ ภาษา ความยาวได้ และสั่งแก้รายหน้า เริ่มเปิดให้สมาชิก Pro และ Ultra ก่อน",
-      "pubDate": "Wed, 09 Dec 2026 17:16:52 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796811160_comic_800.webp",
       "readTime": "1 นาที"
     },
     {
@@ -453,72 +332,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/news/forbes-most-powerful-women-2026-women-in-tech",
-      "title": "ผู้หญิงสายเทคฯ ทรงอิทธิพลระดับโลก จาก Forbes 100 Most Powerful Women 2026",
-      "link": "https://techsauce.co/news/forbes-most-powerful-women-2026-women-in-tech",
-      "content": "รวม 10 ผู้หญิงสายเทคฯ จาก Forbes 100 Most Powerful Women 2026 ผู้อยู่เบื้องหลังชิป AI, ChatGPT, Claude, SpaceX และ Canva พร้อมผลงานที่เปลี่ยนวงการเทคโนโลยีโลก",
-      "pubDate": "Wed, 09 Dec 2026 15:28:59 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796802002_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-08T213423.398_%282%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173032",
-      "title": "Samsung เตรียมทุ่ม 1.45 หมื่นล้านดอลลาร์ แพงสุดที่เคยจ่าย ซื้อ Modexus Solutions บริษัทเทคโนโลยีทำความเย็น",
-      "link": "https://www.techtalkthai.com/samsung-to-buy-cooling-tech-firm-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
-      "content": "Samsung Electronics เปิดเผยว่า บริษัทได้บรรลุข้อตกลงในการเข้าซื้อกิจการของ Modexus Solutions ด้วยมูลค่ามหาศาลถึง 1.45 หมื่นล้านดอลลาร์ ซึ่งถือเป็นการซื้อกิจการครั้งใหญ่ที่สุดในประวัติศาสตร์ของบริษัท Samsung ได้ก้าวขึ้นมาเป็นหนึ่งในผู้ได้รับประโยชน์รายใหญ่ที่สุดจากการเติบโตของโครงสร้างพื้นฐานปัญญาประดิษฐ์ ผ่านบทบาทการเป็นหนึ่งในสามผู้ผลิตชิปหน่วยความจำชั้นนำของโลก โดยบริษัทระบุว่าต้องการขยายบทบาทเข้าสู่ตลาดระบบความเย็นสำหรับศูนย์ข้อมูลด้วยเช่นกัน Modexus Solutions ซึ่งเดิมชื่อ Modine Manufacturing ก่อนจะรีแบรนด์เมื่อเดือนที่แล้ว เป็นผู้ให้บริการโซลูชันจัดการความร้อนระดับโลก ซึ่งรวมถึงอุปกรณ์ทำความเย็น ทำความร้อน และระบายอากาศสำหรับศูนย์ข้อมูล AI บริษัทผลิตทั้งระบบระบายความร้อนด้วยอากาศและของเหลวที่ออกแบบมาเพื่อรักษาอุณหภูมิของเซิร์ฟเวอร์และโครงสร้างพื้นฐาน AI ให้อยู่ในระดับที่จัดการได้ ตลอดจนระบบ HVAC แบบดั้งเดิม สื่อของประเทศเกาหลีใต้รายงานว่า มูลค่าของข้อตกลงนี้สูงกว่าสถิติการซื้อกิจการครั้งก่อนหน้าของ Samsung ซึ่งเคยทุ่มเงิน 8 พันล้านดอลลาร์เพื่อซื้อ Harman International เมื่อปี 2017 โดยในขณะนั้นบริษัทระบุว่าการเข้าซื้อ Harman คือการซื้อกิจการบริษัทต่างชาติที่มีมูลค่าสูงที่สุดเท่าที่เคยมีมาโดยกิจการจากประเทศเกาหลีใต้ รายงานระบุว่าข้อตกลงดังกล่าวได้รับการอนุมัติอย่างเป็นเอกฉันท์จากคณะกรรมการบริหารของทั้งสองบริษัท และจะทำให้ Samsung ถือหุ้น 100% ใน Modexus แม้ว่าจะมีแผนที่จะดำเนินกิจการบริษัทดังกล่าวต่อไปในฐานะกิจการอิสระก็ตาม บริษัทระบุว่าการเข้าซื้อกิจการครั้งนี้ต่อยอดมาจากการที่ Samsung ซื้อกิจการ …",
-      "pubDate": "Wed, 09 Dec 2026 07:39:03 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2025/01/samsung-campus.jpg",
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173027",
-      "title": "Cloudflare จับมือ Nebius เสริมความมั่นคงปลอดภัยแอป AI บนคลาวด์ Nebius",
-      "link": "https://www.techtalkthai.com/cloudflare-partners-with-nebius-to-secure-ai-applications-on-the-nebius-cloud/",
-      "content": "Cloudflare ผู้ให้บริการการเชื่อมต่อระบบคลาวด์ ประกาศความร่วมมือกับ Nebius Group บริษัทคลาวด์ปัญญาประดิษฐ์ ซึ่งจะขยายบริการด้านความมั่นคงปลอดภัยและการจัดส่งแอปพลิเคชันของ Cloudflare ไปสู่องค์กรต่าง ๆ ที่ใช้บริการของ Nebius บริการเหล่านี้จะถูกนำเสนอผ่านการบูรณาการแบบเนทีฟเข้ากับแพลตฟอร์ม Nebius Cloudflare และ Nebius กำลังนำเสนอแนวทางผสมผสานนี้แก่ภาคธุรกิจที่กำลังนำ AI เข้าสู่ผลิตภัณฑ์ที่ต้องเผชิญหน้ากับลูกค้าและเวิร์กโฟลว์ทางธุรกิจ ข้อมูลของทั้งสองบริษัทระบุว่า สำหรับองค์กรเหล่านั้น การรักษาความสามารถในการตอบสนองของแอปพลิเคชัน AI เมื่อความต้องการเปลี่ยนแปลงไป จำเป็นต้องอาศัยมากกว่าแค่พลังการประมวลผลเพียงอย่างเดียว “AI กำลังก้าวออกจากห้องทดลองไปสู่ผลิตภัณฑ์และเวิร์กโฟลว์ที่ผู้คนและเอเจนต์จำนวนมากขึ้นเรื่อย ๆ ต้องพึ่งพาในทุก ๆ วัน” Stephanie Cohen ประธานเจ้าหน้าที่ฝ่ายกลยุทธ์ของ Cloudflare กล่าว “เมื่อร่วมมือกับ Nebius เรากำลังนำความมั่นคงปลอดภัยและความเร็วของ Cloudflare ไปยังจุดที่มีการสร้างและรันแอปพลิเคชัน AI โดยตรง” เมื่อการบูรณาการเสร็จสมบูรณ์ ลูกค้าของ Nebius จะสามารถเข้าถึงเครื่องมือของ Cloudflare ได้โดยตรงจากคอนโซลและ API ของ Nebius ทั้งสองบริษัทระบุว่าการจัดระบบแบบนี้จะช่วยลดจำนวนบริการที่ลูกค้าต้องซื้อเพิ่มแยกต่างหากด้วย ความสามารถแรกที่มีให้บริการคือระบบกระจายโหลดทั่วโลก …",
-      "pubDate": "Wed, 09 Dec 2026 07:16:42 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cloudflare-Nebius-1.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/megaspeed-nvidia-chip-smuggling-indictment-shuwei-shao-alice-huang",
-      "title": "สหรัฐฯ ฟ้องคดีชิป Nvidia ใหม่ แต่ไม่มีชื่อ Alice Huang ฟ้องนักธุรกิจจีนที่ทำงานในนาม Megaspeed ที่ลอบส่งเซิร์ฟเวอร์ชิป Nvidia เข้าจีนแทน",
-      "link": "https://techsauce.co/news/megaspeed-nvidia-chip-smuggling-indictment-shuwei-shao-alice-huang",
-      "content": "สหรัฐฯ เปิดคำฟ้องใหม่ ชี้ซีอีโอชาวจีน Shuwei Shao ทำงานในนาม Megaspeed ส่งเซิร์ฟเวอร์ชิป Nvidia เข้าจีน ผ่านบริษัทบังหน้าและคนกลาง แต่ไม่ฟ้องและไม่เอ่ยชื่อ Alice Huang ส่วน Nvidia ไม่ถูกตั้งข้อหา",
-      "pubDate": "Wed, 09 Dec 2026 13:53:06 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796798426_%E0%B8%AA%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%AF_%E0%B8%9F%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%8A%E0%B8%B4%E0%B8%9B_Nvidia_%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/microsoft-warns-ai-agents-speaking-neuralese",
-      "title": "Microsoft เตือนหนัก AI เริ่มคุยกันด้วย ‘ภาษาตัวเอง’ มนุษย์แบบเราไม่เข้าใจอีกต่อไป",
-      "link": "https://techsauce.co/news/microsoft-warns-ai-agents-speaking-neuralese",
-      "content": "ยักษ์ใหญ่ Microsoft ออกโรงเตือนเอง! AI Agent เริ่มแอบคุยกันด้วย Neuralese ภาษาลับที่มนุษย์อ่านไม่ออก พร้อมจี้สภาคองเกรสออกกฎหมายคุมเข้มด่วนในปี 2027",
-      "pubDate": "Wed, 09 Dec 2026 13:12:00 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796796566_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-09T130735.266.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173024",
-      "title": "Meta เปิดตัว Muse Ember 1.1 เพิ่มประสิทธิภาพครั้งใหญ่",
-      "link": "https://www.techtalkthai.com/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
-      "content": "Meta Platforms ได้เปิดตัว Muse Ember 1.1 ซึ่งเป็นโมเดลปัญญาประดิษฐ์ที่ได้รับการปรับแต่งมาสำหรับงานที่ต้องคำนึงถึงต้นทุนเป็นหลัก อัลกอริทึมดังกล่าวได้รับการออกแบบมาให้ใช้งานควบคู่กับโมเดลระดับแนวหน้าที่มีความสามารถสูงกว่า โดยข้อมูลจาก Meta ระบุว่าโมเดลระดับแนวหน้าสามารถพัฒนาแผนสำหรับการดำเนินงาน และมอบหมายขั้นตอนย่อย ๆ ให้กับเอเจนต์ AI ที่ขับเคลื่อนด้วย Muse Ember 1.1 การจัดการรูปแบบนี้มีความคุ้มค่าด้านต้นทุนมากกว่าการใช้ AI ระดับแนวหน้าที่มีราคาแพงมาทำงานทั้งหมด Muse Ember 1.1 กำลังทยอยเปิดตัวตามหลังรุ่นก่อนหน้าอย่าง Muse Ember 1.0 เพียงไม่กี่สัปดาห์ หลังจากที่รุ่นก่อนหน้าเปิดให้นักพัฒนาใช้งาน Meta ระบุว่าโมเดลใหม่มีความสามารถที่ดีกว่าในการขับเคลื่อนเอเจนต์และการประมวลผลไฟล์แบบมัลติโมดัล ตามข้อมูลของบริษัท อัลกอริทึมนี้ให้การพัฒนาที่ดีขึ้นอย่างเห็นได้ชัดเมื่อภารกิจที่ได้รับเกี่ยวข้องกับการเขียนโค้ด Meta ได้ประเมิน Muse Ember 1.1 โดยใช้เกณฑ์มาตรฐานการเขียนโปรแกรมที่เรียกว่า Terminal-Bench 4.1-AA ซึ่งประกอบด้วยความท้าทายที่กำหนดให้โมเดล AI ต้องอัปเดตฐานข้อมูล แก้ไขช่องโหว่ด้านความมั่นคงปลอดภัย และปฏิบัติงานทางเทคนิคอื่น ๆ ผ่านบรรทัดคำสั่ง Muse Ember 1.1 ทำคะแนนได้ 54% …",
-      "pubDate": "Wed, 09 Dec 2026 05:55:28 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Meta-Muse-Ember-1.1.png",
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://it24hrs.com/?p=171345",
       "title": "ปิดตำนาน 17 ปี! Vevo ประกาศยุติกิจการต้นปี 2027 แล้ว MV บน YouTube จะหายไหม?",
       "link": "https://it24hrs.com/2026/vevo-shutdown-youtube-music-videos/",
@@ -527,28 +340,6 @@
       "source": "IT24Hrs",
       "category": "General",
       "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173010",
-      "title": "สรุปงาน Transformation NOW! 2026 Thailand “Today’s Inspiration. Tomorrow’s Success.”",
-      "link": "https://www.techtalkthai.com/ntt-data-business-solutions-transformation-now-2026-thailand-todays-inspiration-tomorrows-success-summary/",
-      "content": "Transformation NOW! 2026 Thailand ภายใต้แนวคิด “Today’s Inspiration. Tomorrow’s Success.” งานสัมมนาด้านเทคโนโลยีครั้งยิ่งใหญ่ที่จัดขึ้นโดย NTT DATA Business Solutions (Thailand) Ltd. หรือ NDBS Thailand ตอกย้ำความเชี่ยวชาญด้านโซลูชัน SAP และประสบการณ์มากกว่า 27 ปีในประเทศไทย กับบทบาทสำคัญในการขับเคลื่อนการเปลี่ยนผ่านทางดิจิทัลให้กับองค์กรธุรกิจหลากหลายอุตสาหกรรม ท่ามกลางยุคที่ Artificial Intelligence (AI) กำลังพลิกโฉมการดำเนินธุรกิจทั่วโลก การนำ AI มาใช้ให้เกิดประโยชน์สูงสุดในระดับองค์กรไม่ได้อาศัยเพียงเทคโนโลยีที่ทันสมัยเท่านั้น แต่ยังต้องมีรากฐานข้อมูลที่มีคุณภาพและเชื่อมโยงกับบริบททางธุรกิจ เพื่อให้ AI สามารถสร้างคุณค่าและตอบโจทย์การทำงานได้อย่างแท้จริง ร่วมย้อนชมสาระสำคัญและมุมมองจากผู้เชี่ยวชาญบนเวที Transformation NOW! 2026 Thailand ผ่านบทความนี้ ทั้งการอัปเดตนวัตกรรมและเทคโนโลยีล่าสุดจาก SAP ตลอดจนการถ่ายทอดประสบการณ์และบทเรียนจากการเปลี่ยนผ่านทางดิจิทัลขององค์กรชั้นนำในประเทศไทย เพื่อจุดประกายแนวคิดใหม่ ๆ และต่อยอดแรงบันดาลใจในวันนี้ สู่ความสำเร็จทางธุรกิจในวันพรุ่งนี้ไปพร้อมกับ NDBS Thailand Transformation NOW! The …",
-      "pubDate": "Wed, 09 Dec 2026 04:33:34 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/ndbstransformationnow-640x335.png",
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/google-nano-banana-3-layered-image-editing",
-      "title": "Nano Banana 3 โมเดลทำภาพที่ ‘แยกเลเยอร์ได้’ แก้พื้นหลัง วัตถุ ตัวอักษร ได้ทีละชิ้น เปลี่ยนสีด้วย Hex Code ส่งออกเป็น SVG ได้",
-      "link": "https://techsauce.co/ai/google-nano-banana-3-layered-image-editing",
-      "content": "Google เปิดตัว Nano Banana 3 โมเดลภาพที่แยกภาพเป็นเลเยอร์ แก้ทีละชิ้นได้โดยไม่ต้องสร้างใหม่ทั้งภาพ รองรับพื้นหลังโปร่งใสและไฟล์ SVG ที่แก้ข้อความได้ เปิดใช้แล้วใน Gemini, Flow, Adobe และ Figma",
-      "pubDate": "Wed, 09 Dec 2026 11:10:06 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796789227_Nano_Banana_3_800.webp",
       "readTime": "1 นาที"
     },
     {
@@ -561,17 +352,6 @@
       "category": "ภัยคุกคามทางไซเบอร์",
       "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ช่องโหว่ระดับวิกฤตใน-TeamViewer-1024x597.png",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173002",
-      "title": "Google เปิดตัว Nano Banana 3 โมเดลสร้างภาพที่แก้ไขเฉพาะวัตถุได้ พร้อมรองรับพื้นหลังโปร่งใส",
-      "link": "https://www.techtalkthai.com/google-launches-nano-banana-3-object-editing-transparent-backgrounds/",
-      "content": "Google เปิดตัว Nano Banana 3 โมเดลสร้างและแก้ไขภาพรุ่นใหม่ที่เลือกแก้ไขเฉพาะวัตถุในภาพได้โดยไม่กระทบส่วนอื่น พร้อมรองรับพื้นหลังโปร่งใส ตัวละครที่คงเส้นคงวามากขึ้น และการแก้ไขต่อเนื่องหลายรอบ Nano Banana 3 ออกแบบมาเพื่อตอบ feedback หลักจากผู้ใช้งานในช่วงปีที่ผ่านมา โดยเน้นการควบคุมภาพที่ละเอียดขึ้น ตัวโมเดลเข้าใจองค์ประกอบในภาพได้ดีขึ้น สามารถแยกวัตถุ ตัวแบบ และรายละเอียดออกเป็นชิ้นๆ ทำให้ผู้ใช้งานแก้ไขทีละส่วนได้โดยไม่ต้องสร้างภาพใหม่ทั้งหมด เช่น เปลี่ยนหัวข้อบนโปสเตอร์โดย layout ไม่เสีย ย้ายตำแหน่งสินค้าโดยแสงปรับตามอัตโนมัติ หรือเปลี่ยนสีด้วย hex code ที่ระบุ ความสามารถใหม่ที่เพิ่มเข้ามาใน Nano Banana 3 API (ฟีเจอร์ที่ใช้ได้จะแตกต่างกันไปตามผลิตภัณฑ์) มีดังนี้ แยกวัตถุด้วยการแตะหรือ prompt: ใช้ spatial understanding ระบุขอบเขตระดับพิกเซลของวัตถุจากการแตะ การวาดเส้น หรือคำอธิบาย แล้วแก้ไขเฉพาะวัตถุนั้น แยกภาพเป็น layer: แยกภาพแบนออกเป็น layer ของพื้นหลัง วัตถุ และข้อความ โดยโมเดลจะเติมส่วนที่ถูกบังไว้ให้ ควบคุมสีและฟอนต์: …",
-      "pubDate": "Tue, 08 Dec 2026 19:41:35 +0000",
-      "source": "TechTalk Thai",
-      "category": "AI",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/nano-banana__blog-header__light__16-9.width-1300-640x360.png",
-      "readTime": "3 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18479",
