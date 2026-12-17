@@ -1,15 +1,6 @@
 {
   "dailySummary": [
     {
-      "id": "local-cybersecurity-101.md",
-      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
-      "category": "Internal",
-      "source": "คู่มือภายในองค์กร",
-      "summary": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้า...",
-      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60",
-      "link": "https://github.com/"
-    },
-    {
       "id": "local-law-hub.md",
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "category": "Law",
@@ -19,53 +10,205 @@
       "link": "https://github.com/"
     },
     {
-      "id": "152435 at https://www.blognone.com",
-      "title": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
+      "id": "local-cybersecurity-101.md",
+      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
+      "category": "Internal",
+      "source": "คู่มือภายในองค์กร",
+      "summary": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้า...",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60",
+      "link": "https://github.com/"
+    },
+    {
+      "id": "152441 at https://www.blognone.com",
+      "title": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น",
       "category": "AI",
       "source": "Blognone",
-      "summary": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ\n\n  \nBody\nOpenAI ออกบทความชื่อ...",
+      "summary": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น\n\n  \nBody\nกูเกิลเปิดตัวโมเดลสำหรับการสนทนาเสียงเรีย...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152435"
+      "link": "https://www.blognone.com/node/152441"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173205",
-      "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
+      "id": "152440 at https://www.blognone.com",
+      "title": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ",
       "category": "Security",
-      "source": "TechTalk Thai",
-      "summary": "Irregular สตาร์ทอัพที่ช่วยห้องปฏิบัติการปัญญาประดิษฐ์เสริมความมั่นคงปลอดภัยให้กับโมเดลของตน ประกาศว่าระดมทุนได้ 200 ล้าน...",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Irregular-logo.png",
-      "link": "https://www.techtalkthai.com/irregular-series-b-200m/"
+      "source": "Blognone",
+      "summary": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ\n\n  \nBody\nกูเกิลเปิดตัว Gemini Titanium โมเดล AI ควา...",
+      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-titanium-benchmarks-table.gif",
+      "link": "https://www.blognone.com/node/152440"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173202",
-      "title": "Aurascape ระดมทุน 55 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัยแอปพลิเคชัน AI องค์กร",
+      "id": "https://www.techtalkthai.com/?p=173240",
+      "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
       "category": "Security",
       "source": "TechTalk Thai",
-      "summary": "สตาร์ทอัพด้านความมั่นคงปลอดภัยปัญญาประดิษฐ์ Aurascape ประกาศว่า บริษัทได้ปิดรอบการลงทุนมูลค่า 55 ล้านดอลลาร์ โดยมี Selig...",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Aurascape-logo.png",
-      "link": "https://www.techtalkthai.com/aurascape-nabs-55m-to-secure-enterprise-ai-applications/"
+      "summary": "Cisco เตือนช่องโหว่ Remote Code Execution ระดับความรุนแรงสูงสุดบน Secure Firewall ASA และ FTD ที่กำลังถูกใช้โจมตีจริง ซึ...",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png",
+      "link": "https://www.techtalkthai.com/cisco-secure-firewall-asa-ftd-cvss-10-flaw-exploited/"
     }
   ],
   "articles": [
-    {
-      "id": "local-cybersecurity-101.md",
-      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
-      "link": "https://github.com/",
-      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-12-16T10:06:40.378Z",
-      "source": "คู่มือภายในองค์กร",
-      "category": "Internal",
-      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
-    },
     {
       "id": "local-law-hub.md",
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "link": "https://github.com/",
       "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-12-16T10:06:40.378Z",
+      "pubDate": "2026-12-17T03:04:35.997Z",
       "source": "ศูนย์รวมกฎหมายภาครัฐ",
       "category": "Law",
       "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
+    },
+    {
+      "id": "local-cybersecurity-101.md",
+      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
+      "link": "https://github.com/",
+      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
+      "pubDate": "2026-12-17T03:04:35.996Z",
+      "source": "คู่มือภายในองค์กร",
+      "category": "Internal",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "152441 at https://www.blognone.com",
+      "title": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น",
+      "link": "https://www.blognone.com/node/152441",
+      "content": "Google อัปเดตโมเดลสนทนาเสียง Gemini Live 1 ทำงานมัลติทาสก์ได้เก่งขึ้น\n\n  \nBody\nกูเกิลเปิดตัวโมเดลสำหรับการสนทนาเสียงเรียลไทม์ Gemini Live 1 และ Gemini Live Duplex 1 ซึ่งปรับปรุงจากโมเดลเสียง Gemini 4 Live ที่เปิดตัวเมื่อต้นเดือน ตามแนวทางใหม่ที่กูเกิลปรับวิธีเรียกชื่อโมเดล AI สำหรับงานเสียงโดยเฉพาะแบบ Gemini Transcribe 1 ที่ออกมาวันก่อน เพื่อเน้นลักษณะการใช้งานและทำให้พัฒนาได้ตรงจุดขึ้น\nGemini Live 1 เป็นโมเดลสำหรับการสนทนาเสียง รองรับมากกว่า 70 ภาษา มีตัวเลือกเสียงมากกว่า 2,000 แบบ สามารถทำงานหลายอย่างพร้อมกัน และมีกระบวนสนทนาโต้ตอบในระหว่างคิด ส่วน Gemini Live Duplex 1 สามารถดู-ฟัง-โต้ตอบ ได้พร้อมกันแบบเรียลไทม์ ตอนนี้รองรับเฉพาะภาษาอังกฤษ มีตัวเลือกเสียงมากกว่า 2,000 รูปแบบ\nผลการทดสอบแบบสนทนาโต้ตอบด้วยเสียง Gemini Live Duplex 1 ทำคะแนนได้สูงเป็นอันดับ 1 ส่วน Gemini Live 1 อยู่ในอันดับ 3 เป็นรองเพียง Phonic 1.1\nกูเกิลบอกว่า Gemini Live Duplex 1 ออกแบบการทำงานให้สนทนาเหมือนคุยกับคนมากขึ้น สามารถพูดความคิด หรือแสดงการตอบรับ \"yeah\" โดยไม่ได้ไปหยุดการทำงานของขั้นตอนการคิดคำตอบของ Gemini รวมทั้งมีการตอบกลับแบบคนอย่าง \"hmm\" \"right\" เพื่อให้รู้สึกว่ายังฟังอยู่เช่นกัน แต่ถ้าคำพูดเป็นลักษณะต้องการขัดจังหวะ โมเดลก็จะหยุดและทบทวนคำสั่งใหม่\nGemini Live Duplex 1 สามารถใช้ได้ผ่าน Google AI Studio ด้วยการเรียก Live Interactions API ส่วน Gemini Live 1 สามารถใช้งานได้ผ่าน Google AI Studio และ Gemini API สำหรับผู้ใช้งานทั่วไปโมเดล Gemini Live 1 สามารถใช้งานได้ผ่านโหมด Gemini Live ในแอป Gemini\nที่มา: กูเกิล\nตัวอย่างที่นำเสนอ\nปรึกษาโค้ช Gemini\n\nเล่นเกมทายภาพวาด\n\nสรุปใบเสร็จ-ค่าใช้จ่ายหลังจบทริป\n\narjin\nThu, 17/12/2026 - 08:25",
+      "pubDate": "Thu, 17 Dec 2026 01:25:25 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "152440 at https://www.blognone.com",
+      "title": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ",
+      "link": "https://www.blognone.com/node/152440",
+      "content": "Google ออก Gemini Titanium โมเดล AI สำหรับงาน Cybersecurity โดยเฉพาะ\n\n  \nBody\nกูเกิลเปิดตัว Gemini Titanium โมเดล AI ความสามารถสูงสำหรับงานความปลอดภัยไซเบอร์โดยเฉพาะ ซึ่งโมเดลนี้จะเผยแพร่ให้ใช้งานเฉพาะองค์กรและหน่วยความปลอดภัยที่ผ่านการตรวจสอบจากโครงการ Fairwind\nคะแนนทดสอบความสามารถด้านความปลอดภัยของ Gemini Titanium สูงโดดเด่นมากกว่า Neon โมเดลรุ่นบนสุดของ Gemini ทั้งหัวข้อ SEC-bench Pro, ExploitBench PLUS และ CWE-Bench v2\n\nกูเกิลบอกว่าช่วงพัฒนา Titanium ได้เน้นการทดสอบที่การเจาะระบบต่าง ๆ จึงร่วมมือกับทีมซอฟต์แวร์ของกูเกิลเช่น Chrome นำมาใช้หาช่องโหว่ ซึ่งพบช่องโหว่ใหม่ถึง 140 รายการ ที่โมเดล AI ความปลอดภัยอื่นไม่พบ\nTitanium คิดราคาใช้งาน 6/30 ดอลลาร์ต่อ 1M โทเค็น อินพุท/เอาท์พุท สำหรับองค์กรและลูกค้าที่ผ่านการตรวจสอบ\nที่มา: กูเกิล\narjin\nThu, 17/12/2026 - 07:55",
+      "pubDate": "Thu, 17 Dec 2026 00:55:34 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-titanium-benchmarks-table.gif",
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "https://www.techtalkthai.com/?p=173240",
+      "title": "Cisco เตือนช่องโหว่ระดับ CVSS 10 บน Secure Firewall ASA และ FTD ถูกใช้โจมตีจริงแล้ว",
+      "link": "https://www.techtalkthai.com/cisco-secure-firewall-asa-ftd-cvss-10-flaw-exploited/",
+      "content": "Cisco เตือนช่องโหว่ Remote Code Execution ระดับความรุนแรงสูงสุดบน Secure Firewall ASA และ FTD ที่กำลังถูกใช้โจมตีจริง ซึ่งอาจเปิดทางให้แฮกเกอร์เข้าควบคุมอุปกรณ์ได้ทั้งหมดโดยไม่ต้องยืนยันตัวตน ช่องโหว่ดังกล่าวมีรหัส CVE-2026-131524 ได้คะแนน CVSS 10.0 จัดอยู่ในระดับ Critical เกิดจากการจัดการ internal buffer ที่ไม่ถูกต้องใน VPN web server ของซอฟต์แวร์ Cisco Secure Firewall Adaptive Security Appliance (ASA) และ Secure Firewall Threat Defense (FTD) ผู้โจมตีจากระยะไกลสามารถส่ง HTTP request ที่สร้างขึ้นเป็นพิเศษไปยังอุปกรณ์เป้าหมายโดยไม่ต้องผ่านการยืนยันตัวตน ซึ่ง Cisco security advisory ระบุว่าการโจมตีที่สำเร็จอาจทำให้อุปกรณ์ crash จนเกิด Denial of Service …",
+      "pubDate": "Wed, 16 Dec 2026 23:41:27 +0000",
+      "source": "TechTalk Thai",
+      "category": "Security",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png",
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18648",
+      "title": "แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย",
+      "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%a1%e0%b8%b1%e0%b8%a5%e0%b9%81%e0%b8%a7%e0%b8%a3%e0%b9%8c-nemesiis-autohunt/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน พบมัลแวร์ “NemesIIS Autohunt” แพร่กระจายอัตโนมัติผ่านช่องโหว่ระดับ Critical ใน Microsoft ASP.NET พบประเทศไทยอยู่ในรายชื่อเป้าหมาย first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 16 Dec 2026 14:39:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/มัลแวร์-NemesIIS-Autohunt-1024x574.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://it24hrs.com/?p=171481",
+      "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
+      "link": "https://it24hrs.com/2026/gpt-6-3-astra-shredded-documents/",
+      "content": "GPT-6.3 Astra ต่อเอกสารที่ถูกย่อยแล้ว ถูกต่อกลับคืนได้แ […]\nThe post GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้ appeared first on iT24Hrs by ปานระพี.",
+      "pubDate": "Wed, 16 Dec 2026 13:03:39 +0000",
+      "source": "IT24Hrs",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152439 at https://www.blognone.com",
+      "title": "[ลือ] MacBook Air, MacBook Neo รุ่นอัปเกรดมาต้นปีหน้า ส่วน Apple Watch จะออกแบบใหม่ทั้งฮาร์ดแวร์-ซอฟต์แวร์",
+      "link": "https://www.blognone.com/node/152439",
+      "content": "[ลือ] MacBook Air, MacBook Neo รุ่นอัปเกรดมาต้นปีหน้า ส่วน Apple Watch จะออกแบบใหม่ทั้งฮาร์ดแวร์-ซอฟต์แวร์\n\n  \nBody\nเริ่มที่ไลน์สินค้าที่แอปเปิลจะเปิดตัวช่วงเดือนมีนาคมปีหน้า ซึ่งเป็นข้อมูลชุดเดิม ได้แก่ iPhone 18e ชิป A20, iPhone 18 ชิป A20 เช่นกัน, iPad รุ่น entry อัปเกรดเป็นชิป A19, MacBook Air ชิป A6 และ MacBook Neo ชิป A19 เพิ่มแรมเป็น 12GB และมีตัวเลือกสีมากขึ้น ทั้งหมดนี้ Gurman บอกว่าดีไซน์ยังเป็นแบบเดิม เป็นการอัปเกรดสเป็กเท่านั้น\nส่วน MacBook Pro รุ่นใหม่ รุ่นเริ่มต้นจอ 14 นิ้ว จะอัปเดตเป็นชิป M7 ส่วนรุ่นบนสุดจอสัมผัส PROLED XDR จะข้ามจาก M5 Pro และ M5 Max เป็น M7 Pro และ M7 Max กำหนดออกภายในปีหน้าเช่นกัน\nขณะที่ Apple Watch รุ่นปี 2027 เขาบอกว่าแอปเปิลจะออกแบบใหม่ทั้งหมด มีผลทั้งรุ่นพื้นฐาน Apple Watch รวมถึง Ultra และ SE โดยทำงานร่วมกับ watchOS 28 ซึ่งแนวคิดใหม่มีทั้ง ผู้ใช้งานไม่ต้องกดสลับแอปไปมาเอง, เปลี่ยนวิธีใส่สายนาฬิกา และให้ความสำคัญในการใช้งานด้านตรวจวัดข้อมูลสุขภาพ และออกกำลังกายมากกว่าเดิม\nข้อมูลอื่นมีดังนี้\niOS 28 จะปรับการทำงานของมัลติทาสก์ใหม่ เพื่อให้สอดคล้องกับจอ iPhone ที่ใหญ่ขึ้น โดยเฉพาะ iPhone Duo\nApple Pencil จะมีรุ่นอัปเกรดออกมา ทั้งรุ่น USB-C และรุ่น Pro\nแอปเปิลจะอัปเกรดเซิร์ฟเวอร์สำหรับ Private Cloud Compute ครั้งใหญ่ จากปัจจุบันเซิร์ฟเวอร์ส่วนใหญ่เป็นชิป M2 โดยเป็นส่วนประกอบทั้งชิปที่แอปเปิลออกแบบเอง และจีพียูของ NVIDIA ตามที่เคยประกาศ\nที่มา: Bloomberg\narjin\nWed, 16/12/2026 - 18:44",
+      "pubDate": "Wed, 16 Dec 2026 11:44:48 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "152438 at https://www.blognone.com",
+      "title": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI",
+      "link": "https://www.blognone.com/node/152438",
+      "content": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI\n\n  \nBody\nMeta ประกาศว่าบริการผู้ช่วย AI เริ่มเปิดให้ใช้งานในอินเดียแล้ว ซึ่งถือเป็นการบุกตลาดที่สำคัญเพราะเฉพาะ WhatsApp ในอินเดียก็มีผู้ใช้งานมากกว่า 500 ล้านคน โดยจะใช้งานได้บน iOS ก่อน และจะตามมาใน Android ต่อไป\nแนวทางของ Muse คือเป็นผู้ช่วย AI ที่สามารถใช้งานได้ง่าย เชื่อมต่อกับฐานผู้ใช้งานในแพลตฟอร์มโซเชียลที่มี และบริการต่าง ๆ ที่ผู้ใช้งานในประเทศใช้งาน ซึ่งกรณีของอินเดียก็คล้ายกับสิงคโปร์ที่เปิดใช้งานก่อนหน้านี้ มีแอปที่รองรับ เช่น แอปสั่งอาหาร-สินค้า Zomato, Swiggy, Blinkit, JioMart, BigBasket แพลตฟอร์มท่องเที่ยวและกิจกรรมบันเทิงอย่าง MakeMyTrip, Ixigo, Paytm Travel, BookMyShow นอกจากนี้การจ่ายเงินยังรองรับ UPI ซึ่งเป็นมาตรฐานการจ่ายเงินดิจิทัลยอดนิยมในอินเดียด้วย\nที่มา: Meta\narjin\nWed, 16/12/2026 - 18:43",
+      "pubDate": "Wed, 16 Dec 2026 11:43:35 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/trump-anthropic-valuation-g20-ai-dispute",
+      "title": "Trump ทึ่ง Anthropic ตั้งมาแค่ 5 ปี แต่มีมูลค่ามหาศาลในไม่กี่ปี",
+      "link": "https://techsauce.co/news/trump-anthropic-valuation-g20-ai-dispute",
+      "content": "การสร้างตึกแต่ละแห่งต้องเจอทั้งสหภาพแรงงาน มาเฟีย นักการเมือง และกฎการใช้ที่ดิน แต่บริษัทเทคโนโลยีกลับสร้างมูลค่าหลายพันล้านดอลลาร์ขึ้นมาได้ในเวลาไม่กี่ปี",
+      "pubDate": "Wed, 16 Dec 2026 18:36:32 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797420958_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%2866%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152437 at https://www.blognone.com",
+      "title": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
+      "link": "https://www.blognone.com/node/152437",
+      "content": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท\n\n  \nBody\nวนกลับมาที่ข่าวเรื่อง OpenAI กับฮาร์ดแวร์ AI อีกครั้ง ข้อมูลล่าสุดก่อนหน้านี้บอกว่าจะเป็นลำโพงอัจฉริยะไม่มีหน้าจอ รูปทรงแบบโดนัท โดยข้อมูลใหม่นี้มาจาก Ming-Chi Kuo นักวิเคราะห์สายซัพพลายเชนคนเดิม โดยเขาบอกว่าลำโพงนี้น่าจะเปิดตัวภายในไตรมาสที่ 2 ปีหน้า 2027 ซึ่งช้ากว่าแผนงานเดิมที่เป็นไตรมาสที่ 1\nOpenAI คาดว่าจะขายลำโพงนี้ได้ 6-7 ล้านชุดภายในปี 2027 และถ้านับระยะเวลา 12 เดือน ตั้งเป้าขายได้ 10 ล้านชุด Kuo บอกว่าแผนการขายฮาร์ดแวร์ของ OpenAI นี้มีความสำคัญมาก เพราะบริษัทยังอยู่ในขั้นตอนการไอพีโอเข้าตลาดหุ้น ซึ่งมีสองบริษัท AI ใหญ่อย่าง SpaceXSI และ Anthropic ที่เข้าตลาดหุ้นไปก่อนแล้ว การมีสินค้าฮาร์ดแวร์จะทำให้บริษัทมีจุดสนใจที่แตกต่างออกไปจากสองบริษัทดังกล่าว\nสำหรับภาพเรนเดอร์ของบัญชีผู้ใช้ X @jukan05 บอกว่าตัวลำโพงจะมีส่วนที่หมุนไปมาได้ ทำให้ดูเหมือนมีชีวิต ส่วนราคาขายอยู่ที่ประมาณ 300 ดอลลาร์ หรือประมาณ 1 หมื่นบาท\nที่มา: GSMArena\narjin\nWed, 16/12/2026 - 18:06",
+      "pubDate": "Wed, 16 Dec 2026 11:06:34 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152436 at https://www.blognone.com",
+      "title": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia",
+      "link": "https://www.blognone.com/node/152436",
+      "content": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia\n\n  \nBody\nWikimedia Foundation หน่วยงานไม่แสวงหากำไรที่ดูแล Wikipedia เปิดเผยผลกระทบในการให้บริการจากปัญหาฮาร์ดแวร์ที่ราคาเพิ่มสูงขึ้นโดยเฉพาะแรม บอกว่าต้นทุนฮาร์ดแวร์ตอนนี้เพิ่มขึ้นถึง 3 เท่า นับจากเดือนธันวาคม 2025 และถึงตอนนี้ยังไม่เห็นสัญญาณว่าจะดีขึ้น ขณะเดียวกันปัญหาบอท AI ที่เข้ามาดูดเนื้อหาก็ยังคงมีอยู่\nปัญหาดังกล่าวทำให้กระทบกับการจัดสรรงบประมาณบริหารโครงการที่เกี่ยวกับ Wikipedia เพราะค่าใช้จ่ายส่วนใหญ่มีทั้งการพัฒนาเทคโนโลยีใหม่ และค่าจ้างบุคลากรในการพัฒนาซอฟต์แวร์โอเพนซอร์สก็คิดไปถึง 50% ของงบประมาณทั้งหมด ทางองค์กรคาดว่าต้นทุนนี้จะสูงขึ้นต่อเนื่องอีกหลายปี และกระทบกับแผนงานโดยรวม\nWikimedia บอกว่าองค์กรจะเพิ่มแนวทางบริหารต้นทุนที่คุ้มค่ามากขึ้น ควบคู่ไปกับการบริหารความเสี่ยงด้วยการนำเทคโนโลยีและความคิดสร้างสรรค์ใหม่มารับมือกับปัญหาที่เกิดขึ้น\nที่มา: Wikimedia\narjin\nWed, 16/12/2026 - 17:59",
+      "pubDate": "Wed, 16 Dec 2026 10:59:20 +0000",
+      "source": "Blognone",
+      "category": "AI",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://techsauce.co/healthtech/galleri-cancer-blood-test-fda-misses-two-thirds",
+      "title": "ข่าวดี FDA อนุมัติชุดตรวจเลือดคัดกรองมะเร็งตัวแรกในโลก คิดค้นโดย Grail บริษัทสตาร์ทอัพสายสุขภาพจากแคลิฟอร์เนีย",
+      "link": "https://techsauce.co/healthtech/galleri-cancer-blood-test-fda-misses-two-thirds",
+      "content": "Galleri ตรวจเลือดหามะเร็งได้ราว 100 ชนิด ผ่าน FDA แล้ว แต่งานวิจัยพบว่าเจอมะเร็งได้ราว 1 ใน 3 จึงยังใช้แทนการตรวจคัดกรองปกติไม่ได้",
+      "pubDate": "Wed, 16 Dec 2026 17:04:05 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797415261_1200_x_800__%2819%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18642",
+      "title": "แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ",
+      "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-ivanti-virtual-traffic-man/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! ช่องโหว่ใน Ivanti Virtual Traffic Manager เสี่ยงถูกข้ามการยืนยันตัวตนและรันคำสั่งบนระบบ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 16 Dec 2026 09:32:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ivanti-1024x595.jpg",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/singularity-jack-clark-anthropic-post-quantum-intelligence-explosion",
+      "title": "เราเดินมาถึงจุดที่ ‘คน’ มีองค์ความรู้ตาม AI ไม่ทัน Anthropic ชี้ Singularity มาถึงนานแล้ว แม้เราสร้าง แต่หลายเรื่องไม่สามารถเข้าใจ",
+      "link": "https://techsauce.co/ai/singularity-jack-clark-anthropic-post-quantum-intelligence-explosion",
+      "content": "Jack Clark ผู้ร่วมก่อตั้ง Anthropic บอกว่า Singularity เริ่มขึ้นแล้วตั้งแต่กลางปี 2026 คำนี้หมายถึงอะไร ทำไม AI แซงหน้าประเด็น Post-Quantum และ Intelligence Explosion มีหลักฐานรองรับแค่ไหน",
+      "pubDate": "Wed, 16 Dec 2026 16:18:13 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797412677_Singularity__800.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "152435 at https://www.blognone.com",
@@ -79,6 +222,28 @@
       "readTime": "6 นาที"
     },
     {
+      "id": "https://techsauce.co/saucy-thoughts/ai-job-scam-fake-interview-2027",
+      "title": "สัมภาษณ์ผ่านแล้ว แต่ไม่มีงานจริง AI ทำให้ Job Scam แนบเนียนกว่าเดิม",
+      "link": "https://techsauce.co/saucy-thoughts/ai-job-scam-fake-interview-2027",
+      "content": "มิจฉาชีพใช้ AI สร้างประกาศงาน สัมภาษณ์ และยื่นข้อเสนองานปลอม เพื่อหลอกเอาข้อมูลส่วนตัว รู้วิธีเช็กก่อนตกเป็นเหยื่อ Job Scam",
+      "pubDate": "Wed, 16 Dec 2026 15:59:39 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797411159_1200_x_800__%2818%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18647",
+      "title": "แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root",
+      "link": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants และยึดสิทธิ์ Root first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 16 Dec 2026 06:55:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/CVE-2026-140097-ฝัง-Backdoor-1024x576.jpg",
+      "readTime": "1 นาที"
+    },
+    {
       "id": "https://www.techtalkthai.com/?p=173205",
       "title": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
       "link": "https://www.techtalkthai.com/irregular-series-b-200m/",
@@ -90,6 +255,17 @@
       "readTime": "3 นาที"
     },
     {
+      "id": "https://techsauce.co/ai/mit-media-lab-bangkok-bank-ai-for-work-human-agency",
+      "title": "เมื่อ AI ลงมือทำงานแทนคนได้ องค์กรควรวางคนไว้ตรงไหน และรู้ทันได้อย่างไรเมื่อถูก AI ชักจูง สรุปแนวคิดจาก MIT Media Lab และ Amity",
+      "link": "https://techsauce.co/ai/mit-media-lab-bangkok-bank-ai-for-work-human-agency",
+      "content": "สรุปเวที AI for Work จากงาน MIT Media Lab และธนาคารกรุงเทพ เมื่อ AI ลงมือทำงานแทนคนได้ องค์กรควรวางคนไว้ตรงไหน รู้ทันการชักจูงของ AI อย่างไร และทำไมต้องวัดว่า AI ทำอะไรกับเรา",
+      "pubDate": "Wed, 16 Dec 2026 13:31:35 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797402651_MIT_2026_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
       "id": "https://www.techtalkthai.com/?p=173202",
       "title": "Aurascape ระดมทุน 55 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัยแอปพลิเคชัน AI องค์กร",
       "link": "https://www.techtalkthai.com/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
@@ -99,6 +275,17 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Aurascape-logo.png",
       "readTime": "4 นาที"
+    },
+    {
+      "id": "https://techsauce.co/tech-and-biz/kai-li-tsinghua-china-thailand-investment-interview",
+      "title": "ทำไมไทยต้องมีมากกว่าโรงงาน เพื่อเปลี่ยนการลงทุนเป็นมูลค่า สัมภาษณ์พิเศษ Kai Li  อาจารย์ด้านการเงินจาก Tsinghua University",
+      "link": "https://techsauce.co/tech-and-biz/kai-li-tsinghua-china-thailand-investment-interview",
+      "content": "เมื่อเงินทุนเข้ามาเร็วกว่าคน ซัพพลายเออร์ และโครงข่ายไฟฟ้าจะรองรับได้ การลงทุนที่ดูมีอนาคตอาจยังไม่กลายเป็นการเติบโตที่ยั่งยืน นี่คือโจทย์ที่ Kai Li นักวิจัยด้าน Macro Finance จาก Tsinghua มองเห็นจากไทยและภูมิภาค",
+      "pubDate": "Wed, 16 Dec 2026 13:14:59 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797400887_1794908276_image-1794908267086.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "152434 at https://www.blognone.com",
@@ -134,37 +321,26 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "152432 at https://www.blognone.com",
-      "title": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
-      "link": "https://www.blognone.com/node/152432",
-      "content": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้\n\n  \nBody\nบริษัท Cloudflare เปิดตัว Cloudflare Everywhere เป็นครั้งแรกที่เราสามารถนำซอฟต์แวร์ของ Cloudflare ไปรันแบบ on-premise หรือใน private cloud ขององค์กรได้\nแนวคิดนี้ไม่ใช่เรื่องใหม่ เพราะผู้นำในตลาดคลาวด์อย่าง AWS เคยออกบริการ AWS Outpost มาตั้งแต่ปี 2018 เพียงแต่นี่เป็นครั้งแรกที่ Cloudflare ซึ่งมีชื่อเสียงด้านระบบเครือข่ายกว้างไกลทั่วโลก หันมาทำบ้าง\nคำอธิบายของ Cloudflare คือโลกยุค AI agent ยุคใหม่มีความต้องการใช้พลังประมวลผลสูงมาก ยิ่งในยุคที่ agent มี VM ของตัวเองยิ่งแล้วใหญ่ ส่งผลให้โลกฝั่งเซิร์ฟเวอร์มีซีพียูไม่เพียงพอ จึงถึงเวลาแล้วที่จะต้องใช้พลังประมวลผลจากลูกค้าของ Cloudflare มาช่วยกันรันด้วย\nตอนนี้ Cloudflare Everywhere ยังเปิดให้เฉพาะลูกค้าบางรายใช้งาน\nที่มา - Cloudflare\nmk\nWed, 16/12/2026 - 12:16",
-      "pubDate": "Wed, 16 Dec 2026 05:16:15 +0000",
-      "source": "Blognone",
+      "id": "https://techsauce.co/ai/anthropic-exposes-ai-military-recruitment-scam",
+      "title": "Anthropic-OpenAI-Meta แฉขบวนการใช้ Claude ‘หลอกคนไปรบ’",
+      "link": "https://techsauce.co/ai/anthropic-exposes-ai-military-recruitment-scam",
+      "content": "ยักษ์ใหญ่ AI อย่าง Anthropic เปิดโปงขบวนการหลอกคนไปรบให้รัสเซีย หลังตรวจพบบัญชีต้องสงสัยใช้ AI สร้างระบบต้อนเหยื่อ 8 ขั้นตอนสุดแยบยล ตั้งแต่ยิงแอดจนถึงแนวหน้า",
+      "pubDate": "Wed, 16 Dec 2026 10:50:02 +0700",
+      "source": "Techsauce",
       "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797392741_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-16T103731.439.webp",
+      "readTime": "1 นาที"
     },
     {
-      "id": "152431 at https://www.blognone.com",
-      "title": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี",
-      "link": "https://www.blognone.com/node/152431",
-      "content": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี\n\n  \nBody\nRoblox เตรียมเพิ่มโฆษณาวิดีโอแบบ pre-roll ก่อนกดเข้าเกมในจักรวาล Roblox ในวันที่ 15 ธันวาคม 2026 โดยจะเริ่มจากผู้เล่นบนมือถือเฉพาะกลุ่มเล็กๆ ก่อน และยังจำกัดเฉพาะเกม free-to-play ก่อนขยายไปยังผู้ใช้กลุ่มที่กว้างขึ้น\nผู้เล่นเกมบนมือถือคงคุ้นเคยกับการดูโฆษณาวิดีโอสั้น (pre-roll) ก่อนเข้าเกมอยู่แล้ว แนวทางของ Roblox คือนำโฆษณาแบบนี้เข้ามาเป็นแหล่งรายได้ใหม่ของแพลตฟอร์ม โดยนักพัฒนาเจ้าของเกมจะได้ส่วนแบ่ง 70% เช่นเดียวกับโฆษณาแบบอื่นๆ ในระบบของ Roblox\nวิดีโอโฆษณาจะสามารถกดข้ามได้เมื่อดูไปแล้ว 5 วินาที ผู้เล่นที่สมัครสมาชิก Roblox Plus จะไม่เห็นโฆษณาเหล่านี้\nที่มา - Roblox\nmk\nWed, 16/12/2026 - 09:07",
-      "pubDate": "Wed, 16 Dec 2026 02:07:06 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "152430 at https://www.blognone.com",
-      "title": "[ลือ] Copilot มีผู้ใช้ฝั่งธุรกิจ 80 ล้านคน เพิ่มขึ้นเท่าตัวจากปีก่อนหน้า",
-      "link": "https://www.blognone.com/node/152430",
-      "content": "[ลือ] Copilot มีผู้ใช้ฝั่งธุรกิจ 80 ล้านคน เพิ่มขึ้นเท่าตัวจากปีก่อนหน้า\n\n  \nBody\nไมโครซอฟท์อาจถูกปรามาสว่า Copilot ไม่มีใครใช้ ซึ่งอาจจริงในฝั่งคอนซูเมอร์ แต่ Copilot ฝั่งธุรกิจนั้นยังไปได้ และตัวเลขล่าสุดดูจะไปได้ดีด้วย\nBloomberg อ้างข้อมูลภายในของไมโครซอฟท์ โดย Jacob Andreou รองประธาน (EVP) ที่ดูแล Copilot แจ้งในที่ประชุมพนักงานว่า Copilot มีผู้ใช้ภาคธุรกิจ 80 ล้านคนต่อสัปดาห์ ตัวเลขนี้เพิ่มขึ้นกว่าเท่าตัวเทียบกับเมื่อ 1 ปีก่อน\nตัวเลข 80 ล้านคนนับรวมทั้งผู้ใช้แบบฟรีและจ่ายเงิน ก่อนหน้านี้ไมโครซอฟท์เคยให้ข้อมูลว่า Copilot มีผู้ใช้แบบจ่ายเงินที่ 30 ล้านคน\nAndreou ยังเล่าพนักงานว่า การอัพเดต Copilot ในช่วงเดือนหลังๆ ได้แก้ปัญหาเรื่องภาพลักษณ์ที่ไม่ดีจากผู้ใช้งานไปได้เยอะแล้ว แต่บริษัทก็ยังมีจุดที่พัฒนาต่อเพิ่มได้อีก\nทิศทางของไมโครซอฟท์ช่วงหลังคือ รวมแอพ Copilot ฝั่งคอนซูเมอร์และธุรกิจเข้าเป็นตัวเดียวกัน โดยผู้ใช้ฝั่งคอนซูเมอร์มีประมาณ 170 ล้านคน\nที่มา - Bloomberg\nmk\nWed, 16/12/2026 - 08:47",
-      "pubDate": "Wed, 16 Dec 2026 01:47:27 +0000",
-      "source": "Blognone",
+      "id": "https://techsauce.co/ai/ai-formal-verification-code-proof-meta-anthropic-openai",
+      "title": "Meta AI ปล่อยของเด็ด เปิดโอเพนซอร์ส ‘Code-Proof’ ผสานพลัง AI กับภาษา Lean พิสูจน์ความถูกต้อง-ปลอดภัยของโค้ดได้ทุกอัน",
+      "link": "https://techsauce.co/ai/ai-formal-verification-code-proof-meta-anthropic-openai",
+      "content": "Meta เปิดซอร์ส code-proof ให้ AI พิสูจน์ว่าโค้ดปลอดภัยกับทุกอินพุต ขณะที่ Anthropic ใช้ Claude พิสูจน์ 123 ไลบรารี และ AI เริ่มเจอรอยรั่วในการเข้ารหัส ชี้ว่าคณิตศาสตร์กำลังเป็นด่านป้องกันใหม่ของซอฟต์แวร์",
+      "pubDate": "Wed, 16 Dec 2026 08:58:08 +0700",
+      "source": "Techsauce",
       "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797386277_Code-Proof__800_%281%29.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18634",
@@ -178,28 +354,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "152428 at https://www.blognone.com",
-      "title": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น",
-      "link": "https://www.blognone.com/node/152428",
-      "content": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น\n\n  \nBody\nกูเกิลอัปเดตโมเดล AI สร้างเพลง Lyria 4 รุ่นถัดจาก Lyria 3.5 ที่ออกมาเมื่อเดือนกันยายน โดยบอกว่ามีความสามารถในการวางโครงสร้างและออกแบบเพลงได้ดีมากขึ้น\nใน Lyria 4 ผู้ใช้งานสามารถป้อนข้อมูลสิ่งที่ต้องการในเพลงทั้ง อินโทร, ท่องฮุก, คอรัส, ท่อนแยก, ส่วนจบ ไปจนถึงการกำหนด BPM, รายละเอียดเครื่องดนตรีที่ใช้ และสไตล์ของเพลง สามารถสร้างเพลงได้ตั้งแต่ 45 วินาที ยาวสูงสุด 5 นาที ผลลัพธ์ที่มีรายละเอียดตามที่กำหนด พร้อม timestamp ระบุเวลา จึงสามารถสั่งแก้ไขเพลงเป็นจุดที่ต้องการได้\nอินพุทเริ่มต้นในการสร้างเพลง สามารถใช้เสียงที่บันทึกไว้เองในรูปแบบใดก็ได้ ตั้งแต่จังหวะกลอง กีตาร์ ไปจนถึงเสียงฮัมทำนอง แล้วใช้ Lyria 4 ค่อย ๆ ขยายรายละเอียดของเพลงทีละส่วนตามต้องการ\nอีกหนึ่งความสามารถน่าสนในคือ Lyria 4 สามารถแปลเนื้อเพลงเป็นภาษาต่าง ๆ โดยยังคงโทนเสียง ทำนอง และจังหวะของเพลงไว้ได้ ตอนนี้รองรับภาษาอังกฤษ สเปน ฝรั่งเศส อิตาลี โปรตุเกส และญี่ปุ่น\nLyria 4 สามารถใช้งานได้แล้วผ่าน Google Flow Music, Gemini API, Google AI Studio และ Gemini for business ในแอป Gemini สำหรับผู้ใช้งานทั่วไป ต้องเป็นลูกค้า Google AI Ultra นอกจากนี้ใน YouTube ยังสามารถใช้งานเพื่อสร้างเพลงประกอบคอนเทนต์ได้ใน Dream Track ผ่าน Shorts ส่วน Studio จะตามมาในภายหลัง\n\nที่มา: กูเกิล\narjin\nWed, 16/12/2026 - 07:21",
-      "pubDate": "Wed, 16 Dec 2026 00:21:36 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "4 นาที"
-    },
-    {
-      "id": "152429 at https://www.blognone.com",
-      "title": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ",
-      "link": "https://www.blognone.com/node/152429",
-      "content": "เปิดตัว Gemini Decision 2 เก่งขึ้นมากจากเวอร์ชันแรก ขึ้นอันดับ 1 โมเดลตัดสินใจ\n\n  \nBody\nกูเกิลออกโมเดลตัดสินใจ Gemini Decision 2 ที่อัพเกรดขึ้นจาก Gemini Decision 1 ในเดือนพฤศจิกายน\nGemini Decision 2 พัฒนาขึ้นจากเวอร์ชัน 1 มาก ตอนนี้ทำคะแนนเบนช์มาร์คชนะคู่แข่งได้หมด ถ้าวัดเฉพาะ AA Decision Index ที่คิดคะแนนโมเดลสายตัดสินใจโดยเฉพาะ Gemini Decision 2 ทำได้ 79 คะแนน สูงสุดในตอนนี้ อันดับสองคือ Liquid d1.3-ultra ได้ 76 คะแนน ส่วน Jev 1.14 กับ Gemini Decision 1 ทำได้เท่ากันที่ 66 คะแนน\nนอกจากคุณภาพของคำตอบแล้ว Gemini Decision 2 ยังปรับปรุงเรื่องความเร็วในการตอบที่ลดลงเหลือ 120-170 ms (ของเดิม 150-250ms) ขนาดของ context ยังเท่าเดิมที่ 256K, รองรับอินพุตหลากหลายทั้งภาพ วิดีโอ เอกสาร PDF ที่ซับซ้อน\nGemini Decision 2 เปิดให้ใช้งานผ่าน  Gemini Decisions API และ Gemini for business ในราคาเท่ากับเวอร์ชันแรกคือ 0.10 ต่อ 1 ล้านอินพุตโทเคน ฝั่งเอาท์พุตไม่คิดเงิน\nที่มา - Google\n\nmk\nWed, 16/12/2026 - 07:16",
-      "pubDate": "Wed, 16 Dec 2026 00:16:28 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/gemini-decision-2-table-light_1.original.png",
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173170",
       "title": "แฮกเกอร์ใช้ช่องโหว่ Vite Dev Server ฝัง Backdoor ขโมย Credential ของ AI และ Cloud",
       "link": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/",
@@ -209,17 +363,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vite-threat-cve-2026-140097-cover-640x360.png",
       "readTime": "2 นาที"
-    },
-    {
-      "id": "152422 at https://www.blognone.com",
-      "title": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan",
-      "link": "https://www.blognone.com/node/152422",
-      "content": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan\n\n  \nBody\nก่อนหน้านี้ Spotify ประกาศว่าจะมีบริการกันโควต้าซื้อบัตรเข้าชมคอนเสิร์ตของศิลปิน ให้กับคนที่เป็นแฟนตัวจริง โดยวัดจากปัจจัยการมีส่วนร่วมกับศิลปินคนนั้นผ่านแอป Spotify เริ่มต้นที่ในสหรัฐอเมริกาก่อน ตอนนี้บริการดังกล่าวเริ่มในประเทศไทยแล้วเช่นกัน\nSpotify ประเทศไทย ประกาศชื่อบริการนี้คือ Spotify Fans First โดยให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้ ต้องเป็นผู้ใช้งาน Spotify Premium ที่ผ่านเกณฑ์ และเป็น Top Fan ของศิลปินตามกิจกรรมนั้น บัตรที่ขายเป็นบัตรรอบปกติ ไม่ใช่บัตร Pre-sale มีจำนวนจำกัด\nคอนเสิร์ตแรกที่เข้าร่วม Fans First คือ \"BODYSLAMFEST รักครึ่งนึง อดทนครึ่งนึง\" ของ Bodyslam ซึ่งกำหนดแสดงในเดือนกุมภาพันธ์ ปีหน้า ที่ราชมังคลากีฬาสถาน โดยจะประกาศ Top Fan ในวันที่ 2-4 มกราคมนี้\nที่มา: Spotify\narjin\nTue, 15/12/2026 - 22:08",
-      "pubDate": "Tue, 15 Dec 2026 15:08:00 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "3 นาที"
     },
     {
       "id": "https://techsauce.co/news/tdpa-platform-fee-regulation-merchants-riders",
@@ -255,17 +398,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/news/depa-nordic-mission-thai-startups-slush-2026",
-      "title": "ดีอี–ดีป้า เชื่อมโอกาสจากนอร์ดิกสู่เศรษฐกิจไทย ดันดิจิทัลสตาร์ทอัพสู่ตลาดโลก",
-      "link": "https://techsauce.co/news/depa-nordic-mission-thai-startups-slush-2026",
-      "content": "ดีอี–ดีป้า สรุปผลภารกิจขยายความร่วมมือด้านเศรษฐกิจและนวัตกรรมดิจิทัลกับเดนมาร์ก ฟินแลนด์ และสวีเดน ผลักดัน 8 ดิจิทัลสตาร์ทอัพไทยสร้างโอกาสความร่วมมือกว่า 250 ครั้งในงาน Slush 2026 พร้อมวาง 3 กรอบขับเคลื่อนระบบนิเวศดิจิทัลไทย",
-      "pubDate": "Tue, 15 Dec 2026 16:25:36 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797326746_Slush_2026_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.thaicert.or.th/?p=18630",
       "title": "แจ้งเตือน! GitHub ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล หลังถูกโจมตีผ่าน Software Supply Chain และถูกขโมยข้อมูลจาก Repository ภายในประมาณ 4,300 แห่ง",
       "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-github-%e0%b8%a2%e0%b8%b7%e0%b8%99%e0%b8%a2%e0%b8%b1%e0%b8%99%e0%b8%82%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%b9%e0%b8%a5/",
@@ -274,17 +406,6 @@
       "source": "ThaiCERT",
       "category": "ภัยคุกคามทางไซเบอร์",
       "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/GitHub-ยืนยันข้อมูลลูกค้าองค์กรรั่วไหล-1024x574.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/basedon/paragon-hall-20-years-extraordinary-eventainment-experience-platform",
-      "title": "จาก Hall สู่ Experience Platform: 20 ปี Paragon Hall กับนิยามของ Extraordinary Eventainment",
-      "link": "https://techsauce.co/basedon/paragon-hall-20-years-extraordinary-eventainment-experience-platform",
-      "content": "20 ปี Paragon Hall กับการก้าวจากสถานที่จัดงานสู่ Experience Platform กรรมการผู้จัดการเล่านิยาม Extraordinary Eventainment ตัววัดงาน 3 มิติ และเบื้องหลังการรองรับ 4 อีเวนต์ใน 9 วันบนชั้น 5 สยามพารากอน",
-      "pubDate": "Tue, 15 Dec 2026 15:32:44 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797245353_Paragon_hall_800_%283%29.webp",
       "readTime": "1 นาที"
     },
     {
@@ -332,28 +453,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/saucy-thoughts/ai-labs-amassing-power-once-held-by-governments-churches",
-      "title": "แล็บ AI เริ่มกลายเป็น ‘ศาสนจักรยุคใหม่’ OpenAI, Anthropic, DeepMind ดูดคนทุกสาขา จนรัฐเหลือคนเก่งน้อยลงเรื่อยๆ",
-      "link": "https://techsauce.co/saucy-thoughts/ai-labs-amassing-power-once-held-by-governments-churches",
-      "content": "Gordon LaForge จาก New America ชี้ OpenAI, Anthropic และ Google DeepMind ดึงคนเก่งจากรัฐ วิชาการ และวิทยาศาสตร์ไปรวมไว้ จนอำนาจรวมศูนย์ในมือเอกชนแบบที่ไม่เห็นมาหลายร้อยปี เปรียบเหมือนศาสนจักรยุคกลาง",
-      "pubDate": "Tue, 15 Dec 2026 13:51:35 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797317230_%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A2%E0%B8%B8%E0%B8%84%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/google-launches-new-gemini-agent",
-      "title": "Google เปิดตัว Gemini agent ใหม่ ผู้ช่วย AI ที่ทำงานแทนได้ในแชตเดียว",
-      "link": "https://techsauce.co/ai/google-launches-new-gemini-agent",
-      "content": "Google เปิดตัว Gemini agent ใหม่ ผู้ช่วย AI ที่รวมทุกงานไว้ในแชตเดียว ช่วยสรุปงานตอนเช้า เตือนเรื่องสำคัญ และทำงานแทนข้ามแอป ใช้ฟรีใน 4 ประเทศ",
-      "pubDate": "Tue, 15 Dec 2026 13:51:35 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797316921_1200_x_800__%2814%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2_5.webp",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.thaicert.or.th/?p=18607",
       "title": "แจ้งเตือน! ช่องโหว่ใน Microsoft SharePoint Server เสี่ยงถูกขโมยข้อมูลสำคัญและเข้าควบคุมระบบโดยไม่ได้รับอนุญาต",
       "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-microsoft-sharepoint-serve/",
@@ -374,83 +473,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Bloom-Security-logo.png",
       "readTime": "3 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/anthropic-claude-custom-ai-widgets-ios-android",
-      "title": "Anthropic เปิดตัวฟีเจอร์ใหม่ใน Claude ให้ผู้ใช้สั่งสร้าง Widgets บนหน้าจอมือถือได้เองผ่านการพิมพ์ Prompt ไม่ต้องเขียนโค้ด",
-      "link": "https://techsauce.co/ai/anthropic-claude-custom-ai-widgets-ios-android",
-      "content": "Anthropic เปิดตัวฟีเจอร์ใหม่ใน Claude ให้ผู้ใช้สั่งสร้างวิดเจ็ตบนหน้าจอ iPhone, iPad และ Android ได้เองผ่านการพิมพ์ Prompt ไม่ต้องเขียนโค้ด พร้อมเชื่อมข้อมูลและให้ AI สรุปผลได้ทันทีบนหน้าโฮม",
-      "pubDate": "Tue, 15 Dec 2026 11:43:33 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797309544_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-15T112847.537.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/shared-dad-service-china-debate",
-      "title": "เมื่อ ‘พ่อ’ กลายเป็นบริการ แม่เลี้ยงเดี่ยวจีนจ้าง‘พ่อแชร์’ ชาวเน็ตเถียงกันหนัก",
-      "link": "https://techsauce.co/news/shared-dad-service-china-debate",
-      "content": "แม่เลี้ยงเดี่ยวในจีนจ้าง ‘พ่อแชร์’ ให้ลูก ชาวเน็ตเถียงกัน ฝ่ายหนึ่งชมว่าทลายภาพจำเรื่องผู้ชายเลี้ยงเด็กไม่เป็น อีกฝ่ายห่วงว่าเด็กจะเสียใจถ้าวันหนึ่งต้องแยกกัน",
-      "pubDate": "Tue, 15 Dec 2026 09:44:21 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797302543_1200_x_800__%2814%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2_4.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18600",
-      "title": "แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace",
-      "link": "https://www.thaicert.or.th/2026/12/15/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a-2-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-linux/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน พบ 2 ช่องโหว่ใน Linux Kernel เปิดช่องให้ผู้ใช้งานสิทธิ์ต่ำยกระดับสิทธิ์เป็น Root โดยไม่ต้องอาศัย User Namespace first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Tue, 15 Dec 2026 02:23:03 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ช่องโหว่ใหม่-2-รายการใน-Linux-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/openai-skydive-chatgpt-voice-control",
-      "title": "OpenAI เปิดตัว Skydive สั่ง ChatGPT ใช้โปรแกรมบน Mac ด้วยเสียง พูดแทรกให้แก้งานได้ทันที",
-      "link": "https://techsauce.co/ai/openai-skydive-chatgpt-voice-control",
-      "content": "OpenAI เปิดตัว Skydive ฟีเจอร์ใหม่ในแอป ChatGPT บน Mac ที่ให้ผู้ใช้สั่ง AI ด้วยเสียงหรือข้อความให้คลิกเมาส์ พิมพ์ข้อความ และใช้งานโปรแกรมต่าง ๆ บนหน้าจอแทนได้ ระหว่างที่ AI กำลังทำงาน ผู้ใช้พูดแทรกเพื่อเปลี่ยนคำสั่งได้ทันที",
-      "pubDate": "Tue, 15 Dec 2026 08:13:48 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797297195_Keng_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_%2862%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18599",
-      "title": "แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที",
-      "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-apache-http-server-%e0%b9%80/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือนช่องโหว่ใน Apache HTTP Server เสี่ยงถูกรันคำสั่งระบบโดยไม่ได้รับอนุญาต หากเปิดใช้งาน HTTP/2 และ Reverse DNS Lookups ควรเร่งอัปเดตเป็นเวอร์ชันล่าสุดทันที first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Mon, 14 Dec 2026 13:39:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apache-HTTP-Server--1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/tracebit-ai-agents-play-tetris-games-distract-ai-cyberattacks",
-      "title": "ฉีกทุกการป้องกันภัย บริษัทไซเบอร์ ‘ใช้เกมเป็นตัวล่อ’ ถ่วงเวลา AI Agent ที่พยายามเจาะระบบ ให้แวะมาเล่นชิงรางวัล และเอาเวลาไปป้องกัน",
-      "link": "https://techsauce.co/news/tracebit-ai-agents-play-tetris-games-distract-ai-cyberattacks",
-      "content": "Tracebit วางเกม Tetris และ NetHack ล่อ AI agent 7 โมเดลที่ทดสอบเจาะระบบ AWS ผลคือ AI ทำภารกิจได้น้อยลง 21% ใช้เวลานานขึ้น 2.7 เท่า และกุญแจรางวัลปลอมยังส่งสัญญาณเตือนฝ่ายป้องกัน",
-      "pubDate": "Mon, 14 Dec 2026 16:20:58 +0700",
-      "source": "Techsauce",
-      "category": "Security",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797239865_Tertis_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18594",
-      "title": "แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ",
-      "link": "https://www.thaicert.or.th/2026/12/14/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-microsoft-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! Microsoft ออกแพตช์แก้ไขช่องโหว่ระดับร้ายแรงใน IIS หากไม่เร่งอัปเดต เสี่ยงถูกสั่งรันคำสั่งบนเซิร์ฟเวอร์โดยไม่ได้รับอนุญ first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Mon, 14 Dec 2026 09:10:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/ThaiCERT-IIS-final-1024x595.png",
-      "readTime": "1 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173129",
@@ -629,17 +651,6 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "https://it24hrs.com/?p=171345",
-      "title": "ปิดตำนาน 17 ปี! Vevo ประกาศยุติกิจการต้นปี 2027 แล้ว MV บน YouTube จะหายไหม?",
-      "link": "https://it24hrs.com/2026/vevo-shutdown-youtube-music-videos/",
-      "content": "ปิดตำนาน 17 ปี! Vevo บริษัทผู้เผยแพร่ MV ที่อยู่เบื้องห […]\nThe post ปิดตำนาน 17 ปี! Vevo ประกาศยุติกิจการต้นปี 2027 แล้ว MV บน YouTube จะหายไหม? appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Wed, 09 Dec 2026 05:45:02 +0000",
-      "source": "IT24Hrs",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173001",
       "title": "TeamViewer เตือนช่องโหว่ Critical CVSS 10.0 เสี่ยงถูกรันโค้ดจากระยะไกล แนะนำอัปเดตโดยด่วน",
       "link": "https://www.techtalkthai.com/teamviewer-critical-vulnerability-remote-code-execution-urgent-update/",
@@ -660,17 +671,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/ncsaxmicrosoftpr-640x335.png",
       "readTime": "5 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=172896",
-      "title": "ยกระดับ Passwordless Banking ธนาคารไทย รับมือภัยทุจริตดิจิทัลตามเกณฑ์ ธปท. ด้วย Passkey และ Device Intelligence จาก HiTRUST",
-      "link": "https://www.techtalkthai.com/securing-passwordless-banking-in-thailand-with-passkey-and-device-intelligence/",
-      "content": "เจาะลึกวิธีที่ HiTRUST Veri FIDO และ Veri-id ช่วยสถาบันการเงินปกป้องขั้นตอนการเข้าสู่ระบบ การลงทะเบียน Passkey และการทำธุรกรรมสำคัญของบัญชีผู้ใช้ แม้ลูกค้าสามารถใช้ Passkey เข้าสู่ระบบได้อย่างมั่นคงปลอดภัย บัญชีของตนก็ยังคงมีความเสี่ยงหากมิจฉาชีพหาช่องทางอื่นเพื่อแทรกซึมเข้ามาได้ สำหรับธนาคารและผู้ให้บริการกระเป๋าเงินอิเล็กทรอนิกส์ (e-Wallet) ในประเทศไทย ช่วงเวลาที่ระมัดระวังที่สุดคือจังหวะที่มีการร้องขอ “ลงทะเบียน Passkey ใหม่” ซึ่งสถาบันการเงินจำเป็นต้องตัดสินใจให้ได้ว่า คำขอดังกล่าวมาจากลูกค้าตัวจริงที่เพิ่งเปลี่ยนโทรศัพท์เครื่องใหม่ หรือมาจากมิจฉาชีพที่แอบเข้าถึงบัญชีลูกค้าผ่านการ Phishing หรือ Social Engineering ธนาคารแห่งประเทศไทยจึงได้ออกแนวทางการบริหารจัดการภัยทุจริตทางดิจิทัล (Digital Fraud Management) ที่ครอบคลุมทั้งด้านการป้องกัน ติดตามและตรวจจับ ตอบโต้ และดูแลช่วยเหลือลูกค้าที่ได้รับผลกระทบ ซึ่งเทคโนโลยี Passkey และ Device Intelligence เข้ามามีบทบาทสำคัญในการสนับสนุนความแข็งแกร่งของแต่ละส่วนได้อย่างลงตัว โดย Passkey จะช่วยปกป้องขั้นตอนการพิสูจน์ตัวตนจากการโจมตีแบบ Phishing ในขณะที่ Device Intelligence จะช่วยให้ทีมป้องกันการทุจริตสามารถประเมินบริบทและความเสี่ยงของคำขอในทุกมิติ ก่อนตัดสินใจอนุมัติให้ดำเนินการต่อ Passkey ช่วยเสริมความมั่นคงปลอดภัยที่จุดใด? เว็บไซต์และข้อความปลอมที่แอบอ้างเป็นธนาคารมักหลอกให้ลูกค้าเผลอเปิดเผยรหัสผ่านหรือรหัส OTP …",
-      "pubDate": "Tue, 08 Dec 2026 06:49:03 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/hitrust_logo_2026.png",
-      "readTime": "4 นาที"
     },
     {
       "id": "https://www.beartai.com/?p=1513537",
