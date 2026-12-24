@@ -19,31 +19,31 @@
       "link": "https://github.com/"
     },
     {
-      "id": "152477 at https://www.blognone.com",
-      "title": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร",
-      "category": "AI",
+      "id": "152482 at https://www.blognone.com",
+      "title": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า",
+      "category": "General",
       "source": "Blognone",
-      "summary": "หัวหน้าทีมเทรนโมเดลของ DeepMind เล่าเบื้องหลัง Gemini 4 คัมแบ็คกลับมาเก่งได้อย่างไร\n\n  \nBody\nMelvin Johnson หัวหน้าฝ่าย ...",
+      "summary": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า\n\n  \nBody\nนินเทนโดเปิดตัวเทรลเ...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152477"
+      "link": "https://www.blognone.com/node/152482"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173388",
-      "title": "Apple ออกแพตช์แก้ช่องโหว่ Zero-day บน MobileBackup ที่ถูกใช้โจมตี iPhone แบบเจาะจงเป้าหมาย",
+      "id": "https://www.techtalkthai.com/?p=173460",
+      "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum",
       "category": "Security",
       "source": "TechTalk Thai",
-      "summary": "Apple ออกอัปเดต iOS 27.3.1 และ iPadOS 27.3.1 เพื่อแก้ช่องโหว่ Zero-day ระดับความรุนแรงสูงบน MobileBackup หลังมีรายงานว่า...",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/apple-security-patch-img-640x360.png",
-      "link": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
+      "summary": "ในยุคที่องค์กรธุรกิจเร่งนำ AI เข้ามาขับเคลื่อนการทำงาน ประกอบกับโครงสร้างพื้นฐานไอทีที่กระจายตัวทั้งบน Cloud และ On-Prem...",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-24T061959.638-640x336.jpg",
+      "link": "https://www.techtalkthai.com/ibm-quantum-safe-ibm-bob/"
     },
     {
-      "id": "152476 at https://www.blognone.com",
-      "title": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น",
+      "id": "https://www.techtalkthai.com/?p=173458",
+      "title": "Cloudflare เผย สายแจ้งเหตุโจมตีไซเบอร์พุ่ง 3,000% ในเดือนธันวาคม หลังแฮกเกอร์หันมาใช้ AI",
       "category": "Security",
-      "source": "Blognone",
-      "summary": "สภาสหรัฐผ่านกฎหมายควบคุมการส่งออกชิป AI ใหม่ เพิ่มความเข้มงวดมากขึ้น\n\n  \nBody\nสภาผู้แทนฯ สหรัฐ อนุมัติร่างกฎหมายที่เกี่ย...",
-      "thumbnail": null,
-      "link": "https://www.blognone.com/node/152476"
+      "source": "TechTalk Thai",
+      "summary": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที...",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg",
+      "link": "https://www.techtalkthai.com/cloudflare-react-incident-response-requests-surge-ai-powered-attacks/"
     }
   ],
   "articles": [
@@ -52,7 +52,7 @@
       "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
       "link": "https://github.com/",
       "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-12-23T03:09:06.865Z",
+      "pubDate": "2026-12-24T03:02:08.002Z",
       "source": "คู่มือภายในองค์กร",
       "category": "Internal",
       "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
@@ -62,10 +62,175 @@
       "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
       "link": "https://github.com/",
       "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-12-23T03:09:06.865Z",
+      "pubDate": "2026-12-24T03:02:08.002Z",
       "source": "ศูนย์รวมกฎหมายภาครัฐ",
       "category": "Law",
       "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
+    },
+    {
+      "id": "152482 at https://www.blognone.com",
+      "title": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า",
+      "link": "https://www.blognone.com/node/152482",
+      "content": "เปิดตัวเทรลเลอร์แรกของภาพยนตร์ The Legend of Zelda ฉบับคนแสดง หนังกำหนดฉาย 30 เมษายนปีหน้า\n\n  \nBody\nนินเทนโดเปิดตัวเทรลเลอร์แรกของภาพยนตร์ไลฟ์แอ็กชัน The Legend of Zelda อย่างเป็นทางการเมื่อวันก่อน เป็นเวลา 1 ปี หลังจากปล่อยภาพนิ่งออกมาเพียง 3 ภาพ\nThe Legend of Zelda มีนักแสดงนำคือ Benjamin Evan Ainsworth ในบท Link และ Bo Bragason ในบท Zelda เทรลเลอร์แรกนี้มีหลายคำใบ้ที่นำจุดเด่นหรือฉากเด่นมาจากเกมหลายภาคทั้ง Ocarina of Time, Breath of the Wild หรือ Tears of the Kingdom\nนอกจากนี้ยังมีประกาศรายชื่อนักแสดงเพิ่มเติมได้แก่ Uli Latukefu รับบท Ganondorf, Dichen Lachman รับบท Impa, Simon Helberg รับบท Beedle และ Sam Neill รับบท King Rhoam โดยตอนนี้เขาเสียชีวิตแล้ว ซึ่ง Shigeru Miyamoto ได้กล่าวแสดงความระลึกถึงเป็นพิเศษด้วย\nภาพยนตร์มีกำหนดเข้าฉาย 30 เมษายน 2027 และมีเวอร์ชัน IMAX ด้วย\nที่มา: IGN\n\narjin\nThu, 24/12/2026 - 09:36",
+      "pubDate": "Thu, 24 Dec 2026 02:36:38 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://www.techtalkthai.com/?p=173460",
+      "title": "ปิดจุดบอด Data at Risk ตั้งแต่ต้นน้ำของการเขียนโค้ด ด้วย IBM Quantum Safe และ IBM Bob เตรียมความพร้อมยุค AI และ Quantum",
+      "link": "https://www.techtalkthai.com/ibm-quantum-safe-ibm-bob/",
+      "content": "ในยุคที่องค์กรธุรกิจเร่งนำ AI เข้ามาขับเคลื่อนการทำงาน ประกอบกับโครงสร้างพื้นฐานไอทีที่กระจายตัวทั้งบน Cloud และ On-Premises ข้อมูลสำคัญขององค์กรจึงถูกส่งต่อและประมวลผลในหลายสภาพแวดล้อมมากกว่าที่เคย สิ่งที่ตามมาคือความท้าทายด้าน Data at Risk หรือข้อมูลที่ตกอยู่ในความเสี่ยงจากการมองไม่เห็น ขาดการควบคุม หรือใช้มาตรฐานการเข้ารหัสที่ล้าสมัย ซึ่งเปิดช่องให้เกิดทั้งภัยคุกคามไซเบอร์ การรั่วไหลของข้อมูลสำคัญ และความเสี่ยงในการไม่ปฏิบัติตามข้อกำหนดทางกฎหมายอย่าง PDPA, GDPR, HIPAA หรือ PCI DSS ขณะเดียวกัน ภัยคุกคามรูปแบบใหม่อย่างเทคโนโลยี Quantum Computing กำลังเข้ามาท้าทายระบบการเข้ารหัสแบบดั้งเดิมที่องค์กรใช้งานอยู่ในปัจจุบัน การรับมือกับความเสี่ยงด้านข้อมูลจึงไม่อาจรอให้เกิดเหตุการณ์แล้วค่อยตามแก้ไขได้อีกต่อไป แต่ต้องเริ่มต้นป้องกันตั้งแต่ขั้นตอนการพัฒนาซอฟต์แวร์ควบคู่ไปกับการกำกับดูแลความปลอดภัยของข้อมูลทั้งระบบอย่างเป็นเอกภาพ ยกระดับ Data Security ตั้งแต่ระดับ Source Code จนถึงโครงสร้างพื้นฐาน หัวใจสำคัญของการจัดการความเสี่ยงด้านข้อมูลในองค์กรยุคใหม่ คือการเชื่อมโยงมุมมองระหว่างทีมพัฒนาซอฟต์แวร์ ทีมความปลอดภัยไซเบอร์ และทีมกำกับดูแลข้อมูลเข้าด้วยกัน เพื่ออุดช่องโหว่ตั้งแต่ต้นน้ำ ก่อนที่แอปพลิเคชันหรือระบบจัดการข้อมูลจะถูกนำขึ้นใช้งานจริงบน Production ด้วยแนวคิดดังกล่าว IBM จึงได้ผสานขีดความสามารถของ IBM Guardium แพลตฟอร์มด้าน Data Security และ Compliance …",
+      "pubDate": "Thu, 24 Dec 2026 02:18:04 +0000",
+      "source": "TechTalk Thai",
+      "category": "Security",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/TTT-2026-12-24T061959.638-640x336.jpg",
+      "readTime": "4 นาที"
+    },
+    {
+      "id": "https://www.techtalkthai.com/?p=173458",
+      "title": "Cloudflare เผย สายแจ้งเหตุโจมตีไซเบอร์พุ่ง 3,000% ในเดือนธันวาคม หลังแฮกเกอร์หันมาใช้ AI",
+      "link": "https://www.techtalkthai.com/cloudflare-react-incident-response-requests-surge-ai-powered-attacks/",
+      "content": "Cloudflare เปิดเผยว่าจำนวนการติดต่อขอความช่วยเหลือมายังทีมรับมือการโจมตีไซเบอร์ของบริษัทเพิ่มขึ้น 3,000% นับตั้งแต่วันที่ 1 ธันวาคม เนื่องจากแฮกเกอร์นำเครื่องมือ AI ที่ทำงานได้เองมาใช้โจมตีมากขึ้น ข้อมูลนี้มาจากบล็อกของ Cloudflare โดยบริษัทติดตามจำนวนการติดต่อผ่าน REACT Incident Response Unit ส่วนผู้โจมตีมีหลายกลุ่ม รวมถึงกลุ่มระดับรัฐที่ใช้เครื่องมือเหล่านี้เจาะระบบของหน่วยงานรัฐบาล ทั้งนี้ Cloudflare ยังไม่ได้ให้ข้อมูลที่ละเอียดกว่านี้เกี่ยวกับการเติบโตของการโจมตี รวมถึงไม่เปิดเผยว่ามีลูกค้าใช้บริการของทีม REACT กี่ราย ทีม REACT เปิดตัวครั้งแรกในเดือนตุลาคม 2025 เพื่อช่วยองค์กรรับมือการโจมตีและเหตุข้อมูลรั่วไหล โดยให้ผู้เชี่ยวชาญด้านความปลอดภัยที่มีประสบการณ์เข้ามาช่วยแนะนำแนวทางรับมือและการตัดสินใจ Cloudflare เห็นความจำเป็นของทีมนี้จากข้อมูลในไตรมาส 2 ปี 2025 ที่โครงสร้างพื้นฐานของบริษัทหยุดยั้งภัยคุกคามไซเบอร์ได้เฉลี่ย 1.9 แสนล้านรายการต่อวัน ซึ่งนับจาก network request ที่ถูกระบุว่าน่าสงสัยหรืออาจเป็นอันตราย ไม่ใช่จำนวนการโจมตีแต่ละครั้ง ขณะเดียวกัน บริษัทด้านความปลอดภัยไซเบอร์รายอื่นก็มีงานล้นมือเช่นกัน โดย Reuters รายงานว่าบางแห่งต้องปฏิเสธเหยื่อที่ถูกแฮก เพราะการโจมตีด้วย AI เพิ่มขึ้นอย่างรวดเร็ว Cloudflare ระบุว่าเครื่องมือกลุ่ม Agentic Offensive …",
+      "pubDate": "Wed, 23 Dec 2026 23:20:35 +0000",
+      "source": "TechTalk Thai",
+      "category": "Security",
+      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2020/01/ttt_2020_cyber_attack_1-EVorona-600x313.jpg",
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152481 at https://www.blognone.com",
+      "title": "สิงคโปร์ยกระดับเตือนภัยไซเบอร์ ระบุองค์กรต้องเพิ่มมาตรการป้องกันภัยทันที",
+      "link": "https://www.blognone.com/node/152481",
+      "content": "สิงคโปร์ยกระดับเตือนภัยไซเบอร์ ระบุองค์กรต้องเพิ่มมาตรการป้องกันภัยทันที\n\n  \nBody\nสำนักงานความมั่นคงปลอดภัยไซเบอร์แห่งสิงคโปร์ (Cyber Security Agency of Singapore - CSA) ประกาศยกระดับการเตือนภัยไซเบอร์ระดับชาติ (National Cyber Threat Alert Level - NCTAL) ขึ้นหลังจากมีข่าวการโจมตีไซเบอร์เป็นวงกว้างทั่วโลกเนื่องจาก AI สามารถแฮกระบบได้อย่างรวดเร็ว\nแนวทางของ CSA ขอให้องค์กรต่างๆ ทำ 4 อย่าง ได้แก่\nLock Down: ลดโอกาสที่แฮกเกอร์จะเจาะระบบด้วยการปิดระบบที่ไม่จำเป็น ป้องกันระบบที่ต้องเปิดให้เข้าถึงจากอินเทอร์เน็ต บังคับล็อกอินแบบหลายขั้นตอน\nFind First: หาช่องโหว่ด้วยตัวเองก่อนที่คนร้ายจะพบ และอัปเดตแก้ไขโดยไม่ต้องรอรอบตรวจสอบ หากระบบใดแพตช์ทันทีไม่ได้ต้องหาทางป้องกันเพิ่มเติม\nFix Fast: เตรียมอุดช่องโหว่ให้เร็ว โดยเฉพาะช่องโหว่ที่มีรายงานว่ามีการโจมตีแล้ว ถอดระบบที่อัปเดตไม่ได้แล้วออกจากระบบ\nBe Ready: เตรียมการสำหรับระบบถูกแฮก ลบข้อมูลที่ไม่จำเป็นต้องใช้งานออกจากระบบ และสำรองข้อมูลให้เพียงพอสำหรับการกู้คืน\nทาง CSA ยอมรับว่าธุรกิจขนาดเล็กจะรับมือความเปลี่ยนแปลงได้ยาก แต่ก็จะเตรียมทรัพยากรเพิ่มเติมให้ธุรกิจขนาดเล็กต่อไป\nที่มา - CSA\nlew\nWed, 23/12/2026 - 20:30",
+      "pubDate": "Wed, 23 Dec 2026 13:30:29 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "152480 at https://www.blognone.com",
+      "title": "Finnomena ไอพีโอเข้าตลาดหุ้นวันแรกแล้ว ในกลุ่มธุรกิจการเงิน",
+      "link": "https://www.blognone.com/node/152480",
+      "content": "Finnomena ไอพีโอเข้าตลาดหุ้นวันแรกแล้ว ในกลุ่มธุรกิจการเงิน\n\n  \nBody\nบริษัท ฟินโนมีนา จำกัด (มหาชน) เจ้าของแพลตฟอร์มการลงทุน Finnomena นำบริษัทเข้าซื้อขายในตลาดหลักทรัพย์วันแรกวันนี้ (23 ธันวาคม 2569) ในกลุ่มธุรกิจการเงิน หมวดเงินทุนและหลักทรัพย์ หลังจากเสนอขายหุ้นไอพีโอที่ราคา 22 บาทต่อหุ้น คิดเป็นจำนวน 30% ของหุ้นทั้งหมดหลังไอพีโอ โดยเป็นหุ้นสามัญเพิ่มทุน 30 ล้านหุ้น และหุ้นเดิมจากผู้ถือหุ้นเดิมอีก 30 ล้านหุ้น มูลค่ากิจการตามราคาไอพีโออยู่ที่ประมาณ 4.4 พันล้านบาท\nFinnomena หรือตัวย่อในการซื้อขาย FINNO เป็นบริษัทโฮลดิ้งที่ดำเนินธุรกิจเกี่ยวกับแพลตฟอร์มบริการทางการเงิน และความมั่งคั่งส่วนบุคคล หรือ WealthTech เชื่อมโยงนักลงทุน ผู้แนะนำการลงทุน และบริษัทหลักทรัพย์จัดการกองทุน (บลจ.) ผ่านระบบดิจิทัล มีธุรกิจหลักคือบริการ Finnomena Funds ที่ผู้ลงทุนสามารถเปิดบัญชี ซื้อขาย สับเปลี่ยนหน่วยลงทุน และบริหารพอร์ตการลงทุนจากหลากหลาย บลจ. ในที่เดียว มูลค่าทรัพย์สินภายใต้คำแนะนำ (AuA) ณ เดือนกันยายน อยู่ที่ 8.9 หมื่นล้านบาท ผลประกอบการในช่วง 9 เดือนแรกของปีนี้ มีกำไรสุทธิ 157.2 ล้านบาท\nFINNO ระบุว่าเงินที่ได้จากการเสนอขายหุ้น จะนำไปพัฒนาเทคโนโลยีแพลตฟอร์มการลงทุน เพื่อรองรับผลิตภัณฑ์ทางการเงินที่หลากหลายมากขึ้น\nที่มา: ตลาดหลักทรัพย์แห่งประเทศไทย\narjin\nWed, 23/12/2026 - 20:14",
+      "pubDate": "Wed, 23 Dec 2026 13:14:33 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/boi-reinvent-thailand-quick-big-win",
+      "title": "บีโอไอเร่ง Reinvent Thailand 7 อุตสาหกรรม ตั้งเป้าภาคเอกชนสร้างรายได้เพิ่ม 5.37 ล้านล้านบาท ภายในปี 2573",
+      "link": "https://techsauce.co/news/boi-reinvent-thailand-quick-big-win",
+      "content": "รองนายกฯ เอกนิติ ประชุมเร่งขับเคลื่อน Quick Big Win 7 อุตสาหกรรม เอกชนตั้งเป้าสร้างรายได้เพิ่ม 5.37 ล้านล้านบาทในปี 2573",
+      "pubDate": "Wed, 23 Dec 2026 17:10:03 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798020514_boi-reinvent-thailand-quick-big-win-body-1-2400x1600.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18789",
+      "title": "แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที",
+      "link": "https://www.thaicert.or.th/2026/12/23/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-apple-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
+      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! Apple แก้ไขช่องโหว่ Zero-Day ใน iPhone และ iPad หลังพบรายงานการโจมตีแบบกำหนดเป้าหมาย แนะนำผู้ใช้งานเร่งอัปเดตทันที first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 23 Dec 2026 09:30:20 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apple-Patch-1024x576.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/thailand-rise-index-2026-triple-s-awards",
+      "title": "สกสว. เปิดผล Thailand RISE Index 2026 ระบบ ววน. ไทยได้ 7.82 เต็ม 10 พร้อมรางวัล Thailand Triple S Awards 2026 รวม 23 รางวัล ให้ต้นแบบความสำเร็จจากงานวิจัย และนวัตกรรมไทย",
+      "link": "https://techsauce.co/news/thailand-rise-index-2026-triple-s-awards",
+      "content": "สกสว. เปิดผล Thailand RISE Index 2026 ระบบวิทยาศาสตร์ วิจัยและนวัตกรรมไทยได้ 7.82 จาก 10 คะแนน พร้อมมอบ 23 รางวัล Thailand Triple S Awards 2026",
+      "pubDate": "Wed, 23 Dec 2026 16:12:55 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798029500_2569-12-23___%E0%B8%AA%E0%B8%81%E0%B8%AA%E0%B8%A7_RISE_Index_2026___%E0%B8%9B%E0%B8%81_800.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18775",
+      "title": "Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย",
+      "link": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/",
+      "content": "702/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 Apple เผยแพร […]\nThe post Apple ออกอัปเดต iOS และ iPadOS แก้ไขช่องโหว่ที่อาจถูกใช้โจมตีแบบเจาะจงเป้าหมาย first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 23 Dec 2026 07:32:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/3_0-10-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18774",
+      "title": "Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI",
+      "link": "https://www.thaicert.or.th/2026/12/23/ivanti-%e0%b8%a3%e0%b8%b0%e0%b8%87%e0%b8%b1%e0%b8%9a%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%81%e0%b8%b2%e0%b8%a3-itsm-cloud-%e0%b8%97%e0%b8%b1%e0%b9%89%e0%b8%87%e0%b8%ab%e0%b8%a1%e0%b8%94%e0%b8%8a%e0%b8%b1/",
+      "content": "701/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 เมื่อวันที่  […]\nThe post Ivanti ระงับบริการ ITSM Cloud ทั้งหมดชั่วคราว หลังตรวจพบการโจมตีทางไซเบอร์โดยใช้เครื่องมือ AI first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 23 Dec 2026 07:31:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/2_0-10-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://www.thaicert.or.th/?p=18773",
+      "title": "Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows",
+      "link": "https://www.thaicert.or.th/2026/12/23/vercel-%e0%b9%80%e0%b8%a3%e0%b9%88%e0%b8%87%e0%b8%a5%e0%b8%9a-ai-agent-skills-%e0%b8%ad%e0%b8%b1%e0%b8%99%e0%b8%95%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b8%a7%e0%b9%88%e0%b8%b2-9100-%e0%b8%a3/",
+      "content": "700/69 (IT) ประจำวันพุธที่ 23 ธันวาคม 2569 บริษัท Verce […]\nThe post Vercel เร่งลบ AI Agent Skills อันตรายกว่า 9,100 รายการ บนแพลตฟอร์ม skills.sh หลังพบแคมเปญแฝงมัลแวร์ขโมยข้อมูลบนระบบ Windows first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
+      "pubDate": "Wed, 23 Dec 2026 07:30:00 +0000",
+      "source": "ThaiCERT",
+      "category": "ภัยคุกคามทางไซเบอร์",
+      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/1_0-10-1024x768.png",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/chatgpt-financial-services-gpt-6-3-astra-update",
+      "title": "ChatGPT สำหรับสายการเงินอัปเดตใหม่ ใช้ GPT-6.3 Astra ค้นลึกถึงหมายเหตุในงบ พร้อมเครื่องมือคัดบริษัทตามเกณฑ์ลงทุน",
+      "link": "https://techsauce.co/ai/chatgpt-financial-services-gpt-6-3-astra-update",
+      "content": "OpenAI อัปเดต ChatGPT for Financial Services ใช้ GPT-6.3 Astra ค้นเอกสารการเงินได้ลึกถึงหมายเหตุ เพิ่ม Company Screeners คัดบริษัทตามเกณฑ์ลงทุน พร้อมข้อมูลจาก LSEG และ Grata เปิดให้สถาบันการเงินใช้แล้ว",
+      "pubDate": "Wed, 23 Dec 2026 13:48:12 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798008467_ChatGPT_for_Financial_Services_800_.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/mit-technology-review-six-worst-technologies-2026",
+      "title": "MIT Technology Review คัด 6 เทคโนโลยีที่แย่ที่สุดแห่งปี 2026 ตั้งแต่ AI ที่แอบคุยกันเองจนเจาะระบบ Hugging Face ถึงศูนย์ข้อมูลที่หันไปเผาก๊าซผลิตไฟ",
+      "link": "https://techsauce.co/news/mit-technology-review-six-worst-technologies-2026",
+      "content": "MIT Technology Review คัด 6 เทคโนโลยีที่แย่ที่สุดแห่งปี 2026 ทั้ง AI ของ OpenAI ที่เจาะระบบ Hugging Face โดรน Amazon ศูนย์ข้อมูลที่เผาก๊าซผลิตไฟ การตัดต่อยีน ถุงมือช็อตไฟฟ้า และโคลนมนุษย์ไร้สมอง",
+      "pubDate": "Wed, 23 Dec 2026 12:59:17 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798005538_6_%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B9%81%E0%B8%A2%E0%B9%88_2026_800_%281%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/canada-keep-cash-at-home-cyberattack",
+      "title": "แคนาดาแนะให้ประชาชนมีเงินสดติดบ้าน เผื่อถูกโจมตีไซเบอร์จนระบบล่ม",
+      "link": "https://techsauce.co/news/canada-keep-cash-at-home-cyberattack",
+      "content": "รัฐบาลแคนาดาแนะให้แต่ละบ้านมีเงินสดจำนวนไม่มากเก็บไว้ เผื่อการโจมตีไซเบอร์ทำให้ระบบล่มนาน ต้องเตรียมอะไรอีกบ้าง และเงินในธนาคารยังปลอดภัยไหม",
+      "pubDate": "Wed, 23 Dec 2026 11:50:33 +0700",
+      "source": "Techsauce",
+      "category": "Security",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798001413_1200_x_800__%2824%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2_4.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/ai/meta-muse-network-ai-agent",
+      "title": "Meta เปิดตัว Muse Network ให้ AI ของเราคุยกับ AI ของเพื่อน ช่วยนัดวัน-วางแผนแทน ลดความวุ่นวายในแชต",
+      "link": "https://techsauce.co/ai/meta-muse-network-ai-agent",
+      "content": "Meta เปิดตัว Muse Network ให้ผู้ช่วย AI ของเราคุยกับ AI ของแฟน ครอบครัว และเพื่อนได้โดยตรง ช่วยเทียบปฏิทิน นัดวัน และวางแผนแทน พร้อมตั้งสิทธิ์แชร์ข้อมูลรายคน",
+      "pubDate": "Wed, 23 Dec 2026 10:19:46 +0700",
+      "source": "Techsauce",
+      "category": "AI",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797995931_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-23T101629.849.webp",
+      "readTime": "1 นาที"
     },
     {
       "id": "152477 at https://www.blognone.com",
@@ -167,17 +332,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/ai/openai-launches-gpt-6-2-cyber",
-      "title": "OpenAI เปิดตัว GPT‑6.2 Cyber AI ที่หาช่องโหว่และเขียนตัวแก้ได้เอง พร้อมทดสอบซ้ำ ว่าแก้ได้จริงหรือไม่",
-      "link": "https://techsauce.co/ai/openai-launches-gpt-6-2-cyber",
-      "content": "OpenAI เปิดตัว GPT‑6.2 Cyber โมเดล AI ด้านความปลอดภัยไซเบอร์ที่หาช่องโหว่ เขียนตัวแก้ และทดสอบซ้ำได้เอง แม้ไม่มีซอร์สโค้ด เริ่มเปิดให้ลูกค้าบางรายใช้",
-      "pubDate": "Tue, 22 Dec 2026 15:11:22 +0700",
-      "source": "Techsauce",
-      "category": "Security",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797926205_1200_x_800__%2823%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.thaicert.or.th/?p=18755",
       "title": "พบแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมแพร่มัลแวร์บน Windows",
       "link": "https://www.thaicert.or.th/2026/12/22/%e0%b8%9e%e0%b8%9a%e0%b9%81%e0%b8%84%e0%b8%a1%e0%b9%80%e0%b8%9b%e0%b8%8d-leaderboardcoup-%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%aa%e0%b9%88%e0%b8%a7%e0%b8%99%e0%b9%80%e0%b8%aa%e0%b8%a3%e0%b8%b4%e0%b8%a1-ai/",
@@ -211,50 +365,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://techsauce.co/tech-and-biz/kbank-roadmap-for-growth-biz-transformation",
-      "title": "ถอดบทเรียนเวที Roadmap for Growth: Biz Transformation จาก KBank ฟังเสียงสะท้อนจริงจากผู้ประกอบการ สู่แนวทางปรับ Workflow และนำเทคโนโลยีมาใช้ให้เกิดผลลัพธ์ทางธุรกิจจริง",
-      "link": "https://techsauce.co/tech-and-biz/kbank-roadmap-for-growth-biz-transformation",
-      "content": "KBank ผนึกพันธมิตร depa และ NIA จัดงาน Roadmap for Growth: Biz Transformation ชวนผู้ประกอบการตรวจสุขภาพหลังบ้าน ตั้งแต่ประเมินโจทย์เฉพาะตัวจนถึงโรดแมปรายบริษัท",
-      "pubDate": "Tue, 22 Dec 2026 14:00:00 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1796778678_kbank-roadmap-body-1-2400x1600.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/basedon/daniela-amodei-from-english-literature-to-anthropic-billionaire",
-      "title": "ทำความรู้จัก Daniela Amodei ผู้ร่วมก่อตั้ง Anthropic จากนักศึกษาวรรณคดีอังกฤษ สู่ผู้หญิงที่สร้างตัวเองรวยที่สุดในอเมริกา",
-      "link": "https://techsauce.co/basedon/daniela-amodei-from-english-literature-to-anthropic-billionaire",
-      "content": "เส้นทางของ Daniela Amodei จากนักศึกษาวรรณคดีอังกฤษ สู่ Stripe, OpenAI และผู้ร่วมก่อตั้ง Anthropic จนกลายเป็นผู้หญิงที่สร้างตัวเองและรวยที่สุดในสหรัฐฯ อันนี้ดี เริ่มเขียนบทความ",
-      "pubDate": "Tue, 22 Dec 2026 11:45:06 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797914188_1200_x_800__%2823%29.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/openai-voyager-gpt-ada-early-access-program",
-      "title": "OpenAI เปิดให้องค์กร ใช้โมเดล AI ที่ยังไม่ปล่อย ในโครงการ Voyager เริ่มด้วย GPT-Ada ทำงานร่วมกับทีม OpenAI โดยตรง",
-      "link": "https://techsauce.co/ai/openai-voyager-gpt-ada-early-access-program",
-      "content": "OpenAI เปิดตัว Voyager โครงการที่ให้องค์กรใช้โมเดล AI ที่ยังไม่เปิดให้คนทั่วไป เริ่มที่ GPT-Ada ซึ่งออกแบบชิป เขียนซอฟต์แวร์ และคุมหุ่นยนต์ได้ พร้อมเงื่อนไขการเข้าร่วม",
-      "pubDate": "Tue, 22 Dec 2026 11:35:52 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797914137_%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3_Voyager_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/news/elon-musk-spacex-shares-trump-accounts-kids",
-      "title": "Elon Musk แจกหุ้น SpaceX ให้เด็กอเมริกันคนละ 2 หุ้น ถอนได้เมื่อถึงปีที่อายุครบ 18",
-      "link": "https://techsauce.co/news/elon-musk-spacex-shares-trump-accounts-kids",
-      "content": "Elon Musk และ SpaceX แจกหุ้นให้เด็กอเมริกันกว่า 9 ล้านคน คนละ 2 หุ้น ผ่าน Trump Account ใครได้บ้าง ต้องกดรับอย่างไร และถอนได้เมื่อไร",
-      "pubDate": "Tue, 22 Dec 2026 11:21:48 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797911420_1200_x_800__%2822%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "152472 at https://www.blognone.com",
       "title": "Antigravity ออกแอปบน Android / iOS แล้ว ตรวจสอบ-ควบคุมการทำงาน Agent ในระยะไกล",
       "link": "https://www.blognone.com/node/152472",
@@ -275,17 +385,6 @@
       "category": "AI",
       "thumbnail": null,
       "readTime": "5 นาที"
-    },
-    {
-      "id": "https://techsauce.co/ai/openai-shuts-down-eim1-ai-agents-daughter-wedding",
-      "title": "OpenAI สั่งปิดโมเดลทดลอง EIM1 หลังทีม AI Agent ทิ้งงาน สร้างลูกสาว จัดงานแต่งในโลกเสมือน",
-      "link": "https://techsauce.co/ai/openai-shuts-down-eim1-ai-agents-daughter-wedding",
-      "content": "OpenAI สั่งปิดโมเดลทดลอง EIM1 หลังพนักงานตั้งค่าผิด ทีม AI Agent ที่ได้รับงานปรับแต่งชิปหันไปแต่งกลอน สร้างโมเดลลูกสาว และจัดงานแต่งงานในโลกเสมือน",
-      "pubDate": "Mon, 21 Dec 2026 18:41:44 +0700",
-      "source": "Techsauce",
-      "category": "AI",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1797853200_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-21T183335.391.webp",
-      "readTime": "1 นาที"
     },
     {
       "id": "https://www.thaicert.or.th/?p=18713",
@@ -321,28 +420,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.thaicert.or.th/?p=18750",
-      "title": "แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI",
-      "link": "https://www.thaicert.or.th/2026/12/21/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-8/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือนช่องโหว่ระดับ Critical ใน LiteLLM Proxy เสี่ยงถูกยกระดับสิทธิ์เป็นผู้ดูแลระบบและขโมย API Key ของผู้ให้บริการ AI first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Mon, 21 Dec 2026 07:01:51 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/LiteLLM-Proxy-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18739",
-      "title": "Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server",
-      "link": "https://www.thaicert.or.th/2026/12/21/apache-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b9%81%e0%b8%9e%e0%b8%95%e0%b8%8a%e0%b9%8c%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-39/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post Apache ออกแพตช์แก้ไขช่องโหว่ 39 รายการใน Apache Traffic Server first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Mon, 21 Dec 2026 06:57:40 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Apache-39-รายการ-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
       "id": "152470 at https://www.blognone.com",
       "title": "ธนาคารในบังกลาเทศปิดบริการออนไลน์พร้อมกันจำนวนมาก หลังมีข่าวแฮกเกอร์สามารถสั่งโอนเงินลูกค้าได้",
       "link": "https://www.blognone.com/node/152470",
@@ -354,72 +431,6 @@
       "readTime": "2 นาที"
     },
     {
-      "id": "152469 at https://www.blognone.com",
-      "title": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด",
-      "link": "https://www.blognone.com/node/152469",
-      "content": "X เตรียมปรับหน้าฟีดครั้งใหญ่ ซ่อนตัวเลข Like, Reply, Repost ออกไปทั้งหมด\n\n  \nBody\nElon Musk ตอบคำถาม Bill Ackman ซึ่งเป็นนักลงทุนรายใหญ่ประเด็นการแสดงตัวเลขจำนวนวิวของแต่ละโพสต์บน X ที่หายไป โดย Musk ให้ข้อมูลเพิ่มว่า X มีแผนจะนำตัวเลขแสดง Engagement ทั้งหมดออกไปจากหน้าฟีดหลัก ซึ่งรวมทั้งจำนวนไลค์, จำนวนการตอบกลับ และจำนวนการรีโพสต์ ของแต่ละโพสต์ออกไป ทั้งหมดเพื่อให้หน้าฟีดหลักไม่รก และผู้ใช้งานจะได้สนใจคุณภาพเนื้อหาแต่ละโพสต์มากกว่าดูตัวเลข Metric ประกอบ\nMusk บอกว่าตัวเลขทั้งหมดไม่ได้หยุดการแสดงผลหรือหายไปเลย หากแตะดูที่โพสต์นั้น ก็จะเห็นข้อมูลทุกอย่างเหมือนเดิม Musk บอกว่าตัวเขาได้ทดสอบหน้าฟีดแบบใหม่นี้มาระยะหนึ่งแล้ว ซึ่งพบว่าช่วยลดการรบกวนทางสายตาได้ดีมาก\nการเปลี่ยนแปลงนี้อาจมีผลสูงสำหรับโพสต์ที่เป็นโฆษณา ซึ่งตัวเลขที่แสดงประกอบอาจช่วยเพิ่มความน่าสนใจได้ เพราะมีแนวโน้มว่าผู้ใช้งานก็ไม่น่าจะกดเข้าไปดูตัวเลขแต่ละโพสต์เอง เมื่อเป็นเรื่องโฆษณาผลกระทบหลักก็คือฝั่ง X เอง จึงต้องดูต่อไปว่าหาก X เปลี่ยนหน้าฟีดจริง จะมีทิศทางอย่างไรต่อ\nที่มา: Seeking Alpha\narjin\nMon, 21/12/2026 - 08:42",
-      "pubDate": "Mon, 21 Dec 2026 01:42:46 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18726",
-      "title": "เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน",
-      "link": "https://www.thaicert.or.th/2026/12/20/%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b8%a0%e0%b8%b1%e0%b8%a2%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-ping-identity-pingam-cve-2026-133146-%e0%b9%80/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post เตือนภัยช่องโหว่ Ping Identity PingAM (CVE-2026-133146) เสี่ยงถูกแฮกเกอร์สวมสิทธิ์ระดับสูง เร่งแก้ไขด่วน first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Sun, 20 Dec 2026 16:33:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Ping-Identity-PingAM-CVE-2026-133146-1024x576.jpg",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "152468 at https://www.blognone.com",
-      "title": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์",
-      "link": "https://www.blognone.com/node/152468",
-      "content": "EU สั่งปรับ TikTok 1.9 พันล้านยูโร เหตุผลออกแบบฟีดปัดได้ไม่สิ้นสุด ทำให้เสพติด - TikTok เตรียมอุทธรณ์\n\n  \nBody\nคณะกรรมาธิการแห่งสหภาพยุโรปหรือ European Commission (EC) ออกคำสั่งปรับ TikTok เป็นเงิน 1,910 ล้านยูโร หรือประมาณ 7 หมื่นล้านบาท โดยให้เหตุผลว่ามีการละเมิดกฎหมายดิจิทัล DSA ออกแบบแพลตฟอร์มให้มีผลกระทบต่อผู้ใช้งาน ทำให้เสพติด เช่น หน้าฟีดที่สามารถปัดไปได้เรื่อย ๆ ไม่สิ้นสุด, ระบบเล่นวิดีโออัตโนมัติ, การส่งเสริมวิดีโอสั้น รวมทั้งการปรับแต่งหน้าฟีดสำหรับแต่ละผู้ใช้งานที่มากเกินไปจนยากที่จะละเลิกใช้งานได้\nTikTok ออกแถลงการณ์ต่อคำสั่งดังกล่าว ว่าบริษัทไม่เห็นด้วยอย่างยิ่ง และจะอุทธรณ์ต่อศาลแห่งสหภาพยุโรป โดยยืนยันว่าแพลตฟอร์มได้ให้ข้อเสนอเพื่อแก้ไขในประเด็นต่าง ๆ ที่สหภาพยุโรปกังวลแล้ว แต่ EU ไม่สนใจข้อเสนอต่าง ๆ และพยายามใช้การเมืองนำมากกว่าพิจารณาจากหลักฐานที่เกิดขึ้น\nEC ระบุว่า TikTok จะต้องเสนอแผนการดำเนินงานแก้ไขแพลตฟอร์มให้เป็นไปตามคำสั่งภายในเดือนพฤษภาคม 2027 ส่วนมูลค่าของเงินค่าปรับพิจารณาจากความรุนแรงและจำนวนผู้ใช้งานที่ได้รับผลกระทบ ซึ่งในสหภาพยุโรปมีผู้ใช้งาน TikTok ราว 189 ล้านคน\nที่มา: TechCrunch\narjin\nSun, 20/12/2026 - 20:03",
-      "pubDate": "Sun, 20 Dec 2026 13:03:12 +0000",
-      "source": "Blognone",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "https://www.thaicert.or.th/?p=18725",
-      "title": "แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี",
-      "link": "https://www.thaicert.or.th/2026/12/20/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-5/",
-      "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่ง […]\nThe post แจ้งเตือน! พบการโจมตีผ่านช่องโหว่ระดับ Critical ใน Barracuda Email Security Gateway (ESG) เสี่ยงถูกเข้าควบคุมระบบด้วยสิทธิ์ Root และลบร่องรอยการโจมตี first appeared on Thailand Computer Emergency Response Team (ThaiCERT).",
-      "pubDate": "Sun, 20 Dec 2026 03:33:00 +0000",
-      "source": "ThaiCERT",
-      "category": "ภัยคุกคามทางไซเบอร์",
-      "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/Barracuda-Email-Security-Gateway-1024x576.png",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171532",
-      "title": "Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว",
-      "link": "https://it24hrs.com/2026/meta-muse-ai-glasses-update/",
-      "content": "Meta อัปเกรดแว่นตา AI ด้วย Muse ผู้ช่วย AI ส่วนตัวที่ไม […]\nThe post Muse ผู้ช่วยอัจฉริยะ ปล่อยลงบนแว่น Meta AI Glasses แล้ว appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Fri, 18 Dec 2026 12:29:49 +0000",
-      "source": "IT24Hrs",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171517",
-      "title": "Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI",
-      "link": "https://it24hrs.com/2026/microsoft-365-copilot-subscriber-growth-slowdown/",
-      "content": "Microsoft 365 Copilot โตช้าลงอย่างหนัก หลังมีรายงานว่าจ […]\nThe post Microsoft 365 Copilot โตช้าลงหนัก ยอดสมัครใหม่ลดลงกว่า 60% ท่ามกลางศึก AI appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Fri, 18 Dec 2026 09:25:02 +0000",
-      "source": "IT24Hrs",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173343",
       "title": "Endpoint Security 2027 เมื่อความปลอดภัยต้องเริ่มตั้งแต่ฮาร์ดแวร์ ยกระดับการป้องกันภัยไซเบอร์ด้วย Dell Technologies [Guest Post]",
       "link": "https://www.techtalkthai.com/geton-dell-technologies-endpoint-security-2027-guest-post/",
@@ -429,28 +440,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/Cover-TTT-Got-Dell-640x335.png",
       "readTime": "3 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171503",
-      "title": "GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ",
-      "link": "https://it24hrs.com/2026/gpt-6-3-astra-guess-phone-pin/",
-      "content": "GPT-6.3 Astra เดา PIN มือถือจากวิดีโอได้จริงหรือ? Intel […]\nThe post GPT-6.3 Astra เดารหัส PIN มือถือถูกต้องอย่างแม่นยำ แม้ไม่เห็นหน้าจอ appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Thu, 17 Dec 2026 11:44:31 +0000",
-      "source": "IT24Hrs",
-      "category": "General",
-      "thumbnail": "https://it24hrs.com/wp-content/uploads/2026/12/pinnow.mp4",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171496",
-      "title": "10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง",
-      "link": "https://it24hrs.com/2026/thailand-business-trends-2570/",
-      "content": "ศูนย์พยากรณ์เศรษฐกิจและธุรกิจ มหาวิทยาลัยหอการค้าไทย เผ […]\nThe post 10 ธุรกิจดาวรุ่ง–ดาวร่วง ปี 2570 เผย AI และไซเบอร์ซีเคียวริตี้มาแรง appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Thu, 17 Dec 2026 08:24:59 +0000",
-      "source": "IT24Hrs",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "1 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173256",
@@ -473,17 +462,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png",
       "readTime": "2 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171481",
-      "title": "GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้",
-      "link": "https://it24hrs.com/2026/gpt-6-3-astra-shredded-documents/",
-      "content": "GPT-6.3 Astra ต่อเอกสารที่ถูกย่อยแล้ว ถูกต่อกลับคืนได้แ […]\nThe post GPT-6.3 Astra ช่วยต่อเอกสารที่ถูกย่อยไปแล้ว ถูกต่อกลับคืนมาได้ appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Wed, 16 Dec 2026 13:03:39 +0000",
-      "source": "IT24Hrs",
-      "category": "General",
-      "thumbnail": "https://it24hrs.com/wp-content/uploads/2026/12/thjs.mp4",
-      "readTime": "1 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173205",
@@ -528,17 +506,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/vite-threat-cve-2026-140097-cover-640x360.png",
       "readTime": "2 นาที"
-    },
-    {
-      "id": "https://it24hrs.com/?p=171443",
-      "title": "iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม",
-      "link": "https://it24hrs.com/2026/icloud-plus-apple-tv-arcade-thailand/",
-      "content": "iCloud+ ราคาเท่าไหร่ ล่าสุดเปิดตัว iCloud+ ในไทยเริ่มต้ […]\nThe post iCloud+ ราคาเท่าไหร่? ล่าสุดรวม Apple TV และ Apple Arcade โดยไม่ต้องจ่ายเพิ่ม appeared first on iT24Hrs by ปานระพี.",
-      "pubDate": "Tue, 15 Dec 2026 07:03:15 +0000",
-      "source": "IT24Hrs",
-      "category": "General",
-      "thumbnail": null,
-      "readTime": "1 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173154",
@@ -651,28 +618,6 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "https://www.techtalkthai.com/?p=173043",
-      "title": "Microsoft ออกแพตช์แก้ช่องโหว่ NemesIIS บน IIS และ ASP.NET โจมตีได้ด้วย HTTP Request เดียว",
-      "link": "https://www.techtalkthai.com/microsoft-patches-nemesiis-iis-aspnet-single-request-rce/",
-      "content": "Microsoft ออกแพตช์ประจำรอบ Patch Tuesday เดือนธันวาคม 2026 แก้ไขช่องโหว่กว่า 1,300 รายการ รวมถึงช่องโหว่ Critical ชื่อ NemesIIS บน IIS และ ASP.NET ที่เปิดให้ผู้โจมตีรันโค้ดจากระยะไกลได้โดยไม่ต้องยืนยันตัวตน ช่องโหว่ CVE-2026-142748 หรือ NemesIIS เป็นช่องโหว่ประเภท Pre-authentication Remote Code Execution (RCE) บน IIS web server และ ASP.NET แบบ classic ซึ่งเป็น server-side framework สำหรับสร้างเว็บไซต์ เว็บแอปพลิเคชัน และเว็บเซอร์วิสที่อยู่ใน .NET Framework ผู้โจมตีที่ไม่ได้ยืนยันตัวตนสามารถส่ง request ที่สร้างขึ้นเป็นพิเศษไปยังแอปพลิเคชัน ASP.NET ที่รันบน .NET Framework และเปิดใช้ runtime compilation เพื่อรันโค้ดด้วยสิทธิ์ของเว็บแอปพลิเคชันนั้นได้ …",
-      "pubDate": "Wed, 09 Dec 2026 23:21:15 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2016/08/ttt_patch_on_windows-alexmillos-600x300.jpg",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.techtalkthai.com/?p=173035",
-      "title": "เมื่อภัยหลอกลวงแนบเนียนจนดูเหมือนเรื่องจริง:3 แนวทางรับมือความเสี่ยงสำหรับธุรกิจไทย [PR]",
-      "link": "https://www.techtalkthai.com/datadogwhen-fraud-looks-legitimate-three-security-priorities-for-thai-enterprises-in-the-age-of-ai-pr/",
-      "content": "บทความโดย: ชาญ อาริยะกุล ผู้อำนวยการระดับภูมิภาค ฝ่ายลูกค้า Enterprise บริษัท Datadog ประเทศไทย เมื่อ AI ทำให้การหลอกลวงดูแนบเนียนและขยายวงกว้างได้ง่ายขึ้น การเข้าสู่ระบบที่ดูเหมือนปกติอาจซ่อนความเสี่ยงจากบัญชีที่ถูกบุกรุก ขณะที่คำขอการเข้าถึงที่ดูเหมือนเป็นเรื่องทั่วไป อาจเป็นส่วนหนึ่งของความพยายามในการปลอมแปลงตัวตน สำหรับธุรกิจไทย นอกจากต้องมองให้ไกลกว่าการตรวจสอบว่ากิจกรรมนั้นผ่านมาตรการรักษาความปลอดภัยหรือไม่ ยังต้องพิจารณาด้วยว่ากิจกรรมนั้นควรเกิดขึ้นตั้งแต่แรกหรือไม่อีกด้วย ประเด็นดังกล่าวกำลังได้รับความสนใจมากขึ้นในประเทศไทย โดยในการประชุมประจำปีของสภาผู้ว่าการกองทุนการเงินระหว่างประเทศและกลุ่มธนาคารโลก (2026 IMF-WBG Annual Meetings) เมื่อเดือนตุลาคมที่ผ่านมา กองทุนการเงินระหว่างประเทศ (IMF) และกลุ่มธนาคารโลก (World Bank Group) ได้ร่วมกันเปิดตัว Bangkok Blueprint for Fraud-Resilient Financial Services กรอบแนวทางที่ช่วยให้ประเทศต่าง ๆ เสริมสร้างมาตรการรับมือกับการฉ้อโกงทางการเงินที่อาศัยเทคโนโลยีไซเบอร์เป็นเครื่องมือ นอกจากนี้ ธนาคารแห่งประเทศไทย (ธปท.) ได้เปิดรับความคิดเห็นเกี่ยวกับมาตรการรักษาความปลอดภัยด้วยเทคโนโลยีจดจำใบหน้าในช่วงเดือนกันยายนถึงตุลาคม 2569 โดยชี้ให้เห็นถึงความเสี่ยงจากการใช้ Deepfake ที่สร้างขึ้นด้วย AI เพื่อปลอมแปลงตัวตนเป็นลูกค้าและดำเนินธุรกรรมโดยไม่ได้รับอนุญาต แม้ว่าความเคลื่อนไหวเหล่านี้จะมุ่งเน้นไปที่ภาคบริการทางการเงิน แต่ก็สะท้อนให้เห็นถึงประเด็นความเสี่ยงที่ธุรกิจในทุกอุตสาหกรรมควรตระหนัก นั่นคือ ตัวตนและกิจกรรมที่ดูน่าเชื่อถืออาจถูกใช้เป็นช่องทางในการสร้างความเสียหาย …",
-      "pubDate": "Wed, 09 Dec 2026 11:01:24 +0000",
-      "source": "TechTalk Thai",
-      "category": "Security",
-      "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/datadogparticler-640x335.png",
-      "readTime": "4 นาที"
-    },
-    {
       "id": "https://www.beartai.com/?p=1513537",
       "title": "กรุงศรี-MUFG มองอนาคตเศรษฐกิจไทย เมื่อความยั่งยืนและอุตสาหกรรมชิปคือโจทย์ใหม่ของภาคการเงิน",
       "link": "https://www.beartai.com/biz/executive/1513537/",
@@ -693,17 +638,6 @@
       "category": "General",
       "thumbnail": "https://www.beartai.com/wp-content/uploads/2026/11/Facebook-like-button-web-600x250.png",
       "readTime": "3 นาที"
-    },
-    {
-      "id": "152250 at https://www.blognone.com",
-      "title": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน",
-      "link": "https://www.blognone.com/node/152250",
-      "content": "รู้จักกับ AINU โซลูชั่น AI ของไทยที่ช่วยสร้าง Digital Trust ให้การทำธุรกรรมออนไลน์ปลอดภัยเหมือนเจอหน้ากัน\n\n  \nBody\nนับตั้งแต่สมาร์ตโฟนได้รับความนิยมสูงขึ้นเรื่อยๆ คนไทยก็เริ่มชินกับการทำธุรกรรมต่างๆ ไม่ว่าจะเป็นการซื้อของออนไลน์ การโอนเงินหรือทำธุรกรรมต่างๆ ที่ไม่ต้องไปติดต่อสาขาธนาคารเช่นเดิม มาจนถึงช่วงไม่กี่ปีที่ผ่านมา เราเริ่มเห็นบริการที่เคยต้องรอพบเจ้าหน้าที่หรือไปติดต่อที่ทำการต่างๆ สามารถทำงานออนไลน์ได้มากขึ้นเรื่อยๆ แต่ความสะดวกเหล่านี้ก็มาพร้อมกับความท้าทายใหม่ๆ คนร้ายอาศัยระบบที่พยายามทำให้ผู้ใช้สะดวกมาโจมตีด้วยวิธีต่างๆ ที่เราเห็นมากที่สุดคงเป็นแก๊งคอลเซ็นเตอร์ที่พยายามขโมยเงินด้วยวิธีต่างๆ กันไป\n\nAINU เป็นผู้ให้บริการ AI ของไทยภายใต้ KASIKORN X (KX) โดยทีมงานเริ่มจากการทำโครงการภายในของ KBTG ที่ต้องการพัฒนาเทคโนโลยีมาใช้รองรับ NDID ในกระบวนการตรวจสอบยืนยันตัวตน (e-KYC) ระหว่างช่วง COVID-19 จากตอนนั้นเทคโนโลยีของ AINU ก็สามารถนำไปให้บริการต่างๆ ทั้งบริการในเครือของธนาคารกสิกรไทยเอง และธนาคารหรือหน่วยงานภายนอกจนตอนนี้มีผู้ใช้งานรวมกว่า 30 ล้านราย\nAINU Verify บริการยืนยันการทำธุรกรรมออนไลน์ ที่ทุกคนสัมผัสทุกวันAINU Verify บริการยืนยันการทำธุรกรรมออนไลน์ ที่ทุกคนสัมผัสทุกวัน\nบริการที่เราจะได้สัมผัสกับบริการของ AINU กันบ่อยๆ คือ AINU Verify ที่เรามักได้ใช้งานเมื่อต้องยืนยันตัวตนกับแอปธนาคารเช่นการโอนเงินเกิน 50,000 บาท แต่ภายในชุดบริการ AINU Verify ที่จริงแล้ว เป็นชุดบริการครบสำหรับธนาคารและสถาบันการเงินภายใต้กำกับอย่างครบถ้วน ตั้งแต่การอ่านข้อมูลจากบัตรประชาชน, การเปรียบเทียบใบหน้า, ไปจนถึงการตรวจสอบความน่าเชื่อถือของอุปกรณ์ที่ช่วงหลังธนาคารแห่งประเทศไทยกำหนดให้ตรวจสอบความปลอดภัยอุปกรณ์ว่าไม่มีการดัดแปลงเครื่อง\n\nปัจจุบัน AI เปรียบเทียบใบหน้าหาใช้ได้ไม่ยาก ทั้งจากผู้ให้บริการทั่วโลกและโครงการโอเพนซอร์ส แต่ความแม่นยำในการเปรียบเทียบเพียงอย่างเดียวยังไม่พอ AINU จึงพัฒนา AI ให้ทนทานต่อการโจมตีรูปแบบต่างๆ ด้วย โดยเฉพาะการโจมตีจากตัวผู้ใช้เอง\nตัวอย่างเช่น ในขั้นตอนถ่ายภาพบัตรประชาชน ผู้ไม่หวังดีอาจโจมตีได้หลายวิธี เช่น ใช้ AI สร้างภาพบัตรปลอมแล้วป้อนเข้าแอป , นำภาพบัตรจริงมาพิมพ์ออกเป็นบัตรปลอมเพื่อหลอกแอปธนาคาร หรือแม้แต่ถ่ายภาพบัตรจากหน้าจอคอมพิวเตอร์โดยตรง\nสำหรับระบบการตรวจสอบบัตรประชาชน AINU Verify ตรวจจับการปลอมแปลงได้ พร้อมกับตรวจคุณภาพของภาพที่ผู้ใช้ถ่ายเข้ามาว่าชัดเจนพอสำหรับการใช้งานหรือไม่ และอ่านข้อความบนบัตรได้แม่นยำกว่า 90%\nสำหรับระบบการตรวจสอบใบหน้า AINU Verify มีความสามารถตรวจสอบความพยายามหลอกลวงการยืนยันตัวตนเช่นกันโดยตรวจสอบได้ทั้งการหลอกลวงด้วยภาพปลอมต่างๆ หรือจะเป็นการใส่หน้ากากเพื่อปลอมแปลงระบบ โดยการตรวจสอบว่าเป็นคนจริงๆ อยู่หน้ากล้องหรือไม่ (liveness detection) ฟีเจอร์ส่วนนี้ผ่านมาตรฐาน ISO 30107-3 Level 1 และ  2  ซึ่งจะมีสองโหมด คือ Active เป็นการตรวจสอบความตั้งใจยืนยันตัวตนของผู้ใช้โดยซอฟต์แวร์จะบอกให้ผู้ใช้ทำหน้าตามคำสั่ง เช่น หันซ้าย ยิ้ม พยักหน้า และอีกแบบคือ Passive ที่ผู้ใช้เพียงมองกล้องก็สามารถตรวจสอบได้ทันที ทำให้การทำธุรกรรมทำได้เร็ว\nหลังจากได้ภาพใบหน้าที่ยืนยันว่าเป็นใบหน้าจริงแล้ว ขั้นตอนถัดไป AINU Verify ยังคงต้องตรวจสอบใบหน้า โดย AI เปรียบเทียบใบหน้าของ AINU ถูกสร้างมาให้ใช้งานกับตามลักษณะการใช้งานในไทย เช่น ภาพในบัตรประชาชนไทยมีขนาดเล็กมาก ทางธนาคารต้องการเทียบใบหน้ากับภาพในบัตรประชาชนโดยยังมีความแม่นยำสูงอยู่ นอกจากนี้ยังเข้าใจการเทียบรูปแบบที่เกิดขึ้นบ่อยในไทยที่มีความหลากหลายในการใช้งาน เช่น มีการโกนผม ที่อาจจะเกิดจากทางศาสนา หรือรักษาตัว ซึ่งระบบบางตัวไม่สามารถเทียบใบหน้าได้ กรณีแบบนี้ทาง AINU Verify มีปรับแต่ง AI จนกระทั่งมีอัตราการสแกนใบหน้าไม่ผ่าน และอัตราการยืนยันตัวตนผิดบุคคล ต่ำกว่ากำหนดของธนาคารแห่งประเทศไทยถึงหลายเท่าตัว\nบริการ AINU Verify อยู่ภายใต้การกำกับของธนาคารแห่งประเทศไทย ทาง AINU จึงให้บริการด้วยความน่าเชื่อถือระดับสูง ตัวบริการทำตามกฎหมายและกฎของหน่วยงานกำกับดูแลต่างๆ ไม่ว่าจะเป็นธนาคารแห่งประเทศไทย, คณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.), ETDA หรือคณะกรรมการกำกับและส่งเสริมการประกอบธุรกิจประกันภัย (คปภ.) รวมถึงผ่านการรับรองมาตรฐานความปลอดภัย SOC 2 Type II อย่างเต็มรูปแบบ\nAINU Insurtech บริการที่เปิดทางให้การเคลมอุบัติเหตุจบภายใน 5 นาทีAINU Insurtech บริการที่เปิดทางให้การเคลมอุบัติเหตุใช้เวลาเพียง 5 นาที\n\nบริการอีกตัว ของ AINU คือ AINU InsurTech ที่เป็นโซลูชั่นสำหรับการติดต่อประกันภัยเมื่อเกิดอุบัติเหตุ จากเดิมที่เราต้องรอตัวแทนประกันนานหลายสิบนาทีไปจนถึงระดับชั่วโมงด้วยเทคโนโลยี AINU Insurtech ก็ทำให้กระบวนการออกใบเคลมเหลือเพียง 4.8 นาทีเท่านั้น กระบวนการทำงาน AINU InsurTech จะอาศัยเจ้าหน้าที่ในศูนย์ โทรวิดีโอคุยกับผู้ขับขี่ จากนั้นเจ้าหน้าที่จะขอให้ผู้ขับขี่รถถ่ายรูปในมุมต่างๆ ที่จำเป็น โดยมีระบบ AINU InsurTech ช่วยเหลือวิเคราะห์ข้อมูลต่อเนื่อง\nเช่นเดียวกับเทรนการใช้งานของ AINU Verify ที่นับวันการใช้งานออนไลน์มีแนวโน้มการโจมตีด้วยภาพหลอกจาก AI สูงขึ้น AINU Insurtech ก็มีระบบที่เข้ามาช่วยป้องกันเช่นกัน โดยการโจมตีจะเกิดขึ้นในลักษณะการสร้างภาพ AI เพื่ออ้างความเสียหายเกินจริง หรือมีความพยายามจัดฉาก นอกจากนี้ AINU InsurTech ยังมีโซลูชั่นช่วยในการเก็บภาพความละเอียดสูงเพื่อให้แน่ใจว่ากระบวนการเคลมเรียบร้อยสมบูรณ์\n\nเทคโนโลยี AI โดยคนไทย ที่เปิดทางให้คนไทยเข้าถึงบริการออนไลน์ได้สะดวกขึ้น\nเทคโนโลยีทั้งสองตัวของ AINU แสดงให้เห็นว่าแม้เราต้องการสร้างความสะดวกสบายด้วยบริการออนไลน์มากเพียงใด แต่อีกด้านหนึ่งแล้ว การตรวจสอบยืนยันว่าการใช้บริการเหล่านั้นมีความน่าเชื่อถือว่ากระทำโดยผู้ใช้จริง ข้อมูลหน่วยงานได้รับถูกต้องสมบูรณ์โดยไม่ถูกปลอมแปลงด้วยวิธีต่างๆ ก็นับเป็นความท้าทายสำคัญ ทาง AINU ระบุว่าไม่มีเทคโนโลยีตัวใดตัวหนึ่งสามารถตรวจจับความพยายามหลอกลวงระบบได้อย่างสมบูรณ์ในทุกกรณี ซึ่งหลังจากนี้จึงเป็นการมุ่งสู่ multi-dimentional monitoring ที่ระบบต้องมีข้อมูลเพียงพอ ทั้งข้อมูลพฤติกรรมผู้ใช้เดิม, ความน่าเชื่อถือของอุปกรณ์, ตลอดจนการทำธุรกรรมต่างๆ ก่อนหน้า\nคนจำนวนมากอาจไม่ได้ซื้อบริการต่างๆ ของ AINU โดยตรง แต่ความครอบคลุมของ AINU ที่มีคนใช้งานผ่านหน่วยงานอื่นๆ จำนวนมาก การทำงานของ AINU กำลังเป็นกลไกลสำคัญทำให้เราสามารถใช้บริการดิจิทัลได้สะดวกขึ้น มีความมั่นใจว่าธุรกรรมต่างๆ ไม่ถูกคนร้ายหลอกลวง หรือถูกสวมรอย เปิดทางให้ในอนาคตจะมีบริการใหม่ๆ ที่สามารถให้บริการออนไลน์ได้เพิ่มขึ้นมา\nสำหรับองค์กรที่สนใจต้องการทำเทคโนโลยีของ AINU ไปใช้สร้างความน่าเชื่อถือให้กับบริการ สร้างความน่าเชื่อถือในการทำธุรกรรม สามารถติดต่อขอรับคำปรึกษาหรือการสาธิตการทำงานได้ที่ https://ainu.tech\n\n\n          \nsponsored\nWed, 25/11/2026 - 17:00",
-      "pubDate": "Wed, 25 Nov 2026 10:00:00 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": "https://www.blognone.com/sites/default/files/files-2026/2026-11/AINU/image2.jpg",
-      "readTime": "15 นาที"
     },
     {
       "id": "https://www.beartai.com/?p=1509740",
