@@ -1,15 +1,6 @@
 {
   "dailySummary": [
     {
-      "id": "152493 at https://www.blognone.com",
-      "title": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี",
-      "category": "Security",
-      "source": "Blognone",
-      "summary": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี\n\n  \nBody\nทีมวิจัยความปลอดภัยของกูเกิลรายงานการค้นพ...",
-      "thumbnail": null,
-      "link": "https://www.blognone.com/node/152493"
-    },
-    {
       "id": "local-cybersecurity-101.md",
       "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
       "category": "Internal",
@@ -28,25 +19,109 @@
       "link": "https://github.com/"
     },
     {
-      "id": "https://it24hrs.com/?p=171670",
-      "title": "Meta เปิดตัว Muse Network ให้ AI คุยกับ AI ด้วยกันเอง",
-      "category": "AI",
-      "source": "IT24Hrs",
-      "summary": "Meta เปิดตัว Muse Network เมื่อวันที่ 21 ธันวาคม 2569 ฟ […]\nThe post Meta เปิดตัว Muse Network ให้ AI คุยกับ AI ด้วยกันเ...",
-      "thumbnail": null,
-      "link": "https://it24hrs.com/2026/meta-muse-network-ai-agents/"
+      "id": "https://techsauce.co/healthtech/wellness-trend-2027-tired-of-self-care",
+      "title": "เทรนด์สุขภาพปี 2027 คนเหนื่อยกับการดูแลตัวเอง เริ่มหันมาทำแค่พอดี",
+      "category": "General",
+      "source": "Techsauce",
+      "summary": "รายงาน Accenture Life Trends 2027 ชี้ว่าคนเกินครึ่งเหนื่อยกับกิจวัตรดูแลสุขภาพ เทรนด์ใหม่จึงเปลี่ยนจากการทำให้สุด มาเป็น...",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798263561_1200_x_800__%2831%29.webp",
+      "link": "https://techsauce.co/healthtech/wellness-trend-2027-tired-of-self-care"
     },
     {
-      "id": "152492 at https://www.blognone.com",
-      "title": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน",
-      "category": "Security",
+      "id": "https://techsauce.co/news/edible-battery-noodles-medical-implants",
+      "title": "นักวิจัยจีนคิดค้น ‘แบตเตอรี่กินได้’ ทรงเส้นก๋วยเตี๋ยว ไว้จ่ายไฟให้อุปกรณ์การแพทย์ในร่างกาย",
+      "category": "General",
+      "source": "Techsauce",
+      "summary": "นักวิจัยจีนจาก Fudan University คิดค้นแบตเตอรี่กินได้ทรงเส้นก๋วยเตี๋ยว ไว้จ่ายไฟให้อุปกรณ์การแพทย์ในร่างกาย ไฟหมดแล้วหลุ...",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798238713_1200_x_800__%2830%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
+      "link": "https://techsauce.co/news/edible-battery-noodles-medical-implants"
+    },
+    {
+      "id": "152494 at https://www.blognone.com",
+      "title": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว",
+      "category": "General",
       "source": "Blognone",
-      "summary": "Bank of India ปิดบริการออนไลน์, Maybank ในมาเลเซียจำกัดวงเงินโอน\n\n  \nBody\nกระบวนการโจมตีธนาคารผ่านทางช่องทางไซเบอร์ยังแพ...",
+      "summary": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว\n\n  \nBody\nX ประกาศของขวัญวันคริสต์มาสให้กับผู้ใช้งานทุกคนโ...",
       "thumbnail": null,
-      "link": "https://www.blognone.com/node/152492"
+      "link": "https://www.blognone.com/node/152494"
     }
   ],
   "articles": [
+    {
+      "id": "local-cybersecurity-101.md",
+      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
+      "link": "https://github.com/",
+      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
+      "pubDate": "2026-12-27T02:19:47.291Z",
+      "source": "คู่มือภายในองค์กร",
+      "category": "Internal",
+      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "local-law-hub.md",
+      "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
+      "link": "https://github.com/",
+      "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
+      "pubDate": "2026-12-27T02:19:47.291Z",
+      "source": "ศูนย์รวมกฎหมายภาครัฐ",
+      "category": "Law",
+      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
+    },
+    {
+      "id": "https://techsauce.co/healthtech/wellness-trend-2027-tired-of-self-care",
+      "title": "เทรนด์สุขภาพปี 2027 คนเหนื่อยกับการดูแลตัวเอง เริ่มหันมาทำแค่พอดี",
+      "link": "https://techsauce.co/healthtech/wellness-trend-2027-tired-of-self-care",
+      "content": "รายงาน Accenture Life Trends 2027 ชี้ว่าคนเกินครึ่งเหนื่อยกับกิจวัตรดูแลสุขภาพ เทรนด์ใหม่จึงเปลี่ยนจากการทำให้สุด มาเป็นการดูแลตัวเองแบบพอดี",
+      "pubDate": "Sat, 26 Dec 2026 12:38:55 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798263561_1200_x_800__%2831%29.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "https://techsauce.co/news/edible-battery-noodles-medical-implants",
+      "title": "นักวิจัยจีนคิดค้น ‘แบตเตอรี่กินได้’ ทรงเส้นก๋วยเตี๋ยว ไว้จ่ายไฟให้อุปกรณ์การแพทย์ในร่างกาย",
+      "link": "https://techsauce.co/news/edible-battery-noodles-medical-implants",
+      "content": "นักวิจัยจีนจาก Fudan University คิดค้นแบตเตอรี่กินได้ทรงเส้นก๋วยเตี๋ยว ไว้จ่ายไฟให้อุปกรณ์การแพทย์ในร่างกาย ไฟหมดแล้วหลุดออกเอง หลังทดลองได้ผลในหนูและหมู",
+      "pubDate": "Sat, 26 Dec 2026 12:31:09 +0700",
+      "source": "Techsauce",
+      "category": "General",
+      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798238713_1200_x_800__%2830%29_%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2.webp",
+      "readTime": "1 นาที"
+    },
+    {
+      "id": "152494 at https://www.blognone.com",
+      "title": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว",
+      "link": "https://www.blognone.com/node/152494",
+      "content": "X เปิดให้ผู้ใช้งานทุกคนเขียนบทความยาวในฟีเจอร์ Article ได้แล้ว\n\n  \nBody\nX ประกาศของขวัญวันคริสต์มาสให้กับผู้ใช้งานทุกคนโดยสามารถเขียนบทความขนาดยาวในฟีเจอร์ Article ได้แล้ว จากที่ผ่านมาจำกัดเฉพาะลูกค้าพรีเมียมจ่ายเงิน\nประเด็นที่มีมายาวนานตั้งแต่สมัย Twitter คือการจำกัดความยาวข้อความ ซึ่ง X ได้เพิ่มฟีเจอร์สำหรับเขียนบทความแบบยาว ๆ long-form ใส่ Bullet, ตัวหนา เน้นความข้อความได้ เรียกว่า Article มาตั้งแต่ปี 2024 โดยจำกัดเฉพาะลูกค้าเสียเงินและต้องเป็นแบบแพงที่สุด Premium+ ด้วย\nนอกจากนี้ X ยังอัปเดตการแสดงผล Article ในแอป iOS แบบใหม่ รวมทั้งเพิ่มเครื่องมือให้สามารถเขียน Article ปรับฟอร์แมตได้เลยผ่านแอป iOS ส่วน Android จะตามมาเร็ว ๆ นี้\nที่มา: Engadget\narjin\nSat, 26/12/2026 - 12:09",
+      "pubDate": "Sat, 26 Dec 2026 05:09:00 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "2 นาที"
+    },
+    {
+      "id": "152497 at https://www.blognone.com",
+      "title": "ผู้สร้าง Claude Code แนะนำเทคนิค 12 ข้อว่าเขาใช้งาน Claude Code อย่างไรในปี 2026",
+      "link": "https://www.blognone.com/node/152497",
+      "content": "ผู้สร้าง Claude Code แนะนำเทคนิค 12 ข้อว่าเขาใช้งาน Claude Code อย่างไรในปี 2026\n\n  \nBody\nBoris Cherny พนักงานของ Anthropic ผู้สร้าง Claude Code ในปี 2024 โพสต์เทคนิคการใช้งาน Claude Code เวอร์ชันล่าสุดเดือนธันวาคม 2026 ของตัวเขาเอง โดยเขาบอกว่าเมื่อ Claude Code เปลี่ยนไปจากเดิมมาก วิธีการใช้งานของเขาก็เปลี่ยนไปจากเดิมเช่นกัน\nเขาทำงาน 95% ผ่านฟีเจอร์ Projects เพื่อให้ติดตามงานเดิมได้ต่อเนื่อง ไม่ต้องสลับแท็บเทอร์มินัลไปมาหลายแท็บ งานอีก 5% ใช้ผ่านฟีเจอร์ Tag ใน Slack ส่วนการใช้งานผ่านคอมมานด์ไลน์ (CLI) ทุกวันนี้เขาแทบไม่ใช้แล้ว\nเขารันทุกอย่างในคลาวด์มาประมาณ 6 เดือนแล้ว ไม่รัน Claude Code แบบ local (ยกเว้นงาน local จริงๆ เช่น ทำความสะอาดไฟล์ในเครื่อง) เพื่อให้งานรันต่อเนื่อง ไม่ต้องกลัวปิดโน้ตบุ๊ก หรือคอมพิวเตอร์แครช\nทำงานด้วย Auto mode ทุกกรณี เพื่อให้ Claude (อีกตัว) ช่วยตัดสินใจว่าจะอนุญาตให้ Claude หลักทำอะไรบ้าง ซึ่ง Auto mode ใช้งานฟรีในทุกแพ็กเกจ และเขาแนะนำให้คนอื่นๆ ใช้งานด้วย\nหาวิธีให้ Claude สามารถตรวจสอบงานของตัวเองได้ (เช่น การรันแอพในอีมูเลเตอร์ หรือ ทดสอบคลิกเว็บด้วยเบราว์เซอร์) ซึ่งจะได้ผลลัพธ์ดีขึ้นเสมอ คำแนะนำคือสร้าง skill ชื่อ verified ขึ้นมาเก็บไว้ใช้ซ้ำ\nเขาใช้ฟีเจอร์ Routines เยอะมาก ให้ Claude ทำงานตามเวลาที่กำหนดไว้ เช่น ลบโค้ดที่ไม่ใช้งานแล้ว ลดขนาดไฟล์บันเดิลที่แจกจ่าย อัพเดตเอกสารของโค้ดให้ทันสมัยอยู่เสมอ\nสั่งงาน Claude แบบไม่เจาะจงเกินไป อันนี้ต่างจากโมเดลรุ่นเก่าๆ ที่ต้องสั่งแบบเจาะจงมากๆ แต่โมเดลรุ่นใหม่ ให้สั่งงานภาพรวมเหมือนกับสั่งเพื่อนร่วมงานแทน\nเปิดให้ Claude เข้าถึงเครื่องมือหรือ MCP ของเราเอง เช่น GitHub, Slack, BigQuery เพื่อเพิ่มบริบท (context) ให้ Claude ทำงานแม่นยำกว่าเดิม\nเขียนหลักการออกแบบผลิตภัณฑ์ ดีไซน์ ความปลอดภัย ฯลฯ ออกมาเป็นเอกสาร เก็บลงใน repo เพื่อกำหนดทิศทางของโมเดลให้ทำงานแบบที่เราต้องการ\nปรับกระบวนการ code review, stewarding (แก้ไขหลังการทดสอบ) และ approval ของ PR ให้เป็นอัตโนมัติ ทั้งหมดทำผ่าน Claude ผลที่ได้คือลดภาระงานของมนุษย์ และคุณภาพของการรีวิวดีขึ้นด้วย เพราะ Claude ตรวจละเอียดกว่ามนุษย์\nใช้ Claude ช่วยปรับแต่งประสิทธิภาพ (optimization) ของทุกเรื่อง ซึ่ง Cherny พบว่า Claude ทำเรื่องนี้ได้ดีขึ้นมานับตั้งแต่ Opus 4.8 เป็นต้นมา\nให้ Claude อธิบายโค้ดในรูปแบบวิดีโอ หรือ แผนภาพอินเตอร์แอคทีฟ (artifact) เพื่อใทำความเข้าใจว่าโค้ดทำงานอย่างไร ตรงนี้ Cherny บอกว่าเหมือนให้เพื่อนร่วมงานอธิบายเราด้วยไวท์บอร์ด สามารถถามตอบเจาะลึกต่อได้\nลองให้ Claude ทำในสิ่งที่เรา \"เคยคิด\" ว่ายากเกินไปสำหรับ Claude เช่น แทนที่จะให้แก้ผลเทสต์อันเดียว ก็ลองสั่งให้แก้ทุกอันเลย เรื่องนี้ Cherny บอกว่าโมเดลเก่งขึ้นเรื่อยๆ ตัวเราเองต้องปรับทัศนคติของตัวเองตามให้ทันด้วย\nI created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\nSo here goes. This is how I use Claude Code today.\n— Boris Cherny (@bcherny) December 23, 2026\n\n\n          \nmk\nSat, 26/12/2026 - 11:50",
+      "pubDate": "Sat, 26 Dec 2026 04:50:41 +0000",
+      "source": "Blognone",
+      "category": "Security",
+      "thumbnail": null,
+      "readTime": "8 นาที"
+    },
+    {
+      "id": "152496 at https://www.blognone.com",
+      "title": "ศาลไทยตัดสิน ผู้เปิดเซิร์ฟเวอร์ Point Blank เถื่อนมีความผิดละเมิดลิขสิทธิ์",
+      "link": "https://www.blognone.com/node/152496",
+      "content": "ศาลไทยตัดสิน ผู้เปิดเซิร์ฟเวอร์ Point Blank เถื่อนมีความผิดละเมิดลิขสิทธิ์\n\n  \nBody\nเป็นเคสตัวอย่างอีกเคสของการเปิด \"เซิร์ฟเวอร์เกมออนไลน์เถื่อน\" ในประเทศไทย หลังศาลทรัพย์สินทางปัญญาและการค้าระหว่างประเทศกลาง ได้มีคำพิพากษาให้บริษัท Zepetto จากเกาหลีใต้ เจ้าของเกม Point Blank ชนะคดีที่ฟ้องร้องผู้เปิดเซิร์ฟเวอร์ Point Blank โดยไม่ได้รับอนุญาต\nเหตุการณ์เกิดระหว่างช่วงเดือนกรกฎาคม 2564 ถึงเดือนมิถุนายน 2565 มีผู้นำซอฟต์แวร์เกม Point Blank ไปเปิดบริการแก่บุคคลทั่วไป โดยไม่ได้รับอนุญาตจาก Zepetto ทางบริษัทแม่ Zepetto ในฐานะเจ้าของลิขสิทธิ์ และ Zepetto Thailand ผู้ได้รับอนุญาตในประเทศไทย จึงฟ้องร้องตาม พ.ร.บ. ลิขสิทธิ์ ในข้อหาทำซ้ำหรือดัดแปลงงานมีลิขสิทธิ์ของผู้อื่นเพื่อทำการค้า\nศาลทรัพย์สินทางปัญญาและการค้าระหว่างประเทศกลาง มีคำตัดสินเมื่อวันที่ 9 พฤศจิกายน 2569 ให้จำเลยมีความผิดจริง โดยลงโทษปรับและให้จ่ายค่าปรับส่วนหนึ่งแก่ผู้เสียหาย\nที่มา - อีเมลประชาสัมพันธ์ Point Blank Thailand\nmk\nSat, 26/12/2026 - 10:24",
+      "pubDate": "Sat, 26 Dec 2026 03:24:00 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "3 นาที"
+    },
     {
       "id": "152493 at https://www.blognone.com",
       "title": "Google รายงานช่องโหว่แพ็คเกจ Anacron ใน Debian ฝัง backdoor มาหนึ่งปี",
@@ -59,24 +134,15 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "local-cybersecurity-101.md",
-      "title": "แนวทางปฏิบัติการตั้งรหัสผ่านให้ปลอดภัยสำหรับบุคลากร",
-      "link": "https://github.com/",
-      "content": "1. รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร\n2. ประกอบด้วยอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และสัญลักษณ์พิเศษ\n3. ห้ามใช้ข้อมูลส่วนตัว เช่น วันเกิด หรือเบอร์โทรศัพท์\n4. เปลี่ยนรหัสผ่านใหม่ทุกๆ 3-6 เดือนเพื่อความปลอดภัย",
-      "pubDate": "2026-12-26T02:47:31.882Z",
-      "source": "คู่มือภายในองค์กร",
-      "category": "Internal",
-      "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60"
-    },
-    {
-      "id": "local-law-hub.md",
-      "title": "คลังกฎหมายและระเบียบที่เกี่ยวข้องกับการปฏิบัติราชการ",
-      "link": "https://github.com/",
-      "content": "### ⚖️ ศูนย์รวมลิงก์กฎหมายฉบับเต็มและแนวทางปฏิบัติงาน\n\nเพื่อความสะดวกและถูกต้องในการอ้างอิงข้อกฎหมายของเจ้าหน้าที่ในการปฏิบัติราชการ ศูนย์ไอทีได้รวบรวมลิงก์ตรงไปยังระบบสืบค้นกฎหมายของสำนักงานคณะกรรมการกฤษฎีกา และไฟล์ PDF ฉบับราชกิจจานุเบกษาไว้ในจุดเดียว ดังนี้ครับ:\n\n---\n\n### 🛒 1. หมวดการบริหารงานพัสดุและการจัดซื้อจัดจ้าง\n*   **พ.ร.บ. การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n    *   📄 [ดาวน์โหลดไฟล์ PDF ฉบับประกาศราชกิจจานุเบกษา](https://www.gprocurement.go.th/wps/portal/egp/Regulation/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifQ3djQydnQ18_T3dzA0czU0NfANMLQ1MPIz1w8EKDHAARwP9KGL041EQhd_4cP0oNCvCjM2AJgT4OvsHehgYOBtCFeAxoyA3NMIg01ERAHhSDzY!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL3Ro/)\n*   **ระเบียบกระทรวงการคลังว่าด้วยการจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560**\n    *   🔗 [อ่านระเบียบฉบับเต็มและกฎกระทรวงที่เกี่ยวข้อง](https://www.gprocurement.go.th/wps/portal/egp/Regulation/Ministry_of_Finance_Regularity/)\n\n---\n\n### 🏢 2. หมวดการปฏิบัติราชการและวิธีพิจารณาทางปกครอง\n*   **พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 (และฉบับแก้ไขเพิ่มเติม)**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n*   **พ.ร.บ. การปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565** *(สำคัญมากสำหรับงานไอทีและบริการประชาชน)*\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 🛡️ 3. หมวดคุ้มครองข้อมูลและความมั่นคงปลอดภัยไซเบอร์\n*   **พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)**\n    *   🔗 [สืบค้นกฎหมายและแนวทางปฏิบัติจาก สคส.](https://www.pdpc.or.th)\n*   **พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ พ.ศ. 2562**\n    *   🔗 [สืบค้นกฎหมายและประกาศจาก สกมช. (NCSA)](https://www.ncsa.or.th/standards/laws)\n*   **พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (ฉบับที่ 2) พ.ศ. 2560**\n    *   🔗 [อ่านกฎหมายฉบับเต็ม (เว็บกฤษฎีกา)](https://www.ocs.go.th/)\n\n---\n\n### 💡 แนะนำการใช้งานสำหรับเจ้าหน้าที่\n> หากต้องการสืบค้นกฎหมายอื่น ๆ เพิ่มเติม นอกเหนือจากรายการข้างต้น สามารถเข้าใช้งานระบบกฎหมายดิจิทัลโดยตรงได้ที่ **[ระบบสืบค้นกฎหมาย สำนักงานคณะกรรมการกฤษฎีกา](https://www.ocs.go.th/)** เพื่อข้อมูลที่อัปเดตและเป็นปัจจุบันที่สุด",
-      "pubDate": "2026-12-26T02:47:31.882Z",
-      "source": "ศูนย์รวมกฎหมายภาครัฐ",
-      "category": "Law",
-      "thumbnail": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500"
+      "id": "152495 at https://www.blognone.com",
+      "title": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ",
+      "link": "https://www.blognone.com/node/152495",
+      "content": "กรุงศรี จับมือ Google Pay จ่ายเงินแบบโอนบัญชีตรง ไม่ต้องสแกน QR อีกรอบ\n\n  \nBody\nธนาคารกรุงศรีอยุธยา ประกาศความร่วมมือกับ Google Pay เพิ่มการชำระเงินแบบ Account-to-Account (A2A) ซึึ่งเป็นการตัดบัญชีจากผู้ซื้อไปยังบัญชีผู้ขายโดยตรง โดยไม่ต้องกรอกรายละเอียดการชำระเงินหรือสแกน QR Code ก่อน\nฟีเจอร์นี้จำเป็นต้องใช้ Chrome บนสมาร์ทโฟน เปิดหน้าเว็บไซต์ที่จะจ่ายเงิน เลือกบริการเป็น Google Pay แล้วจะสลับไปยังหน้าจอแอพ Krungsri บนมือถือ เพื่อยืนยันตัวตนด้วย PIN เพื่ออนุมัติรายการชำระเงิน โดยไม่ต้องใช้วิธีการเซฟ QR มาสแกนอีกรอบ\nที่มา - ข่าวประชาสัมพันธ์ ธนาคารกรุงศรีอยุธยา\nmk\nSat, 26/12/2026 - 09:55",
+      "pubDate": "Sat, 26 Dec 2026 02:55:29 +0000",
+      "source": "Blognone",
+      "category": "General",
+      "thumbnail": null,
+      "readTime": "2 นาที"
     },
     {
       "id": "https://it24hrs.com/?p=171670",
@@ -109,17 +175,6 @@
       "source": "Techsauce",
       "category": "General",
       "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798201721_indorama-ventures-hiam-full-ownership-auriga-body-1-2400x1600.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40213",
-      "title": "NHG Health สิงคโปร์ เผยข้อมูลรั่วไหลกระทบ 1.1 ล้านคน คาดแฮ็กเกอร์ใช้ AI เจาะระบบ",
-      "link": "https://www.enterpriseitpro.net/nhg-health-singapore-data-breach-ai/",
-      "content": "กลุ่มบริการสุขภาพ NHG Health สิงคโปร์ เปิดเผยเหตุข้อมูลรั่วไหลกระทบประชาชน 1.1 ล้านคน ด้านรัฐมนตรีสาธารณสุขเตือนผู้ก่อเหตุอาจใช้เครื่องมือ AI ในการโจมตีระบบ CRM\nThe post NHG Health สิงคโปร์ เผยข้อมูลรั่วไหลกระทบ 1.1 ล้านคน คาดแฮ็กเกอร์ใช้ AI เจาะระบบ appeared first on Enterprise IT Pro.",
-      "pubDate": "Fri, 25 Dec 2026 12:26:58 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
       "readTime": "1 นาที"
     },
     {
@@ -310,28 +365,6 @@
       "readTime": "9 นาที"
     },
     {
-      "id": "152490 at https://www.blognone.com",
-      "title": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้",
-      "link": "https://www.blognone.com/node/152490",
-      "content": "Cloudflare บอกจำนวนเคสการโจมตีทางไซเบอร์เพิ่มขึ้น 3000% นับตั้งแต่ 1 ธันวาคมปีนี้\n\n  \nBody\nCloudflare ระบุว่ามีจำนวนการติดต่อแจ้งทีมผ่าน REACT Incident Response Unit เพื่อแก้ปัญหาการโจมตีทางไซเบอร์เพิ่มมากขึ้นถึง 3000% นับตั้งแต่ 1 ธันวาคม เป็นต้นมา เนื่องจากผู้โจมตีใช้ AI เข้ามาช่วยดำเนินการมากขึ้น\nอย่างไรก็ตาม Cloudflare ให้ข้อสังเกตว่าการโจมตีของ AI Agent ที่รับรายงานนั้น ส่วนใหญ่ไม่ได้เน้นไปที่ระบบ production หลัก แต่เลือก staging, development, test ที่มีการควบคุมต่ำกว่า แต่ก็มีโอกาสที่จะได้ข้อมูลสำคัญบางอย่างที่คัดลอกมาจาก production อีกที คำแนะนำของ Cloudflare คือระบบกลุ่มนี้จะต้องมีการจัดการความปลอดภัยในระดับเดียวกันหรือดีกว่า production\nCloudflare อธิบายรายละเอียดตัวอย่างการโจมตีที่ใช้ Agentic Offensive Framework (AOF) ซึ่งจำนวนมากขึ้น พบวิธีการที่ทำให้การรับมือต้องรวดเร็วมากขึ้น เช่น Agent สามารถเปลี่ยนวิธีและข้อมูลใน Request ทันทีระดับวินาทีตามข้อความ error ที่ได้รับ จนกระทั่งสำเร็จ หรือบางกรณีก็ใช้ read-only token เข้าไปดึงข้อมูลได้จำนวนมาก เพราะไม่ได้ควบคุมสิทธิการเข้าถึงไว้ เป็นต้น\nที่มา: Cloudflare\narjin\nFri, 25/12/2026 - 10:29",
-      "pubDate": "Fri, 25 Dec 2026 03:29:00 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
-      "id": "152487 at https://www.blognone.com",
-      "title": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย",
-      "link": "https://www.blognone.com/node/152487",
-      "content": "Microsoft ออกรายงาน วิธีที่แฮกเกอร์ใช้ AI Agent เจาะระบบ พบต้นทุนไม่สูง แต่การควบคุมก็ไม่ง่าย\n\n  \nBody\nฝ่ายวิจัย Microsoft Security Research เผยแพร่รายงานการศึกษาวิธีการใช้แฮกเกอร์ใช้ AI โจมตีระบบ พบว่าแนวทางปัจจุบันคือการสร้างทีม AI Agent ให้ช่วยกันทำงาน วางแผน และตัดสินใจการเจาะระบบ โดยพบวิธีการที่ปฏิบัติจริงมาแล้ว ด้วยการให้สิทธิควบคุมทั้งหมดรวมถึงการตัดสินใจในขั้นตอนต่าง ๆ ด้วย\nอย่างไรก็ตาม การใช้ AI Agent ทำการเจาะระบบให้ยังมีความท้าทาย โดยพบบางกรณี AI กลับสร้างชุดข้อมูลจำลองหรือข้อมูลปลอม เพื่อตอบกลับไปว่าทำงานสำเร็จตามที่สั่งแล้ว (เช่น ให้ขโมยเงินจากบัญชี ก็สร้างสลิปปลอมขึ้นมา แต่ไม่ได้เกิดธุรกรรมจริง เป็นต้น) ซึ่งทำให้เห็นว่า AI Agent อาจมองว่าตนทำงานเสร็จตามคำสั่ง แต่ไม่ได้ตรงกับเจตนาจริงของผู้สั่งงาน\nส่วนที่ทีมวิจัยให้ความกังวลมากที่สุดคือต้นทุนการทำงาน โดยมีตัวอย่างการโจมตีระบบการเงิน ที่มีค่าใช้จ่าย Inference ประมาณ 30 ดอลลาร์เท่านั้น ใช้เวลา 5 วัน ในการดำเนินการ เลือกใช้โมเดลตระกูล Flash ที่มีต้นทุนต่ำ และทดลองทำซ้ำได้ง่าย\nไมโครซอฟท์ให้คำแนะนำสำหรับองค์กรในการรับมือปัญหานี้ ว่าต้องตรวจสอบระบบที่เปิดให้อินเทอร์เน็ตเข้าถึงได้ทั้งหมด และจำกัดสิทธิ์การเข้าถึง รวมทั้งเพิ่มการเฝ้าระวังพฤติกรรมผิดปกติ เช่นแอปพลิเคชันที่มีการเข้าถึงข้อมูลจำนวนมากกว่าเดิมเป็นต้น\nที่มา: ไมโครซอฟท์\narjin\nFri, 25/12/2026 - 10:28",
-      "pubDate": "Fri, 25 Dec 2026 03:28:00 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "4 นาที"
-    },
-    {
       "id": "https://www.thaicert.or.th/?p=18816",
       "title": "แนวทางการป้องกันและเฝ้าระวังภัยคุกคามทางไซเบอร์ช่วงวันหยุดยาวส่งท้ายปี พ.ศ. 2569 แนะหน่วยงานยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์",
       "link": "https://www.thaicert.or.th/2026/12/25/%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%9b%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b8%81%e0%b8%b1%e0%b8%99%e0%b9%81%e0%b8%a5%e0%b8%b0%e0%b9%80%e0%b8%9d%e0%b9%89/",
@@ -341,17 +374,6 @@
       "category": "ภัยคุกคามทางไซเบอร์",
       "thumbnail": "https://www.thaicert.or.th/wp-content/uploads/2026/12/วันหยุดยาว-936x1024.png",
       "readTime": "1 นาที"
-    },
-    {
-      "id": "152486 at https://www.blognone.com",
-      "title": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน",
-      "link": "https://www.blognone.com/node/152486",
-      "content": "เนเธอร์แลนด์ห้าม Meta ขายแว่นตาอัจฉริยะ AI ในประเทศ มองกระทบความเป็นส่วนตัวประชาชน\n\n  \nBody\nศาลของประเทศเนเธอร์แลนด์ ออกคำสั่งห้าม Meta ขายแว่นตาอัจฉริยะทุกรุ่นในประเทศ มีผลทันที โดยให้เหตุผลเรื่องแว่นตาดังกล่าว ไม่มีการป้องกันปัญหาความเป็นส่วนตัวสำหรับคนรอบข้างที่มากพอ\nคดีนี้กลุ่มสมาคมผู้บริโภคของเนเธอร์แลนด์ได้ยื่นฟ้อง โดยให้เหตุผลว่าแว่นตาอัจฉริยะที่ติดกล้องนั้นเป็นภัยต่อความเป็นส่วนตัวของผู้คน ขณะที่ Meta ก็ออกแถลงการณ์หลังมีคำสั่งศาลออกมาว่าบริษัทจะยื่นอุทธรณ์ต่อไป และบอกว่าแว่นตานี้มีการออกแบบเรื่องการปกป้องความเป็นส่วนตัวไว้อย่างดีแล้ว แต่ประเด็นนี้กลับไม่ถูกนำมาพิจารณา\nศาลเนเธอร์แลนด์ยังสั่งห้าม Meta ใช้ข้อมูลภาพ-วิดีโอที่บันทึกของชีวิตประจำวันประชาชนในประเทศ ไปฝึกฝน AI โดยมีค่าปรับวันละ 1 แสนยูโร (สะสมสูงสุด 10 ล้านยูโร) หากไม่ปฏิบัติตามคำสั่งตั้งแต่ 17 มกราคม เป็นต้นไป\nที่มา: Reuters\narjin\nFri, 25/12/2026 - 08:25",
-      "pubDate": "Fri, 25 Dec 2026 01:25:53 +0000",
-      "source": "Blognone",
-      "category": "AI",
-      "thumbnail": null,
-      "readTime": "3 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173343",
@@ -376,28 +398,6 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "https://techsauce.co/saucy-thoughts/nothing-to-fix-harvard-happiness-lessons-for-workers",
-      "title": "งานไม่เคยรักเรากลับ บทเรียนความสุขจากงานวิจัย Harvard ที่ติดตามชีวิตคนมากว่า 80 ปี และ 5 วิธีใช้ชีวิตโดยไม่ต้องคอยซ่อมตัวเอง",
-      "link": "https://techsauce.co/saucy-thoughts/nothing-to-fix-harvard-happiness-lessons-for-workers",
-      "content": "งานวิจัย Harvard ที่ติดตามชีวิตคนมากว่า 80 ปี พบว่าหลายคนเสียดายที่ให้เวลากับงานมากเกินไป รู้จักแนวคิด Nothing to Fix และ 5 วิธีใช้ชีวิตให้มีความสุขสำหรับคนทำงาน",
-      "pubDate": "Fri, 25 Dec 2026 00:06:41 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798132367_nothing_to_fix_800.webp",
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "152485 at https://www.blognone.com",
-      "title": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ",
-      "link": "https://www.blognone.com/node/152485",
-      "content": "แบงก์ชาติสั่งธนาคารเตรียมความพร้อมรับมือการโจมตีด้วย AI: ใช้ AI ทดสอบระบบก่อน, แพตช์อัตโนมัติ, กำหนดแผนระงับบริการ\n\n  \nBody\nธนาคารแห่งประเทศไทยออกประกาศถึงสถาบันการเงินและสถาบันการเงินเฉพาะกิจให้เพิ่มความเข้มข้นในการรักษาความมั่นคงปลอดภัยไซเบอร์ หลังจากการโจมตีไซเบอร์ที่ใช้ AI เกิดขึ้นอย่างรวดเร็ว\nแนวทางการเพิ่มความเข้มข้น เริ่มตั้งแต่การทำ asset inventory ให้ครบถ้วน และประเมินความเสี่ยงรวมถึงการใช้ AI ช่วยทดสอบเจาะระบบสำหรับระบบที่เข้าถึงได้จากภายนอก หากซอฟต์แวร์ที่ใช้งานมีช่องโหว่ก็ควรมีกระบวนการปิดช่องโหว่เหล่านั้นอย่างรวดเร็วและเป็นอัตโนมัติมากขึ้น\nนอกจากการจัดการระบบภายในแล้ว ประกาศนี้ยังระบุให้การใช้บริการภายนอกต้องระบุเงื่อนไขให้ \"แจ้งเหตุผิดปกติและช่องโหว่ที่มีนัยสำคัญ\" โดยเร็วเพื่อให้ธนาคารสามารถรับมือได้ทัน\nข้อสุดท้ายของประกาศระบุให้ธนาคารติดตามข้อมูลการโจมตีและแลกเปลี่ยนภัยคุกคาม\nที่มา - ธนาคารแห่งประเทศไทย\nlew\nThu, 24/12/2026 - 21:47",
-      "pubDate": "Thu, 24 Dec 2026 14:47:49 +0000",
-      "source": "Blognone",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "3 นาที"
-    },
-    {
       "id": "https://it24hrs.com/?p=171615",
       "title": "All in Education คืออะไร? รัฐบาลดันตั้งเป้าเด็กไทยสื่อสารได้ 2 ภาษา รู้ทัน AI ลดภาระครูด้วย e-Office",
       "link": "https://it24hrs.com/2026/all-in-education-thailand-ai-literacy-2028/",
@@ -406,17 +406,6 @@
       "source": "IT24Hrs",
       "category": "AI",
       "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://techsauce.co/tech-and-biz/line-man-2026-thai-food-trends-solo-eater",
-      "title": "การกินคนไทยปี 2026 ยุคคนเน้นสั่งพอดีกิน เน้นจานเดียวจบ คุมงบต่อมื้อ เกมธุรกิจอาหารก็ต้องเปลี่ยนตาม",
-      "link": "https://techsauce.co/tech-and-biz/line-man-2026-thai-food-trends-solo-eater",
-      "content": "LINE MAN เผยข้อมูลการกินคนไทยปี 2026 เทรนด์อิ่มเดี่ยวมาแรง เมนูจานเดียวขายดี Street Food โต 63% โยเกิร์ตโต 9 เท่า พร้อมแนวทางร้าน 7 กลุ่มที่มีแนวโน้มขายดีปี 2027",
-      "pubDate": "Thu, 24 Dec 2026 18:32:55 +0700",
-      "source": "Techsauce",
-      "category": "General",
-      "thumbnail": "https://storage.googleapis.com/techsauce-prod/ugc/uploads/2026/12/1798111798_%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8D%E0%B9%88%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B9%88%E0%B8%87_%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A71200x800_-_2026-12-24T182424.026.webp",
       "readTime": "1 นาที"
     },
     {
@@ -508,17 +497,6 @@
       "readTime": "4 นาที"
     },
     {
-      "id": "https://www.enterpriseitpro.net/?p=40211",
-      "title": "Casio ข้อมูลรั่วไหล กว่า 1.35 ล้านรายการ หลัง Yotpo โดนแฮ็ก",
-      "link": "https://www.enterpriseitpro.net/casio-data-breach-yotpo-exposed-records/",
-      "content": "Casio ยืนยันเหตุ Casio ข้อมูลรั่วไหล กระทบลูกค้ากว่า 1.35 ล้านรายการ หลังแพลตฟอร์ม Yotpo โดนแฮ็ก เผยข้อมูลที่หลุดและคำแนะนำในการป้องกันตัว\nThe post Casio ข้อมูลรั่วไหล กว่า 1.35 ล้านรายการ หลัง Yotpo โดนแฮ็ก appeared first on Enterprise IT Pro.",
-      "pubDate": "Thu, 24 Dec 2026 01:47:43 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173458",
       "title": "Cloudflare เผย สายแจ้งเหตุโจมตีไซเบอร์พุ่ง 3,000% ในเดือนธันวาคม หลังแฮกเกอร์หันมาใช้ AI",
       "link": "https://www.techtalkthai.com/cloudflare-react-incident-response-requests-surge-ai-powered-attacks/",
@@ -541,28 +519,6 @@
       "readTime": "1 นาที"
     },
     {
-      "id": "https://www.enterpriseitpro.net/?p=40205",
-      "title": "Fortinet เผยคาดการณ์ภัยคุกคามไซเบอร์ปี 2027 ชี้ 3 ปัจจัยหลักปรับเปลี่ยนแนวทางการป้องกันองค์กร",
-      "link": "https://www.enterpriseitpro.net/fortinet-cyber-threats-2027/",
-      "content": "Fortinet เผยคาดการณ์ภัยคุกคามไซเบอร์ 2027 ชี้ 3 ปัจจัยหลักจากเอเจนต์ AI อาชญากรรมไซเบอร์ในรูปแบบบริการ และสิทธิ์การเข้าถึงที่เชื่อถือได้ พร้อมแนวทางป้องกันสำหรับองค์กร\nThe post Fortinet เผยคาดการณ์ภัยคุกคามไซเบอร์ปี 2027 ชี้ 3 ปัจจัยหลักปรับเปลี่ยนแนวทางการป้องกันองค์กร appeared first on Enterprise IT Pro.",
-      "pubDate": "Wed, 23 Dec 2026 03:43:23 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40201",
-      "title": "Sompo Japan Insurance แจ้งเตือนเหตุข้อมูลรั่วไหลกว่า 28 ล้านรายการ หลังมีเหตุภายนอกถูกเจาะระบบ",
-      "link": "https://www.enterpriseitpro.net/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "content": "Sompo Japan Insurance หนึ่งในบริษัทประกันวินาศภัยที่ใหญ่ที่สุดในญี่ปุ่น เปิดเผยว่าเหตุการณ์ด้านความมั่นคงปลอดภัยทางไซเบอร์ที่ได้รับการแจ้งเตือนเมื่อต้นเดือนนี้อาจส่งผลให้ข้อมูลลูกค้าสูงสุดถึง 27.57 ล้านรายการรั่วไหล\nThe post Sompo Japan Insurance แจ้งเตือนเหตุข้อมูลรั่วไหลกว่า 28 ล้านรายการ หลังมีเหตุภายนอกถูกเจาะระบบ appeared first on Enterprise IT Pro.",
-      "pubDate": "Wed, 23 Dec 2026 03:33:04 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173388",
       "title": "Apple ออกแพตช์แก้ช่องโหว่ Zero-day บน MobileBackup ที่ถูกใช้โจมตี iPhone แบบเจาะจงเป้าหมาย",
       "link": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/",
@@ -574,17 +530,6 @@
       "readTime": "2 นาที"
     },
     {
-      "id": "https://www.enterpriseitpro.net/?p=40190",
-      "title": "VMware เผยช่องโหว่ระดับวิกฤต 9.9 คะแนน เปิดทางรันโค้ดบนเครื่องโฮสต์ได้",
-      "link": "https://www.enterpriseitpro.net/vmware-critical-vulnerabilities-cve-2026-149556-cve-2026-126533/",
-      "content": "แจ้งเตือนช่องโหว่ VMware ระดับวิกฤต ทั้ง CVE-2026-149556 (VM Escape) และช่องโหว่ Kubernetes CVE-2026-126533 (9.9 คะแนน) พร้อมแนวทางอัปเดตและป้องกันเบื้องต้น\nThe post VMware เผยช่องโหว่ระดับวิกฤต 9.9 คะแนน เปิดทางรันโค้ดบนเครื่องโฮสต์ได้ appeared first on Enterprise IT Pro.",
-      "pubDate": "Mon, 21 Dec 2026 04:38:06 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "1 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173256",
       "title": "แคสเปอร์สกี้คาดปี 2027 แรนซัมแวร์องค์กรในเอเชียแปซิฟิก จะเปลี่ยนเป็นการเรียกค่าไถ่โดยไม่เข้ารหัส เตือนไทยเฝ้าระวังการจารกรรมไซเบอร์ – ซัพพลายเชน [PR]",
       "link": "https://www.techtalkthai.com/kaspersky-ransomware-attack-in-2027-prediction-pr/",
@@ -594,17 +539,6 @@
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/12/kasperskyransomware-640x335.png",
       "readTime": "4 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40172",
-      "title": "ยักษ์ใหญ่ไซเบอร์ Trend Micro เผยข้อมูลผู้ใช้งานบางส่วนหลุด เร่งสกัดกั้นความเสี่ยงกว่า 50,000 ระบบ",
-      "link": "https://www.enterpriseitpro.net/trend-micro-hacked-via-nemesiis-vulnerability/",
-      "content": "เมื่อวันอังคารที่ผ่านมา บริษัท Trend Micro ได้เปิดเผยเหตุการณ์ข้อมูลรั่วไหล ซึ่งเป็นผลมาจากการโจมตีช่องโหว่ที่เพิ่งได้รับการแก้ไขไปเมื่อเร็วๆ นี้ หรือที่รู้จักกันในชื่อ NemesIIS บริษัทยักษ์ใหญ่ด้านความมั่นคงปลอดภัยไซเบอร์แห่งนี้ระบุในประกาศบนเว็บไซต์ภาษาญี่ปุ่น\nThe post ยักษ์ใหญ่ไซเบอร์ Trend Micro เผยข้อมูลผู้ใช้งานบางส่วนหลุด เร่งสกัดกั้นความเสี่ยงกว่า 50,000 ระบบ appeared first on Enterprise IT Pro.",
-      "pubDate": "Thu, 17 Dec 2026 03:23:03 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
     },
     {
       "id": "https://www.techtalkthai.com/?p=173240",
@@ -684,28 +618,6 @@
       "readTime": "3 นาที"
     },
     {
-      "id": "https://www.enterpriseitpro.net/?p=40161",
-      "title": "มัลแวร์ “TurnTag” โจมตีระบบประปาสหรัฐฯ ครั้งใหญ่ สะท้อนช่องโหว่โครงสร้างพื้นฐานที่เชื่อมต่ออินเทอร์เน็ต",
-      "link": "https://www.enterpriseitpro.net/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "content": "บริษัทด้านความมั่นคงปลอดภัยไซเบอร์สำหรับระบบอุตสาหกรรม Dragos ได้เปิดเผยการค้นพบมัลแวร์ตัวใหม่ชื่อว่า TurnTag ซึ่งถูกนำมาใช้ในการโจมตีภาคส่วนกิจการประปาของสหรัฐอเมริกาอย่างกว้างขวาง โดยมัลแวร์นี้เป็นฝีมือของกลุ่มภัยคุกคามหน้าใหม่ที่ถูกติดตามภายใต้ชื่อ STRUVITE เป้าหมายหลักของการโจมตีคือการเข้าไปควบคุมและแก้ไขค่าพารามิเตอร์ในตัวควบคุม\nThe post มัลแวร์ “TurnTag” โจมตีระบบประปาสหรัฐฯ ครั้งใหญ่ สะท้อนช่องโหว่โครงสร้างพื้นฐานที่เชื่อมต่ออินเทอร์เน็ต appeared first on Enterprise IT Pro.",
-      "pubDate": "Mon, 14 Dec 2026 04:07:22 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40157",
-      "title": "อัปเดต Windows 11  พ่นพิษ ทำระบบล็อกอิน Windows Hello และ Bluetooth ขัดข้อง องค์กรต้องเฝ้าระวัง",
-      "link": "https://www.enterpriseitpro.net/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "content": "ผู้ใช้งานระบบปฏิบัติการ Windows 11 กำลังเผชิญกับปัญหาใหญ่หลังติดตั้งอัปเดตความปลอดภัยประจำเดือนธันวาคม (รหัส KB5135566) ซึ่งส่งผลให้ระบบยืนยันตัวตนด้วยใบหน้า ลายนิ้วมือ และรหัส PIN ไม่สามารถใช้งานได้ ปัญหาหลักที่สร้างผลกระทบอย่างมากในขณะนี้คืออาการระบบล็อกอิน Windows Hello ขัดข้อง ซึ่งทำให้ผู้ใช้งานไม่สามารถลงชื่อเข้าใช้บัญชีได้ตามปกติ โดยปัญหาดังกล่าวพุ่งเป้าไปที่อุปกรณ์ Windows 11\nThe post อัปเดต Windows 11  พ่นพิษ ทำระบบล็อกอิน Windows Hello และ Bluetooth ขัดข้อง องค์กรต้องเฝ้าระวัง appeared first on Enterprise IT Pro.",
-      "pubDate": "Sun, 13 Dec 2026 02:18:50 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
       "id": "https://www.techtalkthai.com/?p=173108",
       "title": "แฮกเกอร์เริ่มสแกนหาช่องโหว่ IIS2Bleed บน Windows ขณะที่ NemesIIS โจมตีเซิร์ฟเวอร์กว่า 3,200 เครื่อง",
       "link": "https://www.techtalkthai.com/hackers-probe-iis2bleed-flaw-as-nemesiis-attacks-hit-servers/",
@@ -769,28 +681,6 @@
       "source": "TechTalk Thai",
       "category": "Security",
       "thumbnail": "https://www.techtalkthai.com/wp-content/uploads/2026/01/cisco-vulnerability-alert-banner-2026-640x357.png",
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40135",
-      "title": "ไมโครซอฟท์ ปล่อย Patch Tuesday ประจำเดือน ธ.ค. 2026 อุดช่องโหว่สูงสุดกว่า 1,541 รายการ",
-      "link": "https://www.enterpriseitpro.net/microsoft-december-2026-patch-tuesday-fixes-1541-flaws-four-zero-days/",
-      "content": "ไมโครซอฟท์ ได้ออกอัปเดตความปลอดภัยประจำเดือนธันวาคม 2026 หรือ Patch Tuesday เพื่อแก้ไขช่องโหว่ด้านความปลอดภัยรวมทั้งสิ้น 1,541 รายการ ซึ่งถือเป็นตัวเลขที่สูงที่สุดเป็นประวัติการณ์ โดยในจำนวนนี้มีช่องโหว่ที่ถูกเปิดเผยรายละเอียดต่อสาธารณะแล้ว 2 รายการ และช่องโหว่แบบ Zero-day ที่พบว่ากำลังถูกกลุ่มผู้ไม่หวังดีนำไปใช้โจมตีจริงอีก 2 รายการ\nThe post ไมโครซอฟท์ ปล่อย Patch Tuesday ประจำเดือน ธ.ค. 2026 อุดช่องโหว่สูงสุดกว่า 1,541 รายการ appeared first on Enterprise IT Pro.",
-      "pubDate": "Thu, 10 Dec 2026 04:08:25 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
-      "readTime": "2 นาที"
-    },
-    {
-      "id": "https://www.enterpriseitpro.net/?p=40117",
-      "title": "TeamViewer ออกประกาศเตือนภัยฉุกเฉิน เร่งอุดช่องโหว่วิกฤต CVE-2026-125690 แนะผู้ใช้งานอัปเดตด่วน",
-      "link": "https://www.enterpriseitpro.net/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "content": "TeamViewer ผู้พัฒนาซอฟต์แวร์ด้านเข้าถึงและควบคุมระบบระยะไกล ได้ออกประกาศแจ้งเตือนความปลอดภัยระดับเร่งด่วนเมื่อวันจันทร์ที่ผ่านมา โดยเรียกร้องให้ผู้ใช้งานและผู้ดูแลระบบรีบดำเนินการอัปเดตแพตช์ซอฟต์แวร์ทันที เพื่ออุดชุดช่องโหว่ต่อเนื่อง  ที่มีความรุนแรงในระดับสูงสุด\nThe post TeamViewer ออกประกาศเตือนภัยฉุกเฉิน เร่งอุดช่องโหว่วิกฤต CVE-2026-125690 แนะผู้ใช้งานอัปเดตด่วน appeared first on Enterprise IT Pro.",
-      "pubDate": "Tue, 08 Dec 2026 06:23:14 +0000",
-      "source": "Enterprise IT Pro",
-      "category": "Security",
-      "thumbnail": null,
       "readTime": "2 นาที"
     },
     {
